@@ -1,4 +1,4 @@
-/* ทริปไม่ต้องลางาน & หยุดยาว 2027 — Vanilla JS (loads data/deals.json) */
+/* ทริปไม่ต้องลางาน & หยุดยาว 2027 — Vanilla JS (loads data/deals.json · 7 cities · LCC & Full · Trip.com) */
 (() => {
   'use strict';
 
@@ -101,14 +101,8 @@
         if (!hHit && rHits.length) routes = rHits;
       }
 
-      routes.sort((a, b) => a.est_price_thb - b.est_price_thb);
-      // In "all countries" mode, show the cheapest matching route per country so each card stays clean & comparable
-      const displayRoutes = state.country === 'all'
-        ? Object.values(routes.reduce((acc, r) => (acc[r.country] ? acc : { ...acc, [r.country]: r }), {}))
-            .sort((a, b) => a.est_price_thb - b.est_price_thb)
-        : routes;
-
-      items.push({ h, routes: displayRoutes, minPrice: displayRoutes[0].est_price_thb });
+      const minPrice = Math.min(...routes.map((r) => r.est_price_thb));
+      items.push({ h, routes, minPrice });
     }
 
     if (state.sort === 'price') items.sort((a, b) => a.minPrice - b.minPrice);
@@ -116,6 +110,22 @@
     else items.sort((a, b) => a.h.start.localeCompare(b.h.start));
 
     return items;
+  }
+
+  function groupRoutesByCity(routes) {
+    const map = new Map();
+    for (const r of routes) {
+      const key = `${r.country}::${r.city_en || r.destination}`;
+      if (!map.has(key)) map.set(key, { country: r.country, city_th: r.city_th, city_en: r.city_en, routes: [] });
+      map.get(key).routes.push(r);
+    }
+    const groups = [...map.values()];
+    for (const g of groups) {
+      g.routes.sort((a, b) => (a.airline_type === 'lowcost' ? 0 : 1) - (b.airline_type === 'lowcost' ? 0 : 1) || a.est_price_thb - b.est_price_thb);
+      g.minPrice = Math.min(...g.routes.map((r) => r.est_price_thb));
+    }
+    if (state.sort === 'price') groups.sort((a, b) => a.minPrice - b.minPrice);
+    return groups;
   }
 
   function renderHeader() {
@@ -177,8 +187,9 @@
       high: ['ราคา: พีค (รีบจอง)', 'bg-rose-50 text-rose-700 ring-1 ring-rose-200/70'],
     };
 
-    const countryLabel = state.country === 'all' ? 'ทุกประเทศ (4 ประเทศ)' : `${countryMap[state.country].flag} ${countryMap[state.country].name_th}`;
-    $('#result-meta').textContent = `แสดง ${items.length} ช่วงวันหยุด · ${countryLabel}`;
+    const totalRoutes = items.reduce((s, x) => s + x.routes.length, 0);
+    const countryLabel = state.country === 'all' ? 'ทุกประเทศ (7 เมืองเด่น)' : `${countryMap[state.country].flag} ${countryMap[state.country].name_th}`;
+    $('#result-meta').textContent = `แสดง ${items.length} ช่วงวันหยุด · ${totalRoutes} ตัวเลือกเที่ยวบิน · ${countryLabel} · อ้างอิง Trip.com`;
 
     if (!items.length) {
       $('#holiday-list').innerHTML = `
@@ -196,49 +207,56 @@
       const diff = Math.round((start - now) / 86400000);
       const countdown = diff > 0 ? `อีก ${diff} วัน` : diff === 0 ? 'วันนี้!' : (pd(h.end) >= now ? 'กำลังหยุด' : 'ผ่านไปแล้ว');
       const [peakLabel, peakCls] = PEAK[h.peak_level] || PEAK.mid;
+      const cityGroups = groupRoutesByCity(routes);
 
-      const routeCards = routes.map((r) => {
-        const flag = countryMap[r.country]?.flag || '';
-        const bagLabel = r.baggage.checked_included
-          ? `<span class="text-emerald-700 font-medium">โหลด ${esc(r.baggage.checked)} ✓</span>`
-          : `<span class="text-muted">Carry-on ${esc(r.baggage.carry_on)}</span>`;
-        const typeTag = r.airline_type === 'lowcost'
-          ? '<span class="rounded bg-amber-100/80 px-1.5 py-0.5 text-xs font-semibold text-amber-800">LCC</span>'
-          : '<span class="rounded bg-sky-100/80 px-1.5 py-0.5 text-xs font-semibold text-sky-800">Full</span>';
-        return `
-          <div class="rounded-xl border border-line/80 bg-mist/60 p-3">
-            <div class="flex items-start justify-between gap-2">
-              <div class="min-w-0">
-                <div class="num flex flex-wrap items-center gap-1.5 text-sm font-bold">
-                  <span>${flag}</span>
-                  <span class="rounded bg-ink px-1.5 py-0.5 text-xs text-white">${esc(r.origin)}</span>
-                  <span class="text-muted">→</span>
-                  <span>${hl(r.destination, q)}</span>
-                  <span class="font-semibold">${hl(r.city_th, q)}</span>
-                </div>
-                <div class="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-muted">
-                  <span>${hl(r.airline, q)}</span>
+      const cityBlocks = cityGroups.map((g) => {
+        const flag = countryMap[g.country]?.flag || '';
+        const airports = [...new Set(g.routes.map((r) => r.destination))].join('/');
+        const rowsHtml = g.routes.map((r) => {
+          const isLcc = r.airline_type === 'lowcost';
+          const typeTag = isLcc
+            ? '<span class="shrink-0 rounded bg-amber-100/90 px-1.5 py-0.5 text-xs font-semibold text-amber-800">LCC</span>'
+            : '<span class="shrink-0 rounded bg-sky-100/90 px-1.5 py-0.5 text-xs font-semibold text-sky-800">Full</span>';
+          const bagText = r.baggage.checked_included
+            ? `<span class="font-medium text-emerald-700">โหลด ${esc(r.baggage.checked)} ✓</span>`
+            : `<span class="text-muted">ถือขึ้นเครื่อง ${esc(r.baggage.carry_on)}</span>`;
+          const tripUrl = r.links?.ota?.url || r.links?.google_flights || '#';
+          return `
+            <div class="flex items-center justify-between gap-2 border-t border-line/70 py-2 first:border-t-0 first:pt-1.5 last:pb-0">
+              <div class="min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-1.5 text-xs">
                   ${typeTag}
-                  <span>·</span>
-                  ${bagLabel}
+                  <span class="num rounded bg-ink/90 px-1.5 py-0.5 text-[11px] font-semibold text-white">${esc(r.origin)}→${hl(r.destination, q)}</span>
+                  <span class="truncate font-semibold text-ink">${hl(r.airline, q)}</span>
                 </div>
+                <div class="mt-0.5 text-xs">${bagText}</div>
               </div>
-              <div class="shrink-0 text-right">
-                <div class="num text-base font-bold text-lagoon-700">≈ ${thb(r.est_price_thb)}</div>
-                <div class="text-xs text-muted">ไป-กลับ</div>
+              <div class="flex shrink-0 items-center gap-2">
+                <div class="text-right">
+                  <div class="num text-sm font-bold text-lagoon-700">≈ ${thb(r.est_price_thb)}</div>
+                </div>
+                <a class="inline-flex shrink-0 items-center gap-1 rounded-lg bg-ink px-2.5 py-1.5 text-xs font-semibold text-white transition hover:bg-lagoon-700"
+                   href="${esc(tripUrl)}" target="_blank" rel="noopener noreferrer" title="เช็กราคาจริงบน Trip.com">Trip.com ↗</a>
               </div>
+            </div>`;
+        }).join('');
+
+        return `
+          <div class="rounded-xl border border-line/80 bg-mist/60 px-3 py-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex min-w-0 items-center gap-1.5 text-sm font-bold">
+                <span>${flag}</span>
+                <span class="truncate">${hl(g.city_th, q)}</span>
+                <span class="num text-xs font-medium text-muted">(${hl(airports, q)})</span>
+              </div>
+              <span class="num shrink-0 text-xs font-semibold text-muted">เริ่ม ${thb(g.minPrice)}</span>
             </div>
-            <div class="mt-2.5 grid grid-cols-4 gap-1.5">
-              <a class="link-pill" href="${esc(r.links.google_flights)}" target="_blank" rel="noopener noreferrer">Google</a>
-              <a class="link-pill" href="${esc(r.links.skyscanner)}" target="_blank" rel="noopener noreferrer">Skyscanner</a>
-              <a class="link-pill" href="${esc(r.links.kayak)}" target="_blank" rel="noopener noreferrer">Kayak</a>
-              <a class="link-pill" href="${esc(r.links.ota.url)}" target="_blank" rel="noopener noreferrer">${esc(r.links.ota.name)}</a>
-            </div>
+            <div class="mt-1">${rowsHtml}</div>
           </div>`;
       }).join('');
 
       return `
-        <article class="card fade-in flex flex-col p-4 sm:p-5" style="animation-delay:${Math.min(idx, 8) * 35}ms" id="holiday-${esc(h.id)}">
+        <article class="card fade-in flex flex-col p-4 sm:p-5" style="animation-delay:${Math.min(idx, 8) * 30}ms" id="holiday-${esc(h.id)}">
           <div class="flex items-start gap-3">
             <div class="grid w-14 shrink-0 place-items-center rounded-xl bg-ink py-2 text-white">
               <span class="text-xs font-semibold opacity-80">${TH_M[start.getMonth()]}</span>
@@ -264,7 +282,7 @@
             <div class="text-ink/85">✈️ ${hl(h.flight_plan, q)}</div>
           </div>
 
-          <div class="mt-3 space-y-2">${routeCards}</div>
+          <div class="mt-3 space-y-2">${cityBlocks}</div>
 
           ${h.note ? `<p class="mt-auto pt-3 text-xs leading-relaxed text-muted">💡 ${hl(h.note, q)}</p>` : ''}
         </article>`;

@@ -3,16 +3,35 @@
   "buddhist_year": 2570,
   "timezone": "Asia/Bangkok",
   "source_note": "อ้างอิงวันหยุดราชการและวันหยุดตามประเพณีของสถาบันการเงิน (ธปท.) ปี พ.ศ. 2570 (2027) — วันหยุดพิเศษตามมติ ครม. และวันพืชมงคลอาจมีการประกาศเพิ่มเติม",
+  "target_cities": [
+    {"country": "china", "city_th": "กวางโจว", "city_en": "Guangzhou", "airports": ["CAN"]},
+    {"country": "taiwan", "city_th": "ไทเป", "city_en": "Taipei", "airports": ["TPE"]},
+    {"country": "taiwan", "city_th": "เกาสง", "city_en": "Kaohsiung", "airports": ["KHH"]},
+    {"country": "korea", "city_th": "โซล (อินชอน)", "city_en": "Seoul", "airports": ["ICN"]},
+    {"country": "korea", "city_th": "ปูซาน", "city_en": "Busan", "airports": ["PUS"]},
+    {"country": "japan", "city_th": "โตเกียว", "city_en": "Tokyo", "airports": ["NRT", "HND"]},
+    {"country": "japan", "city_th": "โอซาก้า", "city_en": "Osaka", "airports": ["KIX"]}
+  ],
   "scan_batches": [
     {
       "batch": 1,
-      "label": "ครึ่งปีแรก 2027 (ม.ค.–มิ.ย.)",
-      "holiday_ids": ["newyear27", "makha27", "chakri27", "songkran27", "labour27", "visakha27", "queen27"]
+      "label": "ไตรมาส 1–ต้น เม.ย. 2027 (3 ช่วง)",
+      "holiday_ids": ["newyear27", "makha27", "chakri27"]
     },
     {
       "batch": 2,
-      "label": "ครึ่งปีหลัง 2027 (ก.ค.–ธ.ค.)",
-      "holiday_ids": ["asarnha27", "mother27", "piya27", "father27", "constitution27", "nye27"]
+      "label": "สงกรานต์–พ.ค. 2027 (3 ช่วง)",
+      "holiday_ids": ["songkran27", "labour27", "visakha27"]
+    },
+    {
+      "batch": 3,
+      "label": "มิ.ย.–ส.ค. 2027 (3 ช่วง)",
+      "holiday_ids": ["queen27", "asarnha27", "mother27"]
+    },
+    {
+      "batch": 4,
+      "label": "ต.ค.–ธ.ค. 2027 (4 ช่วง)",
+      "holiday_ids": ["piya27", "father27", "constitution27", "nye27"]
     }
   ],
   "holidays": [

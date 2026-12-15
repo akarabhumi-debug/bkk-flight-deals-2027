@@ -75,14 +75,40 @@ IATA_RE = re.compile(r"^[A-Z]{3}$")
 ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
+DEFAULT_TARGET_CITIES = [
+    {"country": "china", "city_th": "กวางโจว", "city_en": "Guangzhou", "airports": ["CAN"]},
+    {"country": "taiwan", "city_th": "ไทเป", "city_en": "Taipei", "airports": ["TPE"]},
+    {"country": "taiwan", "city_th": "เกาสง", "city_en": "Kaohsiung", "airports": ["KHH"]},
+    {"country": "korea", "city_th": "โซล (อินชอน)", "city_en": "Seoul", "airports": ["ICN"]},
+    {"country": "korea", "city_th": "ปูซาน", "city_en": "Busan", "airports": ["PUS"]},
+    {"country": "japan", "city_th": "โตเกียว", "city_en": "Tokyo", "airports": ["NRT", "HND"]},
+    {"country": "japan", "city_th": "โอซาก้า", "city_en": "Osaka", "airports": ["KIX"]},
+]
+
+
 def normalize_country_id(raw_value: Any) -> str:
     """Normalize country identifiers and common aliases to japan/korea/taiwan/china."""
     key = str(raw_value or "").strip().lower()
     return COUNTRY_ALIASES.get(key, key)
 
 
+def get_target_cities(holidays_ref: dict[str, Any] | None = None) -> list[dict[str, Any]]:
+    """Return configured target cities (defaults to the 7 required cities)."""
+    raw = (holidays_ref or {}).get("target_cities")
+    return raw if isinstance(raw, list) and raw else DEFAULT_TARGET_CITIES
+
+
+def get_airport_map(holidays_ref: dict[str, Any] | None = None) -> dict[str, dict[str, Any]]:
+    """Map each allowed IATA destination airport code to its target city record."""
+    amap: dict[str, dict[str, Any]] = {}
+    for city in get_target_cities(holidays_ref):
+        for code in city.get("airports", []):
+            amap[str(code).upper()] = city
+    return amap
+
+
 def split_holiday_batches(holidays_ref: dict[str, Any]) -> list[tuple[str, list[dict[str, Any]]]]:
-    """Return 2 batches covering EVERY long_weekend in thai_holidays_2027.json."""
+    """Return batches covering EVERY long_weekend in thai_holidays_2027.json."""
     all_lw = holidays_ref.get("long_weekends", [])
     by_id = {h["id"]: h for h in all_lw}
     batches: list[tuple[str, list[dict[str, Any]]]] = []
@@ -326,8 +352,15 @@ def sanitize_date_pair(depart: str, ret: str, fallback_depart: str, fallback_ret
     return fallback_depart, fallback_ret
 
 
-def normalize_holiday_batch(raw: dict[str, Any], batch_holidays: list[dict[str, Any]]) -> list[dict[str, Any]]:
+def normalize_holiday_batch(
+    raw: dict[str, Any],
+    batch_holidays: list[dict[str, Any]],
+    holidays_ref: dict[str, Any] | None = None,
+) -> list[dict[str, Any]]:
     """Merge Gemini route picks onto authoritative thai_holidays_2027.json dates + build Deep Links."""
+    airport_map = get_airport_map(holidays_ref)
+    city_order = {c["city_en"]: idx for idx, c in enumerate(get_target_cities(holidays_ref))}
+
     routes_by_hid: dict[str, list[dict[str, Any]]] = {}
     for item in raw.get("holiday_routes", []):
         hid = str(item.get("holiday_id", "")).strip()
@@ -337,15 +370,20 @@ def normalize_holiday_batch(raw: dict[str, Any], batch_holidays: list[dict[str, 
     holidays_out = []
     for h in batch_holidays:
         raw_routes = routes_by_hid.get(h["id"], [])
-        clean_routes = []
+        # Keep cheapest route per (city_en, airline_type) across the 7 target cities
+        best_by_slot: dict[tuple[str, str], dict[str, Any]] = {}
         for r in raw_routes:
-            cid = normalize_country_id(r.get("country", ""))
             origin = str(r.get("origin", "BKK")).strip().upper()
             dest = str(r.get("destination", "")).strip().upper()
-            if cid not in REQUIRED_COUNTRY_IDS or origin not in {"BKK", "DMK"} or not IATA_RE.match(dest):
+            city_meta = airport_map.get(dest)
+            if not city_meta or origin not in {"BKK", "DMK"} or not IATA_RE.match(dest):
                 continue
+            cid = city_meta["country"]
             airline_type = "lowcost" if str(r.get("airline_type", "")).lower().startswith("low") else "full"
             airline_code = re.sub(r"[^A-Z0-9]", "", str(r.get("airline_code", "XX")).upper())[:2].ljust(2, "X")
+            price = int(round(float(r.get("est_price_thb", 0))))
+            if price < 1500 or price > 150000:
+                continue
             dep, ret = sanitize_date_pair(
                 str(r.get("depart", "")),
                 str(r.get("return", "")),
@@ -354,16 +392,17 @@ def normalize_holiday_batch(raw: dict[str, Any], batch_holidays: list[dict[str, 
             )
             bag = r.get("baggage") or {}
             checked_included = bool(bag.get("checked_included", airline_type == "full"))
-            clean_routes.append({
+            entry = {
                 "country": cid,
                 "origin": origin,
                 "destination": dest,
-                "city_th": str(r.get("city_th", dest)).strip(),
-                "city_en": str(r.get("city_en", dest)).strip(),
+                "city_th": city_meta["city_th"],
+                "city_en": city_meta["city_en"],
                 "airline": str(r.get("airline", "Unknown Airline")).strip(),
                 "airline_code": airline_code,
                 "airline_type": airline_type,
-                "est_price_thb": int(round(float(r.get("est_price_thb", 0)))),
+                "est_price_thb": price,
+                "source": "Trip.com",
                 "baggage": {
                     "carry_on": str(bag.get("carry_on") or "7 กก.").strip(),
                     "checked": str(bag.get("checked") or ("23 กก." if checked_included else "ไม่รวม")).strip(),
@@ -372,7 +411,15 @@ def normalize_holiday_batch(raw: dict[str, Any], batch_holidays: list[dict[str, 
                 "depart": dep,
                 "return": ret,
                 "links": build_flight_links(origin, dest, dep, ret),
-            })
+            }
+            slot = (city_meta["city_en"], airline_type)
+            if slot not in best_by_slot or price < best_by_slot[slot]["est_price_thb"]:
+                best_by_slot[slot] = entry
+
+        clean_routes = sorted(
+            best_by_slot.values(),
+            key=lambda x: (city_order.get(x["city_en"], 99), 0 if x["airline_type"] == "lowcost" else 1, x["est_price_thb"]),
+        )
 
         holidays_out.append({
             "id": h["id"],
@@ -386,7 +433,7 @@ def normalize_holiday_batch(raw: dict[str, Any], batch_holidays: list[dict[str, 
             "flight_plan": h["flight_plan"],
             "note": h.get("note", ""),
             "peak_level": h["peak_level"],
-            "routes": sorted(clean_routes, key=lambda x: x["est_price_thb"]),
+            "routes": clean_routes,
         })
 
     return holidays_out
@@ -456,8 +503,18 @@ def call_gemini_grounded(
     raise RuntimeError(f"Gemini API failed after {retries} attempts: {last_err}")
 
 
-def build_holiday_batch_prompt(batch_label: str, batch_holidays: list[dict[str, Any]], today_str: str) -> str:
-    """Build a concise grounded prompt for one half (6-7 holidays) of the 13 long weekends."""
+def build_holiday_batch_prompt(
+    batch_label: str,
+    batch_holidays: list[dict[str, Any]],
+    today_str: str,
+    holidays_ref: dict[str, Any] | None = None,
+) -> str:
+    """Build a focused Trip.com-grounded prompt for 3-4 holidays × 7 cities × (lowcost + full)."""
+    target_cities = get_target_cities(holidays_ref)
+    city_lines = "\n".join(
+        f"- `{c['country']}` · {c['city_th']} ({c['city_en']}): สนามบิน `{'/'.join(c['airports'])}` → ใส่ทั้ง `lowcost` และ `full`"
+        for c in target_cities
+    )
     compact_holidays = [
         {
             "holiday_id": h["id"],
@@ -470,8 +527,11 @@ def build_holiday_batch_prompt(batch_label: str, batch_holidays: list[dict[str, 
         for h in batch_holidays
     ]
     sample_h = compact_holidays[0]
-    return f"""คุณคือผู้เชี่ยวชาญวางแผนทริปวันหยุดยาวจากไทย (วันนี้คือ {today_str})
-ใช้ Google Search เช็กราคาประมาณการตั๋วไป-กลับ **บินตรงเท่านั้น** จากกรุงเทพฯ (`BKK` หรือ `DMK`) สำหรับ **{batch_label}** (จำนวน {len(compact_holidays)} ช่วงวันหยุด)
+    return f"""คุณคือผู้เชี่ยวชาญค้นหาตั๋วเครื่องบินจาก **Trip.com** สำหรับคนไทย (วันนี้คือ {today_str})
+ใช้ Google Search ค้นหาเฉพาะข้อมูลและราคาประมาณการอ้างอิงจาก **th.trip.com / trip.com** (ใช้คำค้นอ้างอิง `site:trip.com` หรือ `Trip.com`) สำหรับเที่ยวบินไป-กลับ **บินตรงเท่านั้น** จากกรุงเทพฯ (`BKK` หรือ `DMK`) ใน **{batch_label}** ({len(compact_holidays)} ช่วงวันหยุด)
+
+เมืองเป้าหมายที่บังคับแสดงทั้งหมด **7 เมือง** (ห้ามใส่เมืองอื่นนอกเหนือจาก 7 เมืองนี้ — จีนเอาเฉพาะกวางโจว `CAN` เท่านั้น):
+{city_lines}
 
 รายการวันหยุดยาว 2027 ที่ต้องจับคู่ครบทุก `holiday_id`:
 {json.dumps(compact_holidays, ensure_ascii=False)}
@@ -482,48 +542,6 @@ def build_holiday_batch_prompt(batch_label: str, batch_holidays: list[dict[str, 
     {{
       "holiday_id": "{sample_h['holiday_id']}",
       "routes": [
-        {{
-          "country": "japan",
-          "origin": "DMK",
-          "destination": "NRT",
-          "city_th": "โตเกียว",
-          "city_en": "Tokyo",
-          "airline": "Thai AirAsia X",
-          "airline_code": "XJ",
-          "airline_type": "lowcost",
-          "est_price_thb": 13900,
-          "baggage": {{"carry_on": "7 กก.", "checked": "ไม่รวม", "checked_included": false}},
-          "depart": "{sample_h['suggested_depart']}",
-          "return": "{sample_h['suggested_return']}"
-        }},
-        {{
-          "country": "korea",
-          "origin": "BKK",
-          "destination": "ICN",
-          "city_th": "โซล",
-          "city_en": "Seoul",
-          "airline": "Jeju Air",
-          "airline_code": "7C",
-          "airline_type": "lowcost",
-          "est_price_thb": 10900,
-          "baggage": {{"carry_on": "10 กก.", "checked": "ไม่รวม", "checked_included": false}},
-          "depart": "{sample_h['suggested_depart']}",
-          "return": "{sample_h['suggested_return']}"
-        }},
-        {{
-          "country": "taiwan",
-          "origin": "DMK",
-          "destination": "TPE",
-          "city_th": "ไทเป",
-          "city_en": "Taipei",
-          "airline": "Thai AirAsia",
-          "airline_code": "FD",
-          "airline_type": "lowcost",
-          "est_price_thb": 7900,
-          "baggage": {{"carry_on": "7 กก.", "checked": "ไม่รวม", "checked_included": false}},
-          "depart": "{sample_h['suggested_depart']}",
-          "return": "{sample_h['suggested_return']}"
-        }},
         {{
           "country": "china",
           "origin": "DMK",
@@ -537,6 +555,20 @@ def build_holiday_batch_prompt(batch_label: str, batch_holidays: list[dict[str, 
           "baggage": {{"carry_on": "7 กก.", "checked": "ไม่รวม", "checked_included": false}},
           "depart": "{sample_h['suggested_depart']}",
           "return": "{sample_h['suggested_return']}"
+        }},
+        {{
+          "country": "china",
+          "origin": "BKK",
+          "destination": "CAN",
+          "city_th": "กวางโจว",
+          "city_en": "Guangzhou",
+          "airline": "China Southern",
+          "airline_code": "CZ",
+          "airline_type": "full",
+          "est_price_thb": 9900,
+          "baggage": {{"carry_on": "8 กก.", "checked": "23 กก.", "checked_included": true}},
+          "depart": "{sample_h['suggested_depart']}",
+          "return": "{sample_h['suggested_return']}"
         }}
       ]
     }}
@@ -544,10 +576,10 @@ def build_holiday_batch_prompt(batch_label: str, batch_holidays: list[dict[str, 
 }}
 
 กติกาสำคัญ (ต้องทำตามทุกข้อ):
-- `holiday_routes` ต้องมีครบทั้ง {len(compact_holidays)} `holiday_id` ด้านบน
-- ใน **ทุก `holiday_id`** ต้องมี `routes` ครบทั้ง **4 ประเทศเสมอ**: `"japan"`, `"korea"`, `"taiwan"`, `"china"` (ใช้ชื่อ key ตรงตามนี้เท่านั้น ห้ามตัด `"korea"` ออก ใส่ประเทศละ 1 เส้นทางเด่น = 4 รายการต่อวันหยุด หรือ 2 รายการถ้าอยากผสม lowcost + full)
-- ครอบคลุมเมืองยอดนิยมที่มีบินตรงจริง เช่น ญี่ปุ่น (NRT/HND/KIX/FUK/CTS/OKA), เกาหลีใต้ (ICN/PUS/CJU), ไต้หวัน (TPE/KHH), จีน (PVG/CAN/SZX/TFU/CKG/KMG/PKX)
-- ราคาเป็นจำนวนเต็ม THB, รหัสสนามบิน IATA 3 ตัวพิมพ์ใหญ่, `origin` เป็น `"BKK"` หรือ `"DMK"`, `airline_type` เป็น `"lowcost"` หรือ `"full"`"""
+- `holiday_routes` ต้องครบทั้ง {len(compact_holidays)} `holiday_id` ด้านบน
+- ใน **ทุก `holiday_id`** ต้องพยายามใส่ให้ครบทั้ง **7 เมืองเป้าหมาย** (`CAN`, `TPE`, `KHH`, `ICN`, `PUS`, `NRT`/`HND`, `KIX`) และในแต่ละเมืองให้ใส่ครบทั้ง **2 ประเภท**: `lowcost` 1 สาย + `full` 1 สาย (รวมสูงสุด 14 รายการ/วันหยุด; หากเมืองใดไม่มีบินตรงในประเภทนั้นจริงค่อยข้ามเฉพาะประเภทที่ไม่มี)
+- ห้ามใส่เมืองอื่นนอกเหนือจาก 7 เมืองนี้ (เช่น ห้ามใส่ PVG, SZX, FUK, CTS)
+- เน้นอ้างอิงราคาไป-กลับชั้นประหยัดจาก **Trip.com** เป็นจำนวนเต็ม THB, รหัสสนามบิน IATA 3 ตัวพิมพ์ใหญ่, `origin` เป็น `"BKK"` หรือ `"DMK"`, `airline_type` เป็น `"lowcost"` หรือ `"full"`"""
 
 
 # ---------------------------------------------------------------------------
@@ -576,12 +608,16 @@ def atomic_write_json(target: Path, payload: dict[str, Any]) -> None:
 # Self-test (offline, zero API calls)
 # ---------------------------------------------------------------------------
 def run_self_test() -> int:
-    print("[self-test] Checking thai_holidays_2027.json & 2-batch split...")
+    print("[self-test] Checking thai_holidays_2027.json, 7 target cities & 4-batch split...")
     holidays_ref = json.loads(HOLIDAYS_PATH.read_text(encoding="utf-8"))
     assert holidays_ref["year"] == 2027
     assert len(holidays_ref["long_weekends"]) == 13
+    cities = get_target_cities(holidays_ref)
+    assert len(cities) == 7, f"Expected 7 target cities, got {len(cities)}"
+    china_airports = [a for c in cities if c["country"] == "china" for a in c["airports"]]
+    assert china_airports == ["CAN"], f"Expected China to have only CAN, got {china_airports}"
     batches = split_holiday_batches(holidays_ref)
-    assert len(batches) == 2, f"Expected 2 batches, got {len(batches)}"
+    assert len(batches) == 4, f"Expected 4 batches, got {len(batches)}"
     total_batched = sum(len(items) for _, items in batches)
     assert total_batched == 13, f"Expected all 13 holidays in batches, got {total_batched}"
 
@@ -616,7 +652,7 @@ def run_self_test() -> int:
 # Main
 # ---------------------------------------------------------------------------
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Update data/deals.json for all 13 Thai 2027 long weekends in 2 Gemini calls.")
+    parser = argparse.ArgumentParser(description="Update data/deals.json for 13 Thai 2027 long weekends × 7 cities (LCC & Full, Trip.com).")
     parser.add_argument("--model", default=DEFAULT_MODEL, help=f"Gemini model name (env: GEMINI_MODEL, default: {DEFAULT_MODEL})")
     parser.add_argument("--call-delay", type=float, default=DEFAULT_CALL_DELAY, help=f"Seconds to sleep between API calls (default: {DEFAULT_CALL_DELAY:.0f}s)")
     parser.add_argument("--dry-run", action="store_true", help="Run Gemini & validate without overwriting data/deals.json")
@@ -660,7 +696,7 @@ def main() -> int:
     now_bkk = dt.datetime.now(BKK_TZ).replace(microsecond=0)
     today_str = now_bkk.date().isoformat()
     print(
-        f"[info] Starting daily holiday scan ({now_bkk.isoformat()}) "
+        f"[info] Starting Trip.com 7-city holiday scan ({now_bkk.isoformat()}) "
         f"model={model_name} batches={len(batches)} total_holidays={sum(len(b) for _, b in batches)} "
         f"delay={call_delay:.0f}s backoff_429={RATE_LIMIT_BACKOFF_SECONDS}"
     )
@@ -673,21 +709,22 @@ def main() -> int:
             if idx > 1 and call_delay > 0:
                 print(f"[info] Sleeping {call_delay:.0f}s before batch {idx}/{len(batches)} to avoid per-minute rate limits...")
                 time.sleep(call_delay)
-            print(f"[info] [{idx}/{len(batches)}] Scanning {label} ({len(batch_holidays)} holidays)...")
-            raw_batch = call_gemini_grounded(client, model_name, build_holiday_batch_prompt(label, batch_holidays, today_str))
-            all_holiday_trips.extend(normalize_holiday_batch(raw_batch, batch_holidays))
+            print(f"[info] [{idx}/{len(batches)}] Scanning {label} ({len(batch_holidays)} holidays · 7 cities · LCC & Full · Trip.com)...")
+            prompt = build_holiday_batch_prompt(label, batch_holidays, today_str, holidays_ref)
+            raw_batch = call_gemini_grounded(client, model_name, prompt)
+            all_holiday_trips.extend(normalize_holiday_batch(raw_batch, batch_holidays, holidays_ref))
 
-        # Preserve calendar order from thai_holidays_2027.json
         order = {h["id"]: i for i, h in enumerate(holidays_ref["long_weekends"])}
         all_holiday_trips.sort(key=lambda x: order.get(x["id"], 999))
 
         payload = {
-            "title": "ทริปไม่ต้องลางาน & หยุดยาว 2027 · BKK/DMK Direct",
+            "title": "ทริปไม่ต้องลางาน & หยุดยาว 2027 · BKK/DMK Direct (Trip.com)",
             "last_updated": now_bkk.isoformat(),
             "currency": "THB",
             "data_note": (
-                "อัปเดตอัตโนมัติครบทั้ง 13 ช่วงวันหยุดยาวปี 2027 ด้วย Gemini + Google Search Grounding — "
-                "ราคาไป-กลับบินตรงโดยประมาณ อาจเปลี่ยนแปลงได้ กรุณากดลิงก์เช็กราคาจริงก่อนจอง"
+                "อัปเดตอัตโนมัติอ้างอิงจาก Trip.com · ครบทั้ง 13 ช่วงวันหยุดยาว 2027 · "
+                "7 เมือง (กวางโจว ไทเป เกาสง อินชอน ปูซาน โตเกียว โอซาก้า) ทั้ง Low-cost และ Full Service — "
+                "ราคาไป-กลับบินตรงโดยประมาณ กรุณากดปุ่ม Trip.com เพื่อเช็กราคาจริงก่อนจอง"
             ),
             "countries": COUNTRIES_META,
             "holiday_trips": all_holiday_trips,
