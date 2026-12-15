@@ -37,7 +37,7 @@ HOLIDAYS_PATH = DATA_DIR / "thai_holidays_2027.json"
 DEALS_PATH = DATA_DIR / "deals.json"
 
 BKK_TZ = dt.timezone(dt.timedelta(hours=7))
-DEFAULT_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+DEFAULT_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 COUNTRIES_META = [
     {

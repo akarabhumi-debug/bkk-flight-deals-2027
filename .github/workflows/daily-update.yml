@@ -9,7 +9,7 @@ on:
       model:
         description: "Gemini model override (optional)"
         required: false
-        default: "gemini-2.5-flash"
+        default: "gemini-3.5-flash-lite"
 
 permissions:
   contents: write
@@ -39,8 +39,8 @@ jobs:
       - name: Scan & update data/deals.json via Gemini Search Grounding
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ inputs.model || 'gemini-2.5-flash' }}
-        run: python scripts/update_deals.py
+          GEMINI_MODEL: ${{ inputs.model || 'gemini-3.5-flash-lite' }}
+        run: python -u scripts/update_deals.py
 
       - name: Double-check JSON validity
         run: python scripts/update_deals.py --validate-file data/deals.json
