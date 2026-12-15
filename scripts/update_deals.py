@@ -37,7 +37,10 @@ HOLIDAYS_PATH = DATA_DIR / "thai_holidays_2027.json"
 DEALS_PATH = DATA_DIR / "deals.json"
 
 BKK_TZ = dt.timezone(dt.timedelta(hours=7))
-DEFAULT_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+DEFAULT_MODEL = (os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
+DEFAULT_CALL_DELAY = float(os.environ.get("GEMINI_CALL_DELAY", "18"))
+RATE_LIMIT_BACKOFF_SECONDS = (20, 45)
+TRANSIENT_BACKOFF_SECONDS = (4, 10)
 
 COUNTRIES_META = [
     {
@@ -659,10 +662,29 @@ def normalize_holidays_and_hotels(
 
 
 # ---------------------------------------------------------------------------
-# Gemini API Calls (with Google Search Grounding)
+# Gemini API Calls (with Google Search Grounding + 429 Backoff)
 # ---------------------------------------------------------------------------
-def call_gemini_grounded(client: Any, model: str, prompt: str, retries: int = 3) -> dict[str, Any]:
-    """Call Gemini with Google Search Grounding enabled and return parsed JSON."""
+def is_rate_limit_error(exc: Exception) -> bool:
+    """Return True if the exception represents HTTP 429 / RESOURCE_EXHAUSTED."""
+    msg = str(exc).upper()
+    code = getattr(exc, "code", None) or getattr(exc, "status_code", None)
+    return code == 429 or "429" in msg or "RESOURCE_EXHAUSTED" in msg or "QUOTA" in msg
+
+
+def parse_retry_delay_seconds(exc: Exception) -> float | None:
+    """Extract server-suggested retry delay (if present in error message)."""
+    m = re.search(r"retry\s+(?:in|after)\s+(\d+(?:\.\d+)?)\s*s", str(exc), flags=re.IGNORECASE)
+    return float(m.group(1)) if m else None
+
+
+def call_gemini_grounded(
+    client: Any,
+    model: str,
+    prompt: str,
+    retries: int = 3,
+    sleep_fn: Any = time.sleep,
+) -> dict[str, Any]:
+    """Call Gemini with Google Search Grounding enabled and 429 exponential backoff (20s, 45s)."""
     from google.genai import types
 
     last_err: Exception | None = None
@@ -679,45 +701,74 @@ def call_gemini_grounded(client: Any, model: str, prompt: str, retries: int = 3)
             return extract_json_object(response.text or "")
         except Exception as exc:  # noqa: BLE001
             last_err = exc
-            print(f"[warn] Gemini attempt {attempt}/{retries} failed: {exc}", file=sys.stderr)
+            rate_limited = is_rate_limit_error(exc)
             if attempt < retries:
-                time.sleep(2**attempt)
+                idx = min(attempt - 1, len(RATE_LIMIT_BACKOFF_SECONDS) - 1)
+                if rate_limited:
+                    wait_sec = float(RATE_LIMIT_BACKOFF_SECONDS[idx])
+                    hint = parse_retry_delay_seconds(exc)
+                    if hint is not None:
+                        wait_sec = min(90.0, max(wait_sec, hint))
+                    print(
+                        f"[warn] Rate limit 429 (attempt {attempt}/{retries}) — waiting {wait_sec:.0f}s before retry: {exc}",
+                        file=sys.stderr,
+                    )
+                else:
+                    wait_sec = float(TRANSIENT_BACKOFF_SECONDS[min(attempt - 1, len(TRANSIENT_BACKOFF_SECONDS) - 1)])
+                    print(
+                        f"[warn] Gemini attempt {attempt}/{retries} failed — waiting {wait_sec:.0f}s before retry: {exc}",
+                        file=sys.stderr,
+                    )
+                sleep_fn(wait_sec)
+            else:
+                print(f"[warn] Gemini attempt {attempt}/{retries} failed: {exc}", file=sys.stderr)
     raise RuntimeError(f"Gemini API failed after {retries} attempts: {last_err}")
 
 
-def build_country_prompt(meta: dict[str, Any], today_str: str) -> str:
+def build_all_countries_prompt(today_str: str) -> str:
+    """Single batched prompt covering all 4 countries to minimize API calls & RPM usage."""
+    country_lines = "\n".join(
+        f"- `{m['id']}` ({m['name_th']} / {m['name_en']}): เมืองเป้าหมาย {m['cities_hint']} (ค่าโหลดกระเป๋า 20 กก. ไป-กลับมาตรฐาน ~{m['default_bag_addon']} บาท)"
+        for m in COUNTRIES_META
+    )
     return f"""คุณคือผู้เชี่ยวชาญค้นหาตั๋วเครื่องบินราคาประหยัดในไทย (วันนี้คือ {today_str})
-ใช้ Google Search ค้นหาข้อมูลล่าสุดของเที่ยวบินไป-กลับ **บินตรงเท่านั้น** จากกรุงเทพฯ (BKK และ DMK) ไปประเทศ **{meta['name_th']} ({meta['name_en']})** สำหรับเดินทางในปี **2027** (ทริปยืดหยุ่น 3–7 วัน)
+ใช้ Google Search ค้นหาข้อมูลล่าสุดของเที่ยวบินไป-กลับ **บินตรงเท่านั้น** จากกรุงเทพฯ (BKK และ DMK) ไปทั้ง 4 ประเทศเป้าหมายสำหรับเดินทางในปี **2027** (ทริปยืดหยุ่น 3–7 วัน)
 
-เมืองและสนามบินเป้าหมายที่ควรครอบคลุม: {meta['cities_hint']}
+ประเทศและเมืองเป้าหมาย:
+{country_lines}
 
 ตอบกลับเป็น **JSON Object เพียงก้อนเดียวเท่านั้น** (ห้ามมีข้อความอื่นนอก JSON) ตามโครงสร้างนี้:
 {{
-  "comparison_note": "สรุปเปรียบเทียบ Low-cost (รวมกระเป๋าโหลด 20 กก.) vs Full Service ของประเทศนี้เป็นภาษาไทย 2-3 ประโยค",
-  "alternative_airports": [
-    {{"from": "สนามบินหลัก", "to": "สนามบินทางเลือกที่ถูกกว่า", "saving": 1000, "detail": "อธิบายสั้นๆ"}}
-  ],
-  "tips": ["เคล็ดลับการจอง 1", "เคล็ดลับการจอง 2", "เคล็ดลับการจอง 3"],
-  "cities": [
+  "countries": [
     {{
-      "id": "tokyo",
-      "name_th": "โตเกียว",
-      "name_en": "Tokyo",
-      "airports": [{{"code": "NRT", "name": "Narita International"}}],
-      "deals": [
+      "id": "japan",
+      "comparison_note": "สรุปเปรียบเทียบ Low-cost (รวมกระเป๋าโหลด 20 กก.) vs Full Service ของประเทศนี้เป็นภาษาไทย 2 ประโยค",
+      "alternative_airports": [
+        {{"from": "สนามบินหลัก", "to": "สนามบินทางเลือกที่ถูกกว่า", "saving": 1000, "detail": "อธิบายสั้นๆ"}}
+      ],
+      "tips": ["เคล็ดลับการจอง 1", "เคล็ดลับการจอง 2", "เคล็ดลับการจอง 3"],
+      "cities": [
         {{
-          "destination_airport": "NRT",
-          "origin": "DMK",
-          "airline": "Thai AirAsia X",
-          "airline_code": "XJ",
-          "airline_type": "lowcost",
-          "price_thb": 8990,
-          "travel_window": {{"from": "2027-05-15", "to": "2027-06-30"}},
-          "trip_days": {{"min": 4, "max": 6}},
-          "sample_dates": {{"depart": "2027-05-20", "return": "2027-05-25"}},
-          "baggage": {{"carry_on": "7 กก.", "checked": "ไม่รวม", "checked_included": false, "addon_20kg_roundtrip_thb": {meta['default_bag_addon']}}},
-          "source": {{"name": "Google Flights", "url": "https://www.google.com/travel/flights"}},
-          "note": "หมายเหตุสั้นๆ ถ้ามี"
+          "id": "tokyo",
+          "name_th": "โตเกียว",
+          "name_en": "Tokyo",
+          "airports": [{{"code": "NRT", "name": "Narita International"}}],
+          "deals": [
+            {{
+              "destination_airport": "NRT",
+              "origin": "DMK",
+              "airline": "Thai AirAsia X",
+              "airline_code": "XJ",
+              "airline_type": "lowcost",
+              "price_thb": 8990,
+              "travel_window": {{"from": "2027-05-15", "to": "2027-06-30"}},
+              "trip_days": {{"min": 4, "max": 6}},
+              "sample_dates": {{"depart": "2027-05-20", "return": "2027-05-25"}},
+              "baggage": {{"carry_on": "7 กก.", "checked": "ไม่รวม", "checked_included": false, "addon_20kg_roundtrip_thb": 3600}},
+              "source": {{"name": "Google Flights", "url": "https://www.google.com/travel/flights"}},
+              "note": "หมายเหตุสั้นๆ ถ้ามี"
+            }}
+          ]
         }}
       ]
     }}
@@ -725,9 +776,26 @@ def build_country_prompt(meta: dict[str, Any], today_str: str) -> str:
 }}
 
 กติกาสำคัญ:
-- แต่ละเมืองให้ใส่ 2–4 ดีล (ผสมทั้ง lowcost และ full ถ้ามีบินตรงจริง) ราคาเป็นจำนวนเต็ม THB (ไป-กลับ/คน)
-- `origin` ต้องเป็น "BKK" หรือ "DMK" เท่านั้น, `airline_type` เป็น "lowcost" หรือ "full"
-- รหัสสนามบินต้องเป็น IATA 3 ตัวพิมพ์ใหญ่ และวันที่ต้องเป็น ISO `YYYY-MM-DD` ในปี 2027 โดย `return` > `depart`"""
+- `countries` ต้องมีครบทั้ง 4 ประเทศ (`japan`, `korea`, `taiwan`, `china`)
+- แต่ละประเทศมีเมืองหลักอย่างน้อย 2–4 เมือง (ญี่ปุ่น/จีนใส่เมืองหลักยอดนิยม 3–5 เมือง), แต่ละเมืองมี 2–3 ดีล (ผสม lowcost และ full ถ้ามีบินตรง)
+- ราคาเป็นจำนวนเต็ม THB (ไป-กลับ/คน), `origin` เป็น "BKK" หรือ "DMK", `airline_type` เป็น "lowcost" หรือ "full"
+- รหัสสนามบินต้องเป็น IATA 3 ตัวพิมพ์ใหญ่ และวันที่เป็น ISO `YYYY-MM-DD` ในปี 2027 โดย `return` > `depart`"""
+
+
+def normalize_all_countries(raw_batch: dict[str, Any], today_str: str) -> list[dict[str, Any]]:
+    """Normalize a batched 4-country response into ordered country objects."""
+    by_id: dict[str, dict[str, Any]] = {}
+    items = raw_batch.get("countries") if isinstance(raw_batch.get("countries"), list) else []
+    for item in items:
+        cid = str(item.get("id", "")).strip().lower()
+        if cid in REQUIRED_COUNTRY_IDS:
+            by_id[cid] = item
+
+    missing = [m["id"] for m in COUNTRIES_META if m["id"] not in by_id]
+    if missing:
+        raise ValueError(f"Batched country scan missing countries: {missing}")
+
+    return [normalize_country(by_id[meta["id"]], meta, today_str) for meta in COUNTRIES_META]
 
 
 def build_holidays_hotels_prompt(holidays_ref: dict[str, Any], today_str: str) -> str:
@@ -842,6 +910,13 @@ def run_self_test() -> int:
     bad_errors = validate_deals({"title": "broken"}, holidays_ref)
     assert len(bad_errors) > 0, "Invalid payload must be rejected"
 
+    print("[self-test] Checking 429 exponential backoff (20s -> 45s)...")
+    assert is_rate_limit_error(RuntimeError("429 RESOURCE_EXHAUSTED"))
+    assert not is_rate_limit_error(RuntimeError("500 INTERNAL"))
+    assert parse_retry_delay_seconds(RuntimeError("Please retry in 32s.")) == 32.0
+    assert RATE_LIMIT_BACKOFF_SECONDS == (20, 45)
+    assert DEFAULT_CALL_DELAY >= 15
+
     now_bkk = dt.datetime.now(BKK_TZ).replace(microsecond=0).isoformat()
     assert now_bkk.endswith("+07:00"), f"Expected +07:00 timestamp, got {now_bkk}"
 
@@ -854,7 +929,17 @@ def run_self_test() -> int:
 # ---------------------------------------------------------------------------
 def main() -> int:
     parser = argparse.ArgumentParser(description="Update data/deals.json using Gemini API + Google Search Grounding.")
-    parser.add_argument("--model", default=DEFAULT_MODEL, help=f"Gemini model name (default: {DEFAULT_MODEL})")
+    parser.add_argument(
+        "--model",
+        default=DEFAULT_MODEL,
+        help=f"Gemini model name (env: GEMINI_MODEL, default: {DEFAULT_MODEL})",
+    )
+    parser.add_argument(
+        "--call-delay",
+        type=float,
+        default=DEFAULT_CALL_DELAY,
+        help=f"Seconds to sleep between API calls (env: GEMINI_CALL_DELAY, default: {DEFAULT_CALL_DELAY:.0f}s)",
+    )
     parser.add_argument("--dry-run", action="store_true", help="Run Gemini & validate without overwriting data/deals.json")
     parser.add_argument("--validate-file", type=Path, help="Validate an existing JSON file against the schema and exit")
     parser.add_argument("--self-test", action="store_true", help="Run offline self-tests without calling Gemini API")
@@ -890,21 +975,28 @@ def main() -> int:
         print("[error] Missing google-genai SDK. Install with: pip install -r requirements.txt", file=sys.stderr)
         return 1
 
+    model_name = (args.model or "gemini-3.5-flash-lite").strip()
+    call_delay = max(0.0, args.call_delay)
     now_bkk = dt.datetime.now(BKK_TZ).replace(microsecond=0)
     today_str = now_bkk.date().isoformat()
-    print(f"[info] Starting daily deal scan ({now_bkk.isoformat()}) using model={args.model}")
+    print(
+        f"[info] Starting daily deal scan ({now_bkk.isoformat()}) "
+        f"model={model_name} calls=2 delay={call_delay:.0f}s backoff_429={RATE_LIMIT_BACKOFF_SECONDS}"
+    )
 
     try:
         client = genai.Client(api_key=api_key)
 
-        countries_out = []
-        for meta in COUNTRIES_META:
-            print(f"[info] Scanning direct flights to {meta['name_en']}...")
-            raw_country = call_gemini_grounded(client, args.model, build_country_prompt(meta, today_str))
-            countries_out.append(normalize_country(raw_country, meta, today_str))
+        print("[info] [1/2] Scanning direct flights for all 4 countries (Japan, Korea, Taiwan, China)...")
+        raw_countries = call_gemini_grounded(client, model_name, build_all_countries_prompt(today_str))
+        countries_out = normalize_all_countries(raw_countries, today_str)
 
-        print("[info] Scanning 2027 holiday trips & hotel deals...")
-        raw_hh = call_gemini_grounded(client, args.model, build_holidays_hotels_prompt(holidays_ref, today_str))
+        if call_delay > 0:
+            print(f"[info] Sleeping {call_delay:.0f}s before next API call to avoid per-minute rate limits...")
+            time.sleep(call_delay)
+
+        print("[info] [2/2] Scanning 2027 holiday trips & hotel deals...")
+        raw_hh = call_gemini_grounded(client, model_name, build_holidays_hotels_prompt(holidays_ref, today_str))
         holiday_trips, hotels = normalize_holidays_and_hotels(raw_hh, holidays_ref)
 
         payload = {
