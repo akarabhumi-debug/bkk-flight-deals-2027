@@ -62,9 +62,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -90,9 +88,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -118,9 +114,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -146,9 +140,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -174,9 +166,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/khh/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KHH/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -202,9 +192,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -230,9 +218,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20ICN%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/icn/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-ICN/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=icn&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=icn&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -258,9 +244,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -286,9 +270,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -314,9 +296,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -342,9 +322,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -370,9 +348,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -398,9 +374,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -426,9 +400,7 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
@@ -469,9 +441,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -497,9 +467,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -525,9 +493,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -553,9 +519,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -581,9 +545,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/khh/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KHH/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -609,9 +571,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -637,9 +597,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20ICN%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/icn/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-ICN/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=icn&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=icn&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -665,9 +623,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -693,9 +649,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -721,9 +675,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -749,9 +701,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -777,9 +727,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -805,9 +753,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -833,9 +779,7 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
@@ -876,9 +820,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -904,9 +846,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -932,9 +872,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -960,9 +898,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -988,9 +924,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/khh/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KHH/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1016,9 +950,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1044,9 +976,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20ICN%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/icn/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-ICN/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=icn&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=icn&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1072,9 +1002,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1100,9 +1028,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1128,9 +1054,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1156,9 +1080,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1184,9 +1106,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1212,9 +1132,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1240,9 +1158,7 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1283,9 +1199,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1311,9 +1225,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1339,9 +1251,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1367,9 +1277,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1395,9 +1303,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/khh/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KHH/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1423,9 +1329,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1451,9 +1355,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1479,9 +1381,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1507,9 +1407,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1535,9 +1433,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1563,9 +1459,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1591,9 +1485,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1619,9 +1511,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1647,9 +1537,7 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1690,9 +1578,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1718,9 +1604,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1746,9 +1630,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1774,9 +1656,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1802,9 +1682,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/khh/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KHH/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1830,9 +1708,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1858,9 +1734,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1886,9 +1760,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1914,9 +1786,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1942,9 +1812,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1970,9 +1838,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -1998,9 +1864,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2026,9 +1890,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2054,9 +1916,7 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2097,9 +1957,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2125,9 +1983,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2153,9 +2009,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2181,9 +2035,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2209,9 +2061,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/khh/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KHH/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2237,9 +2087,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2265,9 +2113,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2293,9 +2139,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2321,9 +2165,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2349,9 +2191,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2377,9 +2217,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2405,9 +2243,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2433,9 +2269,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2461,9 +2295,7 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2504,9 +2336,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2532,9 +2362,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2560,9 +2388,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2588,9 +2414,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2616,9 +2440,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2644,9 +2466,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2672,9 +2492,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2700,9 +2518,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2728,9 +2544,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2756,9 +2570,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2784,9 +2596,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2812,9 +2622,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2840,9 +2648,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2868,9 +2674,7 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2911,9 +2715,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2939,9 +2741,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2967,9 +2767,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -2995,9 +2793,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3023,9 +2819,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3051,9 +2845,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3079,9 +2871,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3107,9 +2897,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3135,9 +2923,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3163,9 +2949,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3191,9 +2975,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3219,9 +3001,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3247,9 +3027,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3275,9 +3053,7 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3318,9 +3094,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3346,9 +3120,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3374,9 +3146,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3402,9 +3172,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3430,9 +3198,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3458,9 +3224,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3486,9 +3250,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3514,9 +3276,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3542,9 +3302,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3570,9 +3328,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3598,9 +3354,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3626,9 +3380,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3654,9 +3406,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3682,9 +3432,7 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3725,9 +3473,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3753,9 +3499,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3781,9 +3525,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3809,9 +3551,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3837,9 +3577,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/khh/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KHH/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3865,9 +3603,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3893,9 +3629,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3921,9 +3655,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3949,9 +3681,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -3977,9 +3707,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4005,9 +3733,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4033,9 +3759,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4061,9 +3785,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KIX%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/kix/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KIX/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=kix&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=kix&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4089,9 +3811,7 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4132,9 +3852,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4160,9 +3878,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4188,9 +3904,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4216,9 +3930,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4244,9 +3956,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/khh/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KHH/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4272,9 +3982,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4300,9 +4008,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4328,9 +4034,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4356,9 +4060,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4384,9 +4086,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4412,9 +4112,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4440,9 +4138,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4468,9 +4164,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KIX%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/kix/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KIX/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=kix&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=kix&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4496,9 +4190,7 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4539,9 +4231,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4567,9 +4257,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4595,9 +4283,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4623,9 +4309,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4651,9 +4335,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/khh/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KHH/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4679,9 +4361,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4707,9 +4387,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4735,9 +4413,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4763,9 +4439,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4791,9 +4465,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4819,9 +4491,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4847,9 +4517,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4875,9 +4543,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KIX%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/kix/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KIX/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=kix&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=kix&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4903,9 +4569,7 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4946,9 +4610,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
@@ -4974,9 +4636,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
@@ -5002,9 +4662,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
@@ -5030,9 +4688,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
@@ -5058,9 +4714,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/khh/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KHH/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
@@ -5086,9 +4740,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KHH%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/khh/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KHH/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
@@ -5114,9 +4766,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
@@ -5142,9 +4792,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
@@ -5170,9 +4818,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
@@ -5198,9 +4844,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
@@ -5226,9 +4870,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
@@ -5254,9 +4896,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
@@ -5282,9 +4922,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KIX%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/kix/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/DMK-KIX/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=kix&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=kix&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
@@ -5310,9 +4948,7 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
-            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
-            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"

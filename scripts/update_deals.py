@@ -136,10 +136,10 @@ def split_holiday_batches(holidays_ref: dict[str, Any]) -> list[tuple[str, list[
 
 
 # ---------------------------------------------------------------------------
-# Deterministic Deep Links
+# Deterministic Deep Links (Trip.com only)
 # ---------------------------------------------------------------------------
 def build_flight_links(origin: str, destination: str, depart: str, ret: str) -> dict[str, Any]:
-    """Build exact deep links to Google Flights, Skyscanner, Kayak, and Trip.com."""
+    """Build exact Trip.com direct round-trip flight search deep link."""
     o = origin.strip().upper()
     d = destination.strip().upper()
     if not (IATA_RE.match(o) and IATA_RE.match(d)):
@@ -149,44 +149,34 @@ def build_flight_links(origin: str, destination: str, depart: str, ret: str) -> 
     if ret_d <= dep_d:
         raise ValueError(f"Return date {ret} must be after depart date {depart}")
 
-    dd_sky = dep_d.strftime("%y%m%d")
-    rr_sky = ret_d.strftime("%y%m%d")
-    gf_q = quote(f"Flights from {o} to {d} on {depart} through {ret} nonstop")
+    trip_url = (
+        f"https://th.trip.com/flights/showfarefirst?"
+        f"dcity={o.lower()}&acity={d.lower()}&ddate={depart}&rdate={ret}"
+        f"&triptype=rt&class=y&quantity=1&curr=THB"
+    )
     return {
-        "google_flights": f"https://www.google.com/travel/flights?q={gf_q}&curr=THB&hl=th",
-        "skyscanner": (
-            f"https://www.skyscanner.co.th/transport/flights/"
-            f"{o.lower()}/{d.lower()}/{dd_sky}/{rr_sky}/"
-            f"?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB"
-        ),
-        "kayak": f"https://www.kayak.co.th/flights/{o}-{d}/{depart}/{ret}?sort=price_a&fs=stops=0",
+        "trip_com": trip_url,
         "ota": {
             "name": "Trip.com",
-            "url": (
-                f"https://th.trip.com/flights/showfarefirst?"
-                f"dcity={o.lower()}&acity={d.lower()}&ddate={depart}&rdate={ret}"
-                f"&triptype=rt&class=y&quantity=1&curr=THB"
-            ),
+            "url": trip_url,
         },
     }
 
 
 # ---------------------------------------------------------------------------
-# JSON Schema (All 13 Long Weekends)
+# JSON Schema (All 13 Long Weekends · Trip.com only)
 # ---------------------------------------------------------------------------
 LINKS_SCHEMA = {
     "type": "object",
-    "required": ["google_flights", "skyscanner", "kayak", "ota"],
+    "required": ["trip_com", "ota"],
     "properties": {
-        "google_flights": {"type": "string", "pattern": r"^https://www\.google\.com/travel/flights"},
-        "skyscanner": {"type": "string", "pattern": r"^https://www\.skyscanner\.co\.th/transport/flights/"},
-        "kayak": {"type": "string", "pattern": r"^https://www\.kayak\.co\.th/flights/"},
+        "trip_com": {"type": "string", "pattern": r"^https://th\.trip\.com/flights/"},
         "ota": {
             "type": "object",
             "required": ["name", "url"],
             "properties": {
-                "name": {"type": "string", "minLength": 1},
-                "url": {"type": "string", "pattern": r"^https://"},
+                "name": {"type": "string", "const": "Trip.com"},
+                "url": {"type": "string", "pattern": r"^https://th\.trip\.com/flights/"},
             },
         },
     },
@@ -621,12 +611,11 @@ def run_self_test() -> int:
     total_batched = sum(len(items) for _, items in batches)
     assert total_batched == 13, f"Expected all 13 holidays in batches, got {total_batched}"
 
-    print("[self-test] Checking Deep Links builder...")
+    print("[self-test] Checking Trip.com-only Deep Links builder...")
     links = build_flight_links("BKK", "KIX", "2027-05-20", "2027-05-24")
-    assert "Flights%20from%20BKK%20to%20KIX%20on%202027-05-20%20through%202027-05-24" in links["google_flights"]
-    assert "/bkk/kix/270520/270524/" in links["skyscanner"]
-    assert "/BKK-KIX/2027-05-20/2027-05-24" in links["kayak"]
-    assert "dcity=bkk&acity=kix&ddate=2027-05-20&rdate=2027-05-24" in links["ota"]["url"]
+    assert set(links.keys()) == {"trip_com", "ota"}, f"Unexpected link keys: {links.keys()}"
+    assert "dcity=bkk&acity=kix&ddate=2027-05-20&rdate=2027-05-24" in links["trip_com"]
+    assert links["ota"] == {"name": "Trip.com", "url": links["trip_com"]}
 
     print("[self-test] Checking JSON extraction, country aliases & 429 backoff...")
     assert extract_json_object('Result:\n```json\n{"ok": true}\n```') == {"ok": True}

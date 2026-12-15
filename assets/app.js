@@ -220,7 +220,7 @@
           const bagText = r.baggage.checked_included
             ? `<span class="font-medium text-emerald-700">โหลด ${esc(r.baggage.checked)} ✓</span>`
             : `<span class="text-muted">ถือขึ้นเครื่อง ${esc(r.baggage.carry_on)}</span>`;
-          const tripUrl = r.links?.ota?.url || r.links?.google_flights || '#';
+          const tripUrl = r.links?.trip_com || r.links?.ota?.url || 'https://th.trip.com/flights/';
           return `
             <div class="flex items-center justify-between gap-2 border-t border-line/70 py-2 first:border-t-0 first:pt-1.5 last:pb-0">
               <div class="min-w-0 flex-1">
