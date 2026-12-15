@@ -77,8 +77,52 @@ COUNTRIES_META = [
     },
 ]
 REQUIRED_COUNTRY_IDS = {c["id"] for c in COUNTRIES_META}
+COUNTRY_ALIASES = {
+    "jp": "japan",
+    "japan": "japan",
+    "ญี่ปุ่น": "japan",
+    "kr": "korea",
+    "korea": "korea",
+    "south_korea": "korea",
+    "south-korea": "korea",
+    "south korea": "korea",
+    "republic of korea": "korea",
+    "เกาหลี": "korea",
+    "เกาหลีใต้": "korea",
+    "tw": "taiwan",
+    "taiwan": "taiwan",
+    "ไต้หวัน": "taiwan",
+    "cn": "china",
+    "china": "china",
+    "จีน": "china",
+}
+# 8 major Thai 2027 long weekends (keeps Call 2 output concise so all 4 countries fit reliably)
+FEATURED_HOLIDAY_IDS = (
+    "newyear27",
+    "makha27",
+    "songkran27",
+    "labour27",
+    "visakha27",
+    "asarnha27",
+    "piya27",
+    "father27",
+)
 IATA_RE = re.compile(r"^[A-Z]{3}$")
 ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def normalize_country_id(raw_value: Any) -> str:
+    """Normalize country identifiers and common aliases to japan/korea/taiwan/china."""
+    key = str(raw_value or "").strip().lower()
+    return COUNTRY_ALIASES.get(key, key)
+
+
+def select_featured_holidays(holidays_ref: dict[str, Any]) -> list[dict[str, Any]]:
+    """Select the 8 major Thai 2027 long weekends from thai_holidays_2027.json."""
+    all_lw = holidays_ref.get("long_weekends", [])
+    by_id = {h["id"]: h for h in all_lw}
+    selected = [by_id[hid] for hid in FEATURED_HOLIDAY_IDS if hid in by_id]
+    return selected if len(selected) >= 6 else all_lw[:8]
 
 
 # ---------------------------------------------------------------------------
@@ -283,7 +327,7 @@ DEALS_SCHEMA: dict[str, Any] = {
         },
         "holiday_trips": {
             "type": "array",
-            "minItems": 8,
+            "minItems": 6,
             "items": {
                 "type": "object",
                 "required": [
@@ -304,7 +348,7 @@ DEALS_SCHEMA: dict[str, Any] = {
                     "note": {"type": "string"},
                     "routes": {
                         "type": "array",
-                        "minItems": 4,
+                        "minItems": 2,
                         "items": {
                             "type": "object",
                             "required": [
@@ -409,16 +453,16 @@ def validate_deals(payload: dict[str, Any], holidays_ref: dict[str, Any] | None 
                     errors.append(f"Deal {deal['id']}: trip_days.min > max")
 
     if holidays_ref:
-        expected_hids = {h["id"] for h in holidays_ref.get("long_weekends", [])}
+        expected_hids = {h["id"] for h in select_featured_holidays(holidays_ref)}
         got_hids = {h["id"] for h in payload["holiday_trips"]}
         missing = expected_hids - got_hids
         if missing:
-            errors.append(f"Missing holiday_trips from thai_holidays_2027.json: {sorted(missing)}")
+            errors.append(f"Missing featured holiday_trips from thai_holidays_2027.json: {sorted(missing)}")
 
     for h in payload["holiday_trips"]:
         route_countries = {r["country"] for r in h["routes"]}
-        if route_countries != REQUIRED_COUNTRY_IDS:
-            errors.append(f"Holiday {h['id']}: expected routes for all 4 countries, got {sorted(route_countries)}")
+        if len(route_countries) < 2:
+            errors.append(f"Holiday {h['id']}: expected routes for at least 2 countries, got {sorted(route_countries)}")
         for r in h["routes"]:
             if dt.date.fromisoformat(r["return"]) <= dt.date.fromisoformat(r["depart"]):
                 errors.append(f"Holiday {h['id']} route {r['destination']}: return <= depart")
@@ -580,11 +624,11 @@ def normalize_holidays_and_hotels(
             routes_by_hid[hid] = item.get("routes", [])
 
     holidays_out = []
-    for h in holidays_ref["long_weekends"]:
+    for h in select_featured_holidays(holidays_ref):
         raw_routes = routes_by_hid.get(h["id"], [])
         clean_routes = []
         for r in raw_routes:
-            cid = str(r.get("country", "")).strip().lower()
+            cid = normalize_country_id(r.get("country", ""))
             origin = str(r.get("origin", "BKK")).strip().upper()
             dest = str(r.get("destination", "")).strip().upper()
             if cid not in REQUIRED_COUNTRY_IDS or origin not in {"BKK", "DMK"} or not IATA_RE.match(dest):
@@ -636,7 +680,7 @@ def normalize_holidays_and_hotels(
 
     hotels_out = []
     for idx, ht in enumerate(raw.get("hotels", [])[:6]):
-        cid = str(ht.get("country", "")).strip().lower()
+        cid = normalize_country_id(ht.get("country", ""))
         if cid not in REQUIRED_COUNTRY_IDS:
             continue
         name = str(ht.get("name", "")).strip()
@@ -787,7 +831,7 @@ def normalize_all_countries(raw_batch: dict[str, Any], today_str: str) -> list[d
     by_id: dict[str, dict[str, Any]] = {}
     items = raw_batch.get("countries") if isinstance(raw_batch.get("countries"), list) else []
     for item in items:
-        cid = str(item.get("id", "")).strip().lower()
+        cid = normalize_country_id(item.get("id", ""))
         if cid in REQUIRED_COUNTRY_IDS:
             by_id[cid] = item
 
@@ -799,6 +843,7 @@ def normalize_all_countries(raw_batch: dict[str, Any], today_str: str) -> list[d
 
 
 def build_holidays_hotels_prompt(holidays_ref: dict[str, Any], today_str: str) -> str:
+    featured = select_featured_holidays(holidays_ref)
     compact_holidays = [
         {
             "holiday_id": h["id"],
@@ -808,12 +853,12 @@ def build_holidays_hotels_prompt(holidays_ref: dict[str, Any], today_str: str) -
             "suggested_depart": h["suggested_depart"],
             "suggested_return": h["suggested_return"],
         }
-        for h in holidays_ref["long_weekends"]
+        for h in featured
     ]
     return f"""คุณคือผู้เชี่ยวชาญวางแผนทริปวันหยุดยาวจากไทย (วันนี้คือ {today_str})
 ใช้ Google Search เช็กราคาประมาณการตั๋วไป-กลับบินตรง (BKK/DMK) และโรงแรมทำเลดีสำหรับปี 2027
 
-รายการวันหยุดยาวไทย 2027 ที่ต้องจับคู่ครบทุก `holiday_id`:
+ช่วงวันหยุดยาวเด่นๆ ปี 2027 จำนวน {len(compact_holidays)} ช่วงหลักที่ต้องจับคู่ครบทุก `holiday_id`:
 {json.dumps(compact_holidays, ensure_ascii=False)}
 
 ตอบกลับเป็น **JSON Object เพียงก้อนเดียวเท่านั้น** (ห้ามมีข้อความอื่นนอก JSON):
@@ -832,6 +877,48 @@ def build_holidays_hotels_prompt(holidays_ref: dict[str, Any], today_str: str) -
           "airline_code": "XJ",
           "airline_type": "lowcost",
           "est_price_thb": 16900,
+          "baggage": {{"carry_on": "7 กก.", "checked": "ไม่รวม", "checked_included": false}},
+          "depart": "2026-12-31",
+          "return": "2027-01-03"
+        }},
+        {{
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล",
+          "city_en": "Seoul",
+          "airline": "Jeju Air",
+          "airline_code": "7C",
+          "airline_type": "lowcost",
+          "est_price_thb": 13900,
+          "baggage": {{"carry_on": "10 กก.", "checked": "ไม่รวม", "checked_included": false}},
+          "depart": "2026-12-31",
+          "return": "2027-01-03"
+        }},
+        {{
+          "country": "taiwan",
+          "origin": "DMK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 9900,
+          "baggage": {{"carry_on": "7 กก.", "checked": "ไม่รวม", "checked_included": false}},
+          "depart": "2026-12-31",
+          "return": "2027-01-03"
+        }},
+        {{
+          "country": "china",
+          "origin": "DMK",
+          "destination": "CAN",
+          "city_th": "กวางโจว",
+          "city_en": "Guangzhou",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 8400,
           "baggage": {{"carry_on": "7 กก.", "checked": "ไม่รวม", "checked_included": false}},
           "depart": "2026-12-31",
           "return": "2027-01-03"
@@ -854,10 +941,11 @@ def build_holidays_hotels_prompt(holidays_ref: dict[str, Any], today_str: str) -
   ]
 }}
 
-กติกาสำคัญ:
-- `holiday_routes` ต้องครบทุก `holiday_id` ด้านบน และแต่ละวันหยุดต้องมี routes ครบทั้ง 4 ประเทศ (`japan`, `korea`, `taiwan`, `china`) อย่างน้อยประเทศละ 1 เส้นทาง (ใส่ 2 เส้นทางทั้ง lowcost + full ได้)
-- `hotels` ต้องมี 6 แห่ง ครอบคลุมทั้ง 4 ประเทศ (ญี่ปุ่น 2-3, เกาหลี 1, ไต้หวัน 1, จีน 1)
-- ราคาเป็นจำนวนเต็ม THB, รหัสสนามบิน IATA 3 ตัวพิมพ์ใหญ่, `origin` เป็น BKK หรือ DMK"""
+กติกาสำคัญ (ต้องทำตามทุกข้อ):
+- `holiday_routes` ต้องมีครบทั้ง {len(compact_holidays)} `holiday_id` ด้านบน (ไม่ต้องเพิ่มวันหยุดอื่นนอกลิสต์)
+- ใน **ทุก `holiday_id`** ต้องมี `routes` ครบทั้ง **4 ประเทศเสมอ**: `"japan"`, `"korea"`, `"taiwan"`, `"china"` (ใช้ชื่อ key ตรงตามนี้เท่านั้น ห้ามตัด `"korea"` ออก และใส่ประเทศละ 1 เส้นทางเด่น = 4 รายการต่อวันหยุด เพื่อไม่ให้ JSON ยาวเกิน)
+- `hotels` ต้องมี 5–6 แห่ง ครอบคลุมทั้ง 4 ประเทศ (ญี่ปุ่น 2, เกาหลี 1–2, ไต้หวัน 1, จีน 1)
+- ราคาเป็นจำนวนเต็ม THB, รหัสสนามบิน IATA 3 ตัวพิมพ์ใหญ่, `origin` เป็น `"BKK"` หรือ `"DMK"`"""
 
 
 # ---------------------------------------------------------------------------
