@@ -4,7 +4,7 @@
   "timezone": "Asia/Bangkok",
   "source_note": "อ้างอิงวันหยุดราชการและวันหยุดตามประเพณีของสถาบันการเงิน (ธปท.) ปี พ.ศ. 2570 (2027) — วันหยุดพิเศษตามมติ ครม. และวันพืชมงคลอาจมีการประกาศเพิ่มเติม",
   "target_cities": [
-    {"country": "china", "city_th": "กวางโจว", "city_en": "Guangzhou", "airports": ["CAN"]},
+    {"country": "china", "city_th": "ปักกิ่ง", "city_en": "Beijing", "airports": ["PKX", "PEK"]},
     {"country": "taiwan", "city_th": "ไทเป", "city_en": "Taipei", "airports": ["TPE"]},
     {"country": "taiwan", "city_th": "เกาสง", "city_en": "Kaohsiung", "airports": ["KHH"]},
     {"country": "korea", "city_th": "โซล (อินชอน)", "city_en": "Seoul", "airports": ["ICN"]},

@@ -76,7 +76,7 @@ ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
 DEFAULT_TARGET_CITIES = [
-    {"country": "china", "city_th": "กวางโจว", "city_en": "Guangzhou", "airports": ["CAN"]},
+    {"country": "china", "city_th": "ปักกิ่ง", "city_en": "Beijing", "airports": ["PKX", "PEK"]},
     {"country": "taiwan", "city_th": "ไทเป", "city_en": "Taipei", "airports": ["TPE"]},
     {"country": "taiwan", "city_th": "เกาสง", "city_en": "Kaohsiung", "airports": ["KHH"]},
     {"country": "korea", "city_th": "โซล (อินชอน)", "city_en": "Seoul", "airports": ["ICN"]},
@@ -520,7 +520,7 @@ def build_holiday_batch_prompt(
     return f"""คุณคือผู้เชี่ยวชาญค้นหาตั๋วเครื่องบินจาก **Trip.com** สำหรับคนไทย (วันนี้คือ {today_str})
 ใช้ Google Search ค้นหาเฉพาะข้อมูลและราคาประมาณการอ้างอิงจาก **th.trip.com / trip.com** (ใช้คำค้นอ้างอิง `site:trip.com` หรือ `Trip.com`) สำหรับเที่ยวบินไป-กลับ **บินตรงเท่านั้น** จากกรุงเทพฯ (`BKK` หรือ `DMK`) ใน **{batch_label}** ({len(compact_holidays)} ช่วงวันหยุด)
 
-เมืองเป้าหมายที่บังคับแสดงทั้งหมด **7 เมือง** (ห้ามใส่เมืองอื่นนอกเหนือจาก 7 เมืองนี้ — จีนเอาเฉพาะกวางโจว `CAN` เท่านั้น):
+เมืองเป้าหมายที่บังคับแสดงทั้งหมด **7 เมือง** (ห้ามใส่เมืองอื่นนอกเหนือจาก 7 เมืองนี้ — จีนเอาเฉพาะปักกิ่ง `PKX`/`PEK` เท่านั้น):
 {city_lines}
 
 รายการวันหยุดยาว 2027 ที่ต้องจับคู่ครบทุก `holiday_id`:
@@ -535,13 +535,13 @@ def build_holiday_batch_prompt(
         {{
           "country": "china",
           "origin": "DMK",
-          "destination": "CAN",
-          "city_th": "กวางโจว",
-          "city_en": "Guangzhou",
+          "destination": "PKX",
+          "city_th": "ปักกิ่ง",
+          "city_en": "Beijing",
           "airline": "Thai AirAsia",
           "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 6900,
+          "est_price_thb": 8900,
           "baggage": {{"carry_on": "7 กก.", "checked": "ไม่รวม", "checked_included": false}},
           "depart": "{sample_h['suggested_depart']}",
           "return": "{sample_h['suggested_return']}"
@@ -549,14 +549,14 @@ def build_holiday_batch_prompt(
         {{
           "country": "china",
           "origin": "BKK",
-          "destination": "CAN",
-          "city_th": "กวางโจว",
-          "city_en": "Guangzhou",
-          "airline": "China Southern",
-          "airline_code": "CZ",
+          "destination": "PEK",
+          "city_th": "ปักกิ่ง",
+          "city_en": "Beijing",
+          "airline": "Air China",
+          "airline_code": "CA",
           "airline_type": "full",
-          "est_price_thb": 9900,
-          "baggage": {{"carry_on": "8 กก.", "checked": "23 กก.", "checked_included": true}},
+          "est_price_thb": 13500,
+          "baggage": {{"carry_on": "5 กก.", "checked": "23 กก.", "checked_included": true}},
           "depart": "{sample_h['suggested_depart']}",
           "return": "{sample_h['suggested_return']}"
         }}
@@ -567,8 +567,8 @@ def build_holiday_batch_prompt(
 
 กติกาสำคัญ (ต้องทำตามทุกข้อ):
 - `holiday_routes` ต้องครบทั้ง {len(compact_holidays)} `holiday_id` ด้านบน
-- ใน **ทุก `holiday_id`** ต้องพยายามใส่ให้ครบทั้ง **7 เมืองเป้าหมาย** (`CAN`, `TPE`, `KHH`, `ICN`, `PUS`, `NRT`/`HND`, `KIX`) และในแต่ละเมืองให้ใส่ครบทั้ง **2 ประเภท**: `lowcost` 1 สาย + `full` 1 สาย (รวมสูงสุด 14 รายการ/วันหยุด; หากเมืองใดไม่มีบินตรงในประเภทนั้นจริงค่อยข้ามเฉพาะประเภทที่ไม่มี)
-- ห้ามใส่เมืองอื่นนอกเหนือจาก 7 เมืองนี้ (เช่น ห้ามใส่ PVG, SZX, FUK, CTS)
+- ใน **ทุก `holiday_id`** ต้องพยายามใส่ให้ครบทั้ง **7 เมืองเป้าหมาย** (`PKX`/`PEK`, `TPE`, `KHH`, `ICN`, `PUS`, `NRT`/`HND`, `KIX`) และในแต่ละเมืองให้ใส่ครบทั้ง **2 ประเภท**: `lowcost` 1 สาย + `full` 1 สาย (รวมสูงสุด 14 รายการ/วันหยุด; หากเมืองใดไม่มีบินตรงในประเภทนั้นจริงค่อยข้ามเฉพาะประเภทที่ไม่มี)
+- ห้ามใส่เมืองอื่นนอกเหนือจาก 7 เมืองนี้ (เช่น ห้ามใส่ CAN, PVG, SZX, FUK, CTS)
 - เน้นอ้างอิงราคาไป-กลับชั้นประหยัดจาก **Trip.com** เป็นจำนวนเต็ม THB, รหัสสนามบิน IATA 3 ตัวพิมพ์ใหญ่, `origin` เป็น `"BKK"` หรือ `"DMK"`, `airline_type` เป็น `"lowcost"` หรือ `"full"`"""
 
 
@@ -605,7 +605,7 @@ def run_self_test() -> int:
     cities = get_target_cities(holidays_ref)
     assert len(cities) == 7, f"Expected 7 target cities, got {len(cities)}"
     china_airports = [a for c in cities if c["country"] == "china" for a in c["airports"]]
-    assert china_airports == ["CAN"], f"Expected China to have only CAN, got {china_airports}"
+    assert set(china_airports) == {"PKX", "PEK"}, f"Expected China to have PKX/PEK, got {china_airports}"
     batches = split_holiday_batches(holidays_ref)
     assert len(batches) == 4, f"Expected 4 batches, got {len(batches)}"
     total_batched = sum(len(items) for _, items in batches)
@@ -712,7 +712,7 @@ def main() -> int:
             "currency": "THB",
             "data_note": (
                 "อัปเดตอัตโนมัติอ้างอิงจาก Trip.com · ครบทั้ง 13 ช่วงวันหยุดยาว 2027 · "
-                "7 เมือง (กวางโจว ไทเป เกาสง อินชอน ปูซาน โตเกียว โอซาก้า) ทั้ง Low-cost และ Full Service — "
+                "7 เมือง (ปักกิ่ง ไทเป เกาสง อินชอน ปูซาน โตเกียว โอซาก้า) ทั้ง Low-cost และ Full Service — "
                 "ราคาไป-กลับบินตรงโดยประมาณ กรุณากดปุ่ม Trip.com เพื่อเช็กราคาจริงก่อนจอง"
             ),
             "countries": COUNTRIES_META,
