@@ -3,6 +3,18 @@
   "buddhist_year": 2570,
   "timezone": "Asia/Bangkok",
   "source_note": "อ้างอิงวันหยุดราชการและวันหยุดตามประเพณีของสถาบันการเงิน (ธปท.) ปี พ.ศ. 2570 (2027) — วันหยุดพิเศษตามมติ ครม. และวันพืชมงคลอาจมีการประกาศเพิ่มเติม",
+  "scan_batches": [
+    {
+      "batch": 1,
+      "label": "ครึ่งปีแรก 2027 (ม.ค.–มิ.ย.)",
+      "holiday_ids": ["newyear27", "makha27", "chakri27", "songkran27", "labour27", "visakha27", "queen27"]
+    },
+    {
+      "batch": 2,
+      "label": "ครึ่งปีหลัง 2027 (ก.ค.–ธ.ค.)",
+      "holiday_ids": ["asarnha27", "mother27", "piya27", "father27", "constitution27", "nye27"]
+    }
+  ],
   "holidays": [
     {
       "date": "2027-01-01",
