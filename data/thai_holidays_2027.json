@@ -1,0 +1,410 @@
+{
+  "year": 2027,
+  "buddhist_year": 2570,
+  "timezone": "Asia/Bangkok",
+  "source_note": "อ้างอิงวันหยุดราชการและวันหยุดตามประเพณีของสถาบันการเงิน (ธปท.) ปี พ.ศ. 2570 (2027) — วันหยุดพิเศษตามมติ ครม. และวันพืชมงคลอาจมีการประกาศเพิ่มเติม",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "day_of_week": "Fri",
+      "name_th": "วันขึ้นปีใหม่",
+      "name_en": "New Year's Day",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-02-21",
+      "day_of_week": "Sun",
+      "name_th": "วันมาฆบูชา",
+      "name_en": "Makha Bucha Day",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-02-22",
+      "day_of_week": "Mon",
+      "name_th": "ชดเชยวันมาฆบูชา",
+      "name_en": "Substitution for Makha Bucha Day",
+      "category": "public_and_bank",
+      "is_substitute": true
+    },
+    {
+      "date": "2027-04-06",
+      "day_of_week": "Tue",
+      "name_th": "วันพระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช และวันที่ระลึกมหาจักรีบรมราชวงศ์ (วันจักรี)",
+      "name_en": "Chakri Memorial Day",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-04-13",
+      "day_of_week": "Tue",
+      "name_th": "วันสงกรานต์",
+      "name_en": "Songkran Festival",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-04-14",
+      "day_of_week": "Wed",
+      "name_th": "วันสงกรานต์",
+      "name_en": "Songkran Festival",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-04-15",
+      "day_of_week": "Thu",
+      "name_th": "วันสงกรานต์",
+      "name_en": "Songkran Festival",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-05-01",
+      "day_of_week": "Sat",
+      "name_th": "วันแรงงานแห่งชาติ",
+      "name_en": "National Labour Day",
+      "category": "bank_and_private",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-05-03",
+      "day_of_week": "Mon",
+      "name_th": "ชดเชยวันแรงงานแห่งชาติ",
+      "name_en": "Substitution for National Labour Day",
+      "category": "bank_and_private",
+      "is_substitute": true
+    },
+    {
+      "date": "2027-05-04",
+      "day_of_week": "Tue",
+      "name_th": "วันฉัตรมงคล",
+      "name_en": "Coronation Day",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-05-20",
+      "day_of_week": "Thu",
+      "name_th": "วันวิสาขบูชา",
+      "name_en": "Visakha Bucha Day",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-06-03",
+      "day_of_week": "Thu",
+      "name_th": "วันเฉลิมพระชนมพรรษาสมเด็จพระนางเจ้าฯ พระบรมราชินี",
+      "name_en": "H.M. Queen Suthida's Birthday",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-07-18",
+      "day_of_week": "Sun",
+      "name_th": "วันอาสาฬหบูชา",
+      "name_en": "Asarnha Bucha Day",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-07-19",
+      "day_of_week": "Mon",
+      "name_th": "วันเข้าพรรษา / ชดเชยวันอาสาฬหบูชา (ธนาคาร)",
+      "name_en": "Buddhist Lent Day / Substitution for Asarnha Bucha Day (Bank)",
+      "category": "public_and_bank",
+      "is_substitute": true
+    },
+    {
+      "date": "2027-07-20",
+      "day_of_week": "Tue",
+      "name_th": "ชดเชยวันอาสาฬหบูชา (ราชการ)",
+      "name_en": "Substitution for Asarnha Bucha Day (Government)",
+      "category": "government_only",
+      "is_substitute": true
+    },
+    {
+      "date": "2027-07-28",
+      "day_of_week": "Wed",
+      "name_th": "วันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระเจ้าอยู่หัว",
+      "name_en": "H.M. King Maha Vajiralongkorn's Birthday",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-08-12",
+      "day_of_week": "Thu",
+      "name_th": "วันเฉลิมพระชนมพรรษาสมเด็จพระบรมราชชนนีพันปีหลวง และวันแม่แห่งชาติ",
+      "name_en": "H.M. Queen Sirikit The Queen Mother's Birthday / Mother's Day",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-10-13",
+      "day_of_week": "Wed",
+      "name_th": "วันนวมินทรมหาราช",
+      "name_en": "H.M. King Bhumibol Adulyadej The Great Memorial Day",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-10-23",
+      "day_of_week": "Sat",
+      "name_th": "วันปิยมหาราช",
+      "name_en": "Chulalongkorn Day",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-10-25",
+      "day_of_week": "Mon",
+      "name_th": "ชดเชยวันปิยมหาราช",
+      "name_en": "Substitution for Chulalongkorn Day",
+      "category": "public_and_bank",
+      "is_substitute": true
+    },
+    {
+      "date": "2027-12-05",
+      "day_of_week": "Sun",
+      "name_th": "วันคล้ายวันพระบรมราชสมภพ ร.9 วันชาติ และวันพ่อแห่งชาติ",
+      "name_en": "H.M. King Bhumibol Adulyadej The Great's Birthday / National Day / Father's Day",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-12-06",
+      "day_of_week": "Mon",
+      "name_th": "ชดเชยวันพ่อแห่งชาติ",
+      "name_en": "Substitution for Father's Day",
+      "category": "public_and_bank",
+      "is_substitute": true
+    },
+    {
+      "date": "2027-12-10",
+      "day_of_week": "Fri",
+      "name_th": "วันรัฐธรรมนูญ",
+      "name_en": "Constitution Day",
+      "category": "public_and_bank",
+      "is_substitute": false
+    },
+    {
+      "date": "2027-12-31",
+      "day_of_week": "Fri",
+      "name_th": "วันสิ้นปี",
+      "name_en": "New Year's Eve",
+      "category": "public_and_bank",
+      "is_substitute": false
+    }
+  ],
+  "long_weekends": [
+    {
+      "id": "newyear27",
+      "name": "วันขึ้นปีใหม่ 2027",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "days_off": 4,
+      "leave_days": 0,
+      "leave_dates": [],
+      "leave_detail": "ไม่ต้องลา (พฤ. 31 ธ.ค. – อา. 3 ม.ค.)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าพฤหัส 31 ธ.ค. – กลับเย็นอาทิตย์ 3 ม.ค.",
+      "suggested_depart": "2026-12-31",
+      "suggested_return": "2027-01-03",
+      "peak_level": "high",
+      "note": "เคาต์ดาวน์ต่างแดน ราคาพีคสุดของช่วงต้นปี แนะนำจองล่วงหน้า"
+    },
+    {
+      "id": "makha27",
+      "name": "วันมาฆบูชา (หยุดชดเชย)",
+      "start": "2027-02-20",
+      "end": "2027-02-22",
+      "days_off": 3,
+      "leave_days": 0,
+      "leave_dates": [],
+      "leave_detail": "ไม่ต้องลา (ส. 20 – จ. 22 ก.พ.)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินคืนศุกร์ 19 ก.พ. หลังเลิกงาน – กลับดึกจันทร์ 22 ก.พ.",
+      "suggested_depart": "2027-02-19",
+      "suggested_return": "2027-02-22",
+      "peak_level": "mid",
+      "note": "มาฆบูชาตรงอาทิตย์ 21 ก.พ. หยุดชดเชยจันทร์ 22 อากาศเย็นกำลังดี"
+    },
+    {
+      "id": "chakri27",
+      "name": "วันจักรี (หยุดยาว 4 วัน)",
+      "start": "2027-04-03",
+      "end": "2027-04-06",
+      "days_off": 4,
+      "leave_days": 1,
+      "leave_dates": ["2027-04-05"],
+      "leave_detail": "ลาเพิ่ม 1 วัน: จันทร์ 5 เม.ย.",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าเสาร์ 3 เม.ย. – กลับดึกอังคาร 6 เม.ย.",
+      "suggested_depart": "2027-04-03",
+      "suggested_return": "2027-04-06",
+      "peak_level": "mid",
+      "note": "ปลายฤดูซากุระญี่ปุ่นและเกาหลี เที่ยวได้ทั้งคันไซ ปูซาน และไทเป"
+    },
+    {
+      "id": "songkran27",
+      "name": "เทศกาลสงกรานต์ (หยุดยาว 9 วัน)",
+      "start": "2027-04-10",
+      "end": "2027-04-18",
+      "days_off": 9,
+      "leave_days": 2,
+      "leave_dates": ["2027-04-12", "2027-04-16"],
+      "leave_detail": "ลาเพิ่ม 2 วัน: จันทร์ 12 + ศุกร์ 16 เม.ย.",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเสาร์ 10 เม.ย. – กลับเสาร์/อาทิตย์ 17–18 เม.ย.",
+      "suggested_depart": "2027-04-10",
+      "suggested_return": "2027-04-17",
+      "peak_level": "high",
+      "note": "ไม่ลาก็หยุด 13–15 เม.ย. (3 วันติด) แต่ลา 2 วันได้หยุดยาวสุดของปี"
+    },
+    {
+      "id": "labour27",
+      "name": "วันแรงงาน + วันฉัตรมงคล",
+      "start": "2027-05-01",
+      "end": "2027-05-04",
+      "days_off": 4,
+      "leave_days": 0,
+      "leave_dates": [],
+      "leave_detail": "ไม่ต้องลา (ส. 1 – อ. 4 พ.ค. · สายธนาคาร/เอกชน)",
+      "holiday_type": "วันหยุดธนาคาร/เอกชน",
+      "flight_plan": "บินเช้าเสาร์ 1 พ.ค. – กลับเย็นอังคาร 4 พ.ค.",
+      "suggested_depart": "2027-05-01",
+      "suggested_return": "2027-05-04",
+      "peak_level": "mid",
+      "note": "วันแรงงานตรงเสาร์ ชดเชยจันทร์ 3 พ.ค. ต่อฉัตรมงคล 4 พ.ค. (ราชการลา 3 พ.ค. 1 วัน)"
+    },
+    {
+      "id": "visakha27",
+      "name": "วันวิสาขบูชา (หยุดยาว 4 วัน)",
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "days_off": 4,
+      "leave_days": 1,
+      "leave_dates": ["2027-05-21"],
+      "leave_detail": "ลาเพิ่ม 1 วัน: ศุกร์ 21 พ.ค.",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าพฤหัส 20 พ.ค. – กลับดึกอาทิตย์ 23 พ.ค.",
+      "suggested_depart": "2027-05-20",
+      "suggested_return": "2027-05-23",
+      "peak_level": "low",
+      "note": "ช่วง Low season หลัง Golden Week ญี่ปุ่น/เกาหลี ราคาคุ้มที่สุดช่วงหนึ่งของปี"
+    },
+    {
+      "id": "queen27",
+      "name": "วันเฉลิมฯ พระราชินี (หยุดยาว 4 วัน)",
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "days_off": 4,
+      "leave_days": 1,
+      "leave_dates": ["2027-06-04"],
+      "leave_detail": "ลาเพิ่ม 1 วัน: ศุกร์ 4 มิ.ย.",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าพฤหัส 3 มิ.ย. – กลับดึกอาทิตย์ 6 มิ.ย.",
+      "suggested_depart": "2027-06-03",
+      "suggested_return": "2027-06-06",
+      "peak_level": "low",
+      "note": "ตั๋วราคาดีมากทุกประเทศ ช่วงต้นฤดูฝนญี่ปุ่น ควรพกร่มพับ"
+    },
+    {
+      "id": "asarnha27",
+      "name": "วันอาสาฬหบูชา + วันเข้าพรรษา",
+      "start": "2027-07-17",
+      "end": "2027-07-20",
+      "days_off": 4,
+      "leave_days": 0,
+      "leave_dates": [],
+      "leave_detail": "ไม่ต้องลา (ส. 17 – อ. 20 ก.ค. · ราชการ 4 วัน / ธนาคาร 3 วัน)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าเสาร์ 17 ก.ค. – กลับดึกจันทร์/อังคาร 19–20 ก.ค.",
+      "suggested_depart": "2027-07-17",
+      "suggested_return": "2027-07-20",
+      "peak_level": "mid",
+      "note": "หยุดยาวไม่ต้องลา! ฮอกไกโดกำลังบานดอกลาเวนเดอร์"
+    },
+    {
+      "id": "mother27",
+      "name": "วันแม่แห่งชาติ (หยุดยาว 4 วัน)",
+      "start": "2027-08-12",
+      "end": "2027-08-15",
+      "days_off": 4,
+      "leave_days": 1,
+      "leave_dates": ["2027-08-13"],
+      "leave_detail": "ลาเพิ่ม 1 วัน: ศุกร์ 13 ส.ค.",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าพฤหัส 12 ส.ค. – กลับดึกอาทิตย์ 15 ส.ค.",
+      "suggested_depart": "2027-08-12",
+      "suggested_return": "2027-08-15",
+      "peak_level": "high",
+      "note": "ตรงช่วง Obon ญี่ปุ่นที่ราคาพุ่ง แนะนำหนีไปไต้หวันหรือคุนหมิงแทน"
+    },
+    {
+      "id": "piya27",
+      "name": "วันปิยมหาราช (หยุดชดเชย)",
+      "start": "2027-10-23",
+      "end": "2027-10-25",
+      "days_off": 3,
+      "leave_days": 0,
+      "leave_dates": [],
+      "leave_detail": "ไม่ต้องลา (ส. 23 – จ. 25 ต.ค.)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินคืนศุกร์ 22 ต.ค. หลังเลิกงาน – กลับดึกจันทร์ 25 ต.ค.",
+      "suggested_depart": "2027-10-22",
+      "suggested_return": "2027-10-25",
+      "peak_level": "mid",
+      "note": "วันปิยะฯ ตรงเสาร์ ชดเชยจันทร์ 25 ต.ค. ต้นฤดูใบไม้เปลี่ยนสีอากาศสบาย"
+    },
+    {
+      "id": "father27",
+      "name": "วันพ่อแห่งชาติ (หยุดชดเชย)",
+      "start": "2027-12-04",
+      "end": "2027-12-06",
+      "days_off": 3,
+      "leave_days": 0,
+      "leave_dates": [],
+      "leave_detail": "ไม่ต้องลา (ส. 4 – จ. 6 ธ.ค.)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าเสาร์ 4 ธ.ค. – กลับดึกจันทร์ 6 ธ.ค.",
+      "suggested_depart": "2027-12-04",
+      "suggested_return": "2027-12-06",
+      "peak_level": "mid",
+      "note": "โปรลับ: ลาเพิ่ม 7–9 ธ.ค. (3 วัน) ต่อกับวันรัฐธรรมนูญ ได้หยุดยาว 9 วัน (4–12 ธ.ค.)"
+    },
+    {
+      "id": "constitution27",
+      "name": "วันรัฐธรรมนูญ (ศุกร์–อาทิตย์)",
+      "start": "2027-12-10",
+      "end": "2027-12-12",
+      "days_off": 3,
+      "leave_days": 0,
+      "leave_dates": [],
+      "leave_detail": "ไม่ต้องลา (ศ. 10 – อา. 12 ธ.ค.)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินคืนพฤหัส 9 ธ.ค. หลังเลิกงาน – กลับดึกอาทิตย์ 12 ธ.ค.",
+      "suggested_depart": "2027-12-09",
+      "suggested_return": "2027-12-12",
+      "peak_level": "mid",
+      "note": "หยุดยาว 3 วันช่วงต้นฤดูหนาว ไฟประดับคริสต์มาสเริ่มเปิดแล้ว"
+    },
+    {
+      "id": "nye27",
+      "name": "วันสิ้นปี 2027 – ปีใหม่ 2028",
+      "start": "2027-12-31",
+      "end": "2028-01-02",
+      "days_off": 3,
+      "leave_days": 0,
+      "leave_dates": [],
+      "leave_detail": "ไม่ต้องลา (ศ. 31 ธ.ค. – อา. 2 ม.ค.)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินคืนพฤหัส 30 ธ.ค. หลังเลิกงาน – กลับดึกอาทิตย์ 2 ม.ค. 2028",
+      "suggested_depart": "2027-12-30",
+      "suggested_return": "2028-01-02",
+      "peak_level": "high",
+      "note": "เคาต์ดาวน์ 2028 ราคาพีคสุดของปี แนะนำจองตั้งแต่ครึ่งปีแรก"
+    }
+  ]
+}

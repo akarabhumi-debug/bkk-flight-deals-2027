@@ -1,0 +1,2146 @@
+{
+  "title": "ทริปไม่ต้องลางาน & หยุดยาว 2027 · BKK/DMK Direct",
+  "last_updated": "2026-12-15T13:30:00+07:00",
+  "currency": "THB",
+  "data_note": "ข้อมูลตัวอย่าง (Sample) อ้างอิงปฏิทินวันหยุดราชการและวันหยุดธนาคารไทยปี 2027 — ราคาไป-กลับบินตรงโดยประมาณ กรุณากดลิงก์เช็กราคาจริงก่อนจอง",
+  "countries": [
+    {
+      "id": "japan",
+      "name_th": "ญี่ปุ่น",
+      "name_en": "Japan",
+      "flag": "🇯🇵"
+    },
+    {
+      "id": "korea",
+      "name_th": "เกาหลีใต้",
+      "name_en": "South Korea",
+      "flag": "🇰🇷"
+    },
+    {
+      "id": "taiwan",
+      "name_th": "ไต้หวัน",
+      "name_en": "Taiwan",
+      "flag": "🇹🇼"
+    },
+    {
+      "id": "china",
+      "name_th": "จีน",
+      "name_en": "China",
+      "flag": "🇨🇳"
+    }
+  ],
+  "holiday_trips": [
+    {
+      "id": "newyear27",
+      "name": "วันขึ้นปีใหม่ 2027",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "days_off": 4,
+      "leave_days": 0,
+      "leave_detail": "ไม่ต้องลา (พฤ. 31 ธ.ค. – อา. 3 ม.ค.)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าพฤหัส 31 ธ.ค. – กลับเย็นอาทิตย์ 3 ม.ค.",
+      "note": "เคาต์ดาวน์ต่างแดน ราคาพีคสุดของช่วงต้นปี แนะนำจองล่วงหน้า",
+      "peak_level": "high",
+      "routes": [
+        {
+          "country": "japan",
+          "origin": "DMK",
+          "destination": "NRT",
+          "city_th": "โตเกียว",
+          "city_en": "Tokyo",
+          "airline": "Thai AirAsia X",
+          "airline_code": "XJ",
+          "airline_type": "lowcost",
+          "est_price_thb": 16900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2026-12-31",
+          "return": "2027-01-03",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "HND",
+          "city_th": "โตเกียว",
+          "city_en": "Tokyo",
+          "airline": "Thai Airways",
+          "airline_code": "TG",
+          "airline_type": "full",
+          "est_price_thb": 22900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "30 กก.",
+            "checked_included": true
+          },
+          "depart": "2026-12-31",
+          "return": "2027-01-03",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20HND%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/hnd/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-HND/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=hnd&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล",
+          "city_en": "Seoul",
+          "airline": "Jeju Air",
+          "airline_code": "7C",
+          "airline_type": "lowcost",
+          "est_price_thb": 13900,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2026-12-31",
+          "return": "2027-01-03",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "DMK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 9900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2026-12-31",
+          "return": "2027-01-03",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20TPE%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/tpe/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-TPE/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "BKK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "EVA Air",
+          "airline_code": "BR",
+          "airline_type": "full",
+          "est_price_thb": 13400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "30 กก.",
+            "checked_included": true
+          },
+          "depart": "2026-12-31",
+          "return": "2027-01-03",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "DMK",
+          "destination": "CAN",
+          "city_th": "กวางโจว",
+          "city_en": "Guangzhou",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 8400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2026-12-31",
+          "return": "2027-01-03",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202026-12-31%20through%202027-01-03%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/261231/270103/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2026-12-31/2027-01-03?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "makha27",
+      "name": "วันมาฆบูชา (หยุดชดเชย)",
+      "start": "2027-02-20",
+      "end": "2027-02-22",
+      "days_off": 3,
+      "leave_days": 0,
+      "leave_detail": "ไม่ต้องลา (ส. 20 – จ. 22 ก.พ.)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินคืนศุกร์ 19 ก.พ. หลังเลิกงาน – กลับดึกจันทร์ 22 ก.พ.",
+      "note": "มาฆบูชาตรงอาทิตย์ 21 ก.พ. หยุดชดเชยจันทร์ 22 อากาศเย็นกำลังดี",
+      "peak_level": "mid",
+      "routes": [
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "KIX",
+          "city_th": "โอซาก้า",
+          "city_en": "Osaka",
+          "airline": "Peach Aviation",
+          "airline_code": "MM",
+          "airline_type": "lowcost",
+          "est_price_thb": 11900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-02-19",
+          "return": "2027-02-22",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "FUK",
+          "city_th": "ฟุกุโอกะ",
+          "city_en": "Fukuoka",
+          "airline": "Thai Airways",
+          "airline_code": "TG",
+          "airline_type": "full",
+          "est_price_thb": 17400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "30 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-02-19",
+          "return": "2027-02-22",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20FUK%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/fuk/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-FUK/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=fuk&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล",
+          "city_en": "Seoul",
+          "airline": "Eastar Jet",
+          "airline_code": "ZE",
+          "airline_type": "lowcost",
+          "est_price_thb": 9900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-02-19",
+          "return": "2027-02-22",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล",
+          "city_en": "Seoul",
+          "airline": "Asiana Airlines",
+          "airline_code": "OZ",
+          "airline_type": "full",
+          "est_price_thb": 14200,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "23 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-02-19",
+          "return": "2027-02-22",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "DMK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 6900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-02-19",
+          "return": "2027-02-22",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20TPE%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/tpe/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-TPE/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "BKK",
+          "destination": "KMG",
+          "city_th": "คุนหมิง",
+          "city_en": "Kunming",
+          "airline": "Lucky Air",
+          "airline_code": "8L",
+          "airline_type": "lowcost",
+          "est_price_thb": 5900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-02-19",
+          "return": "2027-02-22",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KMG%20on%202027-02-19%20through%202027-02-22%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kmg/270219/270222/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-KMG/2027-02-19/2027-02-22?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kmg&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chakri27",
+      "name": "วันจักรี (หยุดยาว 4 วัน)",
+      "start": "2027-04-03",
+      "end": "2027-04-06",
+      "days_off": 4,
+      "leave_days": 1,
+      "leave_detail": "ลาเพิ่ม 1 วัน: จันทร์ 5 เม.ย.",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าเสาร์ 3 เม.ย. – กลับดึกอังคาร 6 เม.ย.",
+      "note": "ปลายฤดูซากุระญี่ปุ่นและเกาหลี เที่ยวได้ทั้งคันไซ ปูซาน และไทเป",
+      "peak_level": "mid",
+      "routes": [
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "FUK",
+          "city_th": "ฟุกุโอกะ",
+          "city_en": "Fukuoka",
+          "airline": "Thai Vietjet",
+          "airline_code": "VZ",
+          "airline_type": "lowcost",
+          "est_price_thb": 12900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-04-03",
+          "return": "2027-04-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20FUK%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/fuk/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-FUK/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=fuk&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "PUS",
+          "city_th": "ปูซาน",
+          "city_en": "Busan",
+          "airline": "Air Busan",
+          "airline_code": "BX",
+          "airline_type": "lowcost",
+          "est_price_thb": 10900,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-04-03",
+          "return": "2027-04-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "BKK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "Thai Vietjet",
+          "airline_code": "VZ",
+          "airline_type": "lowcost",
+          "est_price_thb": 7400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-04-03",
+          "return": "2027-04-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "BKK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "China Airlines",
+          "airline_code": "CI",
+          "airline_type": "full",
+          "est_price_thb": 10900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "30 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-04-03",
+          "return": "2027-04-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "BKK",
+          "destination": "PVG",
+          "city_th": "เซี่ยงไฮ้",
+          "city_en": "Shanghai",
+          "airline": "Spring Airlines",
+          "airline_code": "9C",
+          "airline_type": "lowcost",
+          "est_price_thb": 8200,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-04-03",
+          "return": "2027-04-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PVG%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pvg/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-PVG/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pvg&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "BKK",
+          "destination": "PVG",
+          "city_th": "เซี่ยงไฮ้",
+          "city_en": "Shanghai",
+          "airline": "China Eastern",
+          "airline_code": "MU",
+          "airline_type": "full",
+          "est_price_thb": 11400,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "23 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-04-03",
+          "return": "2027-04-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PVG%20on%202027-04-03%20through%202027-04-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pvg/270403/270406/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-PVG/2027-04-03/2027-04-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pvg&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "songkran27",
+      "name": "เทศกาลสงกรานต์ (หยุดยาว 9 วัน)",
+      "start": "2027-04-10",
+      "end": "2027-04-18",
+      "days_off": 9,
+      "leave_days": 2,
+      "leave_detail": "ลาเพิ่ม 2 วัน: จันทร์ 12 + ศุกร์ 16 เม.ย.",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเสาร์ 10 เม.ย. – กลับเสาร์/อาทิตย์ 17–18 เม.ย.",
+      "note": "ไม่ลาก็หยุด 13–15 เม.ย. (3 วันติด) แต่ลา 2 วันได้หยุดยาวสุดของปี",
+      "peak_level": "high",
+      "routes": [
+        {
+          "country": "japan",
+          "origin": "DMK",
+          "destination": "CTS",
+          "city_th": "ซัปโปโร",
+          "city_en": "Sapporo",
+          "airline": "Thai AirAsia X",
+          "airline_code": "XJ",
+          "airline_type": "lowcost",
+          "est_price_thb": 17900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-04-10",
+          "return": "2027-04-17",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CTS%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/cts/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-CTS/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=cts&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "NRT",
+          "city_th": "โตเกียว",
+          "city_en": "Tokyo",
+          "airline": "ANA",
+          "airline_code": "NH",
+          "airline_type": "full",
+          "est_price_thb": 21900,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "2×23 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-04-10",
+          "return": "2027-04-17",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล",
+          "city_en": "Seoul",
+          "airline": "T'way Air",
+          "airline_code": "TW",
+          "airline_type": "lowcost",
+          "est_price_thb": 14900,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-04-10",
+          "return": "2027-04-17",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "DMK",
+          "destination": "KHH",
+          "city_th": "เกาสง",
+          "city_en": "Kaohsiung",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 10900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-04-10",
+          "return": "2027-04-17",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/khh/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-KHH/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "DMK",
+          "destination": "TFU",
+          "city_th": "เฉิงตู",
+          "city_en": "Chengdu",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 11900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-04-10",
+          "return": "2027-04-17",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20TFU%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/tfu/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-TFU/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tfu&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "BKK",
+          "destination": "TFU",
+          "city_th": "เฉิงตู",
+          "city_en": "Chengdu",
+          "airline": "Sichuan Airlines",
+          "airline_code": "3U",
+          "airline_type": "full",
+          "est_price_thb": 13900,
+          "baggage": {
+            "carry_on": "5 กก.",
+            "checked": "23 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-04-10",
+          "return": "2027-04-17",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TFU%20on%202027-04-10%20through%202027-04-17%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tfu/270410/270417/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-TFU/2027-04-10/2027-04-17?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tfu&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "labour27",
+      "name": "วันแรงงาน + วันฉัตรมงคล",
+      "start": "2027-05-01",
+      "end": "2027-05-04",
+      "days_off": 4,
+      "leave_days": 0,
+      "leave_detail": "ไม่ต้องลา (ส. 1 – อ. 4 พ.ค. · สายธนาคาร/เอกชน)",
+      "holiday_type": "วันหยุดธนาคาร/เอกชน",
+      "flight_plan": "บินเช้าเสาร์ 1 พ.ค. – กลับเย็นอังคาร 4 พ.ค.",
+      "note": "วันแรงงานตรงเสาร์ ชดเชยจันทร์ 3 พ.ค. ต่อฉัตรมงคล 4 พ.ค. (ราชการลา 3 พ.ค. 1 วัน)",
+      "peak_level": "mid",
+      "routes": [
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "OKA",
+          "city_th": "โอกินาว่า",
+          "city_en": "Okinawa",
+          "airline": "Peach Aviation",
+          "airline_code": "MM",
+          "airline_type": "lowcost",
+          "est_price_thb": 11400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-05-01",
+          "return": "2027-05-04",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20OKA%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/oka/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-OKA/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=oka&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "CJU",
+          "city_th": "เชจู",
+          "city_en": "Jeju",
+          "airline": "Jeju Air",
+          "airline_code": "7C",
+          "airline_type": "lowcost",
+          "est_price_thb": 10400,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-05-01",
+          "return": "2027-05-04",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CJU%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/cju/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-CJU/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=cju&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "BKK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "Tigerair Taiwan",
+          "airline_code": "IT",
+          "airline_type": "lowcost",
+          "est_price_thb": 7900,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-05-01",
+          "return": "2027-05-04",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "BKK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "STARLUX",
+          "airline_code": "JX",
+          "airline_type": "full",
+          "est_price_thb": 11900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "23 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-05-01",
+          "return": "2027-05-04",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "DMK",
+          "destination": "SZX",
+          "city_th": "เซินเจิ้น",
+          "city_en": "Shenzhen",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 6400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-05-01",
+          "return": "2027-05-04",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20SZX%20on%202027-05-01%20through%202027-05-04%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/szx/270501/270504/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-SZX/2027-05-01/2027-05-04?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=szx&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "visakha27",
+      "name": "วันวิสาขบูชา (หยุดยาว 4 วัน)",
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "days_off": 4,
+      "leave_days": 1,
+      "leave_detail": "ลาเพิ่ม 1 วัน: ศุกร์ 21 พ.ค.",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าพฤหัส 20 พ.ค. – กลับดึกอาทิตย์ 23 พ.ค.",
+      "note": "ช่วง Low season หลัง Golden Week ญี่ปุ่น/เกาหลี ราคาคุ้มที่สุดช่วงหนึ่งของปี",
+      "peak_level": "low",
+      "routes": [
+        {
+          "country": "japan",
+          "origin": "DMK",
+          "destination": "KIX",
+          "city_th": "โอซาก้า",
+          "city_en": "Osaka",
+          "airline": "Thai AirAsia X",
+          "airline_code": "XJ",
+          "airline_type": "lowcost",
+          "est_price_thb": 9400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-05-20",
+          "return": "2027-05-23",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KIX%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/kix/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-KIX/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=kix&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "KIX",
+          "city_th": "โอซาก้า",
+          "city_en": "Osaka",
+          "airline": "Japan Airlines",
+          "airline_code": "JL",
+          "airline_type": "full",
+          "est_price_thb": 15900,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "2×23 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-05-20",
+          "return": "2027-05-23",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล",
+          "city_en": "Seoul",
+          "airline": "Eastar Jet",
+          "airline_code": "ZE",
+          "airline_type": "lowcost",
+          "est_price_thb": 7900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-05-20",
+          "return": "2027-05-23",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล",
+          "city_en": "Seoul",
+          "airline": "Jin Air",
+          "airline_code": "LJ",
+          "airline_type": "lowcost",
+          "est_price_thb": 8900,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "15 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-05-20",
+          "return": "2027-05-23",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "DMK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "Thai Lion Air",
+          "airline_code": "SL",
+          "airline_type": "lowcost",
+          "est_price_thb": 5900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-05-20",
+          "return": "2027-05-23",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20TPE%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/tpe/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-TPE/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "DMK",
+          "destination": "CKG",
+          "city_th": "ฉงชิ่ง",
+          "city_en": "Chongqing",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 6200,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-05-20",
+          "return": "2027-05-23",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CKG%20on%202027-05-20%20through%202027-05-23%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/ckg/270520/270523/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-CKG/2027-05-20/2027-05-23?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=ckg&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "queen27",
+      "name": "วันเฉลิมฯ พระราชินี (หยุดยาว 4 วัน)",
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "days_off": 4,
+      "leave_days": 1,
+      "leave_detail": "ลาเพิ่ม 1 วัน: ศุกร์ 4 มิ.ย.",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าพฤหัส 3 มิ.ย. – กลับดึกอาทิตย์ 6 มิ.ย.",
+      "note": "ตั๋วราคาดีมากทุกประเทศ ช่วงต้นฤดูฝนญี่ปุ่น ควรพกร่มพับ",
+      "peak_level": "low",
+      "routes": [
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "HND",
+          "city_th": "โตเกียว",
+          "city_en": "Tokyo",
+          "airline": "Peach Aviation",
+          "airline_code": "MM",
+          "airline_type": "lowcost",
+          "est_price_thb": 9900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-06-03",
+          "return": "2027-06-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20HND%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/hnd/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-HND/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=hnd&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "TAE",
+          "city_th": "แทกู",
+          "city_en": "Daegu",
+          "airline": "T'way Air",
+          "airline_code": "TW",
+          "airline_type": "lowcost",
+          "est_price_thb": 7600,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-06-03",
+          "return": "2027-06-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TAE%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tae/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-TAE/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tae&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "BKK",
+          "destination": "RMQ",
+          "city_th": "ไถจง",
+          "city_en": "Taichung",
+          "airline": "Thai Vietjet",
+          "airline_code": "VZ",
+          "airline_type": "lowcost",
+          "est_price_thb": 6100,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-06-03",
+          "return": "2027-06-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20RMQ%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/rmq/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-RMQ/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=rmq&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "BKK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "EVA Air",
+          "airline_code": "BR",
+          "airline_type": "full",
+          "est_price_thb": 9400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "30 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-06-03",
+          "return": "2027-06-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "DMK",
+          "destination": "HGH",
+          "city_th": "หางโจว",
+          "city_en": "Hangzhou",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 6300,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-06-03",
+          "return": "2027-06-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20HGH%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/hgh/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-HGH/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=hgh&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "BKK",
+          "destination": "CAN",
+          "city_th": "กวางโจว",
+          "city_en": "Guangzhou",
+          "airline": "China Southern",
+          "airline_code": "CZ",
+          "airline_type": "full",
+          "est_price_thb": 7900,
+          "baggage": {
+            "carry_on": "8 กก.",
+            "checked": "23 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-06-03",
+          "return": "2027-06-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20CAN%20on%202027-06-03%20through%202027-06-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/can/270603/270606/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-CAN/2027-06-03/2027-06-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=can&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "asarnha27",
+      "name": "วันอาสาฬหบูชา + วันเข้าพรรษา",
+      "start": "2027-07-17",
+      "end": "2027-07-20",
+      "days_off": 4,
+      "leave_days": 0,
+      "leave_detail": "ไม่ต้องลา (ส. 17 – อ. 20 ก.ค.)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าเสาร์ 17 ก.ค. – กลับดึกอังคาร 20 ก.ค.",
+      "note": "หยุดยาว 4 วันติดไม่ต้องลา! ฮอกไกโดกำลังบานดอกลาเวนเดอร์",
+      "peak_level": "mid",
+      "routes": [
+        {
+          "country": "japan",
+          "origin": "DMK",
+          "destination": "CTS",
+          "city_th": "ซัปโปโร",
+          "city_en": "Sapporo",
+          "airline": "Thai AirAsia X",
+          "airline_code": "XJ",
+          "airline_type": "lowcost",
+          "est_price_thb": 13400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-07-17",
+          "return": "2027-07-20",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CTS%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/cts/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-CTS/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=cts&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล",
+          "city_en": "Seoul",
+          "airline": "Jeju Air",
+          "airline_code": "7C",
+          "airline_type": "lowcost",
+          "est_price_thb": 9400,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-07-17",
+          "return": "2027-07-20",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล",
+          "city_en": "Seoul",
+          "airline": "Korean Air",
+          "airline_code": "KE",
+          "airline_type": "full",
+          "est_price_thb": 14200,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "23 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-07-17",
+          "return": "2027-07-20",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "DMK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 6900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-07-17",
+          "return": "2027-07-20",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20TPE%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/tpe/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-TPE/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "DMK",
+          "destination": "PKX",
+          "city_th": "ปักกิ่ง",
+          "city_en": "Beijing",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 9200,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-07-17",
+          "return": "2027-07-20",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20PKX%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/pkx/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-PKX/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "BKK",
+          "destination": "PEK",
+          "city_th": "ปักกิ่ง",
+          "city_en": "Beijing",
+          "airline": "Air China",
+          "airline_code": "CA",
+          "airline_type": "full",
+          "est_price_thb": 11800,
+          "baggage": {
+            "carry_on": "5 กก.",
+            "checked": "23 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-07-17",
+          "return": "2027-07-20",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PEK%20on%202027-07-17%20through%202027-07-20%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pek/270717/270720/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-PEK/2027-07-17/2027-07-20?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pek&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "mother27",
+      "name": "วันแม่แห่งชาติ (หยุดยาว 4 วัน)",
+      "start": "2027-08-12",
+      "end": "2027-08-15",
+      "days_off": 4,
+      "leave_days": 1,
+      "leave_detail": "ลาเพิ่ม 1 วัน: ศุกร์ 13 ส.ค.",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าพฤหัส 12 ส.ค. – กลับดึกอาทิตย์ 15 ส.ค.",
+      "note": "ตรงช่วง Obon ญี่ปุ่นที่ราคาพุ่ง แนะนำหนีไปไต้หวันหรือคุนหมิงแทน",
+      "peak_level": "high",
+      "routes": [
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "FUK",
+          "city_th": "ฟุกุโอกะ",
+          "city_en": "Fukuoka",
+          "airline": "Thai Vietjet",
+          "airline_code": "VZ",
+          "airline_type": "lowcost",
+          "est_price_thb": 14400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-08-12",
+          "return": "2027-08-15",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20FUK%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/fuk/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-FUK/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=fuk&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "PUS",
+          "city_th": "ปูซาน",
+          "city_en": "Busan",
+          "airline": "Jin Air",
+          "airline_code": "LJ",
+          "airline_type": "lowcost",
+          "est_price_thb": 10900,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "15 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-08-12",
+          "return": "2027-08-15",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PUS%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pus/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-PUS/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "DMK",
+          "destination": "KHH",
+          "city_th": "เกาสง",
+          "city_en": "Kaohsiung",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 6600,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-08-12",
+          "return": "2027-08-15",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/khh/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-KHH/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "BKK",
+          "destination": "KMG",
+          "city_th": "คุนหมิง",
+          "city_en": "Kunming",
+          "airline": "Lucky Air",
+          "airline_code": "8L",
+          "airline_type": "lowcost",
+          "est_price_thb": 5600,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-08-12",
+          "return": "2027-08-15",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KMG%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kmg/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-KMG/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kmg&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "BKK",
+          "destination": "KMG",
+          "city_th": "คุนหมิง",
+          "city_en": "Kunming",
+          "airline": "China Eastern",
+          "airline_code": "MU",
+          "airline_type": "full",
+          "est_price_thb": 7600,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "23 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-08-12",
+          "return": "2027-08-15",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KMG%20on%202027-08-12%20through%202027-08-15%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kmg/270812/270815/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-KMG/2027-08-12/2027-08-15?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kmg&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "piya27",
+      "name": "วันปิยมหาราช (หยุดชดเชย)",
+      "start": "2027-10-23",
+      "end": "2027-10-25",
+      "days_off": 3,
+      "leave_days": 0,
+      "leave_detail": "ไม่ต้องลา (ส. 23 – จ. 25 ต.ค.)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินคืนศุกร์ 22 ต.ค. หลังเลิกงาน – กลับดึกจันทร์ 25 ต.ค.",
+      "note": "วันปิยะฯ ตรงเสาร์ ชดเชยจันทร์ 25 ต.ค. ต้นฤดูใบไม้เปลี่ยนสีอากาศสบาย",
+      "peak_level": "mid",
+      "routes": [
+        {
+          "country": "japan",
+          "origin": "DMK",
+          "destination": "NRT",
+          "city_th": "โตเกียว",
+          "city_en": "Tokyo",
+          "airline": "Thai AirAsia X",
+          "airline_code": "XJ",
+          "airline_type": "lowcost",
+          "est_price_thb": 12400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-10-22",
+          "return": "2027-10-25",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "NRT",
+          "city_th": "โตเกียว",
+          "city_en": "Tokyo",
+          "airline": "ZIPAIR",
+          "airline_code": "ZG",
+          "airline_type": "lowcost",
+          "est_price_thb": 12900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-10-22",
+          "return": "2027-10-25",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NRT%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/nrt/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-NRT/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล",
+          "city_en": "Seoul",
+          "airline": "T'way Air",
+          "airline_code": "TW",
+          "airline_type": "lowcost",
+          "est_price_thb": 11900,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-10-22",
+          "return": "2027-10-25",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "BKK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "Thai Vietjet",
+          "airline_code": "VZ",
+          "airline_type": "lowcost",
+          "est_price_thb": 6400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-10-22",
+          "return": "2027-10-25",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "BKK",
+          "destination": "PVG",
+          "city_th": "เซี่ยงไฮ้",
+          "city_en": "Shanghai",
+          "airline": "Spring Airlines",
+          "airline_code": "9C",
+          "airline_type": "lowcost",
+          "est_price_thb": 7400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-10-22",
+          "return": "2027-10-25",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20PVG%20on%202027-10-22%20through%202027-10-25%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/pvg/271022/271025/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-PVG/2027-10-22/2027-10-25?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pvg&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "father27",
+      "name": "วันพ่อแห่งชาติ (หยุดชดเชย)",
+      "start": "2027-12-04",
+      "end": "2027-12-06",
+      "days_off": 3,
+      "leave_days": 0,
+      "leave_detail": "ไม่ต้องลา (ส. 4 – จ. 6 ธ.ค.)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินเช้าเสาร์ 4 ธ.ค. – กลับดึกจันทร์ 6 ธ.ค.",
+      "note": "โปรลับ: ลาเพิ่ม 7–9 ธ.ค. (3 วัน) ต่อกับวันรัฐธรรมนูญ ได้หยุดยาว 9 วัน (4–12 ธ.ค.)",
+      "peak_level": "mid",
+      "routes": [
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "KIX",
+          "city_th": "โอซาก้า",
+          "city_en": "Osaka",
+          "airline": "Thai Vietjet",
+          "airline_code": "VZ",
+          "airline_type": "lowcost",
+          "est_price_thb": 11900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-12-04",
+          "return": "2027-12-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20KIX%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/kix/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-KIX/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล",
+          "city_en": "Seoul",
+          "airline": "Jin Air",
+          "airline_code": "LJ",
+          "airline_type": "lowcost",
+          "est_price_thb": 10400,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "15 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-12-04",
+          "return": "2027-12-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "DMK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 7200,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-12-04",
+          "return": "2027-12-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20TPE%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/tpe/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-TPE/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "BKK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "China Airlines",
+          "airline_code": "CI",
+          "airline_type": "full",
+          "est_price_thb": 10400,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "30 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-12-04",
+          "return": "2027-12-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "DMK",
+          "destination": "CAN",
+          "city_th": "กวางโจว",
+          "city_en": "Guangzhou",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 5900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-12-04",
+          "return": "2027-12-06",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20CAN%20on%202027-12-04%20through%202027-12-06%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/can/271204/271206/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-CAN/2027-12-04/2027-12-06?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=can&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "constitution27",
+      "name": "วันรัฐธรรมนูญ (ศุกร์–อาทิตย์)",
+      "start": "2027-12-10",
+      "end": "2027-12-12",
+      "days_off": 3,
+      "leave_days": 0,
+      "leave_detail": "ไม่ต้องลา (ศ. 10 – อา. 12 ธ.ค.)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินคืนพฤหัส 9 ธ.ค. หลังเลิกงาน – กลับดึกอาทิตย์ 12 ธ.ค.",
+      "note": "หยุดยาว 3 วันช่วงต้นฤดูหนาว ไฟประดับคริสต์มาสเริ่มเปิดแล้ว",
+      "peak_level": "mid",
+      "routes": [
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "NGO",
+          "city_th": "นาโกย่า",
+          "city_en": "Nagoya",
+          "airline": "Thai Airways",
+          "airline_code": "TG",
+          "airline_type": "full",
+          "est_price_thb": 18900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "30 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-12-09",
+          "return": "2027-12-12",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20NGO%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/ngo/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-NGO/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=ngo&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "japan",
+          "origin": "DMK",
+          "destination": "NRT",
+          "city_th": "โตเกียว",
+          "city_en": "Tokyo",
+          "airline": "Thai AirAsia X",
+          "airline_code": "XJ",
+          "airline_type": "lowcost",
+          "est_price_thb": 12900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-12-09",
+          "return": "2027-12-12",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล",
+          "city_en": "Seoul",
+          "airline": "Eastar Jet",
+          "airline_code": "ZE",
+          "airline_type": "lowcost",
+          "est_price_thb": 10900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-12-09",
+          "return": "2027-12-12",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "BKK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "China Airlines",
+          "airline_code": "CI",
+          "airline_type": "full",
+          "est_price_thb": 10900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "30 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-12-09",
+          "return": "2027-12-12",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20TPE%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/tpe/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-TPE/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "DMK",
+          "destination": "XIY",
+          "city_th": "ซีอาน",
+          "city_en": "Xi'an",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 8900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-12-09",
+          "return": "2027-12-12",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20XIY%20on%202027-12-09%20through%202027-12-12%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/xiy/271209/271212/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-XIY/2027-12-09/2027-12-12?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=xiy&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nye27",
+      "name": "วันสิ้นปี 2027 – ปีใหม่ 2028",
+      "start": "2027-12-31",
+      "end": "2028-01-02",
+      "days_off": 3,
+      "leave_days": 0,
+      "leave_detail": "ไม่ต้องลา (ศ. 31 ธ.ค. – อา. 2 ม.ค.)",
+      "holiday_type": "ราชการ & ธนาคาร",
+      "flight_plan": "บินคืนพฤหัส 30 ธ.ค. หลังเลิกงาน – กลับดึกอาทิตย์ 2 ม.ค. 2028",
+      "note": "เคาต์ดาวน์ 2028 ราคาพีคสุดของปี แนะนำจองตั้งแต่ครึ่งปีแรก",
+      "peak_level": "high",
+      "routes": [
+        {
+          "country": "japan",
+          "origin": "DMK",
+          "destination": "NRT",
+          "city_th": "โตเกียว",
+          "city_en": "Tokyo",
+          "airline": "Thai AirAsia X",
+          "airline_code": "XJ",
+          "airline_type": "lowcost",
+          "est_price_thb": 18900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-12-30",
+          "return": "2028-01-02",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20NRT%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/nrt/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-NRT/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล",
+          "city_en": "Seoul",
+          "airline": "Jeju Air",
+          "airline_code": "7C",
+          "airline_type": "lowcost",
+          "est_price_thb": 14900,
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-12-30",
+          "return": "2028-01-02",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20BKK%20to%20ICN%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/bkk/icn/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/BKK-ICN/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "taiwan",
+          "origin": "DMK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 10900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-12-30",
+          "return": "2028-01-02",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20TPE%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/tpe/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-TPE/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        },
+        {
+          "country": "china",
+          "origin": "DMK",
+          "destination": "SZX",
+          "city_th": "เซินเจิ้น",
+          "city_en": "Shenzhen",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 8900,
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-12-30",
+          "return": "2028-01-02",
+          "links": {
+            "google_flights": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20SZX%20on%202027-12-30%20through%202028-01-02%20nonstop&curr=THB&hl=th",
+            "skyscanner": "https://www.skyscanner.co.th/transport/flights/dmk/szx/271230/280102/?adultsv2=1&cabinclass=economy&preferdirects=true&currency=THB",
+            "kayak": "https://www.kayak.co.th/flights/DMK-SZX/2027-12-30/2028-01-02?sort=price_a&fs=stops=0",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=szx&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

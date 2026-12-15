@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>ทริปไม่ต้องลางาน & หยุดยาว 2027 · BKK Direct Flight Deals</title>
+  <meta name="description" content="รวมแผนทริปไม่ต้องลางานและวันหยุดยาวไทยปี 2027 พร้อมดีลบินตรงจาก BKK / DMK ไปญี่ปุ่น เกาหลีใต้ ไต้หวัน และจีน" />
+  <meta name="theme-color" content="#0d7a71" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Inter", "IBM Plex Sans Thai", ui-sans-serif, system-ui, sans-serif;
+      --color-ink: #13232f;
+      --color-muted: #5d6c76;
+      --color-mist: #f3f5f2;
+      --color-line: #e3e8e5;
+      --color-lagoon-50: #ecf7f5;
+      --color-lagoon-100: #d3eee9;
+      --color-lagoon-500: #149186;
+      --color-lagoon-600: #0d7a71;
+      --color-lagoon-700: #0b625b;
+    }
+  </style>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+
+<body class="min-h-screen bg-mist font-sans text-ink antialiased">
+  <header class="sticky top-0 z-40 border-b border-line/80 bg-white/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6">
+      <div class="grid size-10 shrink-0 place-items-center rounded-xl bg-lagoon-600 text-white shadow-sm">
+        <svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+      </div>
+      <div class="min-w-0 flex-1">
+        <h1 class="truncate text-[15px] font-bold tracking-tight sm:text-lg">ทริปไม่ต้องลางาน & หยุดยาว <span class="text-lagoon-600">2027</span></h1>
+        <p class="truncate text-xs text-muted sm:text-[13px]">
+          <span class="hidden sm:inline">BKK / DMK บินตรง · </span>อัปเดตล่าสุด
+          <time id="last-updated" class="font-medium text-ink">กำลังโหลด…</time>
+        </p>
+      </div>
+      <button id="refresh-btn" type="button" aria-label="รีเฟรชข้อมูล"
+        class="group inline-flex shrink-0 items-center gap-2 rounded-xl bg-ink px-3.5 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-lagoon-700 active:scale-[.97] disabled:opacity-60">
+        <svg id="refresh-icon" viewBox="0 0 24 24" class="size-4 transition-transform group-hover:rotate-45" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+        <span class="hidden sm:inline">Refresh</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-4 pb-16 sm:px-6">
+    <!-- Hero + Summary stats -->
+    <section class="pt-6 sm:pt-8" aria-labelledby="page-title">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-lagoon-600">Thai Public & Bank Holidays 2027</p>
+          <h2 id="page-title" class="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">จับคู่วันหยุดยาว 2027 กับดีลบินตรง</h2>
+          <p class="mt-1 text-sm text-muted">บินศุกร์เย็น–กลับอาทิตย์ หรือต่อวันหยุดชดเชย ไปญี่ปุ่น เกาหลีใต้ ไต้หวัน และจีน</p>
+        </div>
+        <div id="kpi-strip" class="grid w-full grid-cols-3 gap-2 sm:w-auto sm:gap-3">
+          <div class="skeleton h-16 rounded-2xl sm:w-28"></div>
+          <div class="skeleton h-16 rounded-2xl sm:w-28"></div>
+          <div class="skeleton h-16 rounded-2xl sm:w-32"></div>
+        </div>
+      </div>
+
+      <!-- Country Tabs (All + 4 countries) -->
+      <div id="country-tabs" role="tablist" aria-label="ประเทศปลายทาง" class="no-scrollbar mt-5 flex gap-2 overflow-x-auto pb-1 sm:grid sm:grid-cols-5 sm:overflow-visible">
+        <div class="skeleton h-14 w-32 shrink-0 rounded-2xl sm:w-auto"></div>
+        <div class="skeleton h-14 w-32 shrink-0 rounded-2xl sm:w-auto"></div>
+        <div class="skeleton h-14 w-32 shrink-0 rounded-2xl sm:w-auto"></div>
+        <div class="skeleton h-14 w-32 shrink-0 rounded-2xl sm:w-auto"></div>
+        <div class="skeleton h-14 w-32 shrink-0 rounded-2xl sm:w-auto"></div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="card mt-3 p-3 sm:p-4">
+        <div class="flex flex-col gap-3">
+          <div class="flex flex-col gap-2.5 sm:flex-row sm:items-center">
+            <label class="relative block min-w-0 flex-1">
+              <span class="sr-only">ค้นหาวันหยุดหรือเมือง</span>
+              <svg viewBox="0 0 24 24" class="pointer-events-none absolute left-3 top-1/2 size-[18px] -translate-y-1/2 text-muted" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input id="search-input" type="search" autocomplete="off" placeholder="ค้นหาวันหยุด, เดือน, เมือง หรือสนามบิน เช่น สงกรานต์, โตเกียว, ICN"
+                class="h-10 w-full rounded-xl border border-line bg-mist/60 pl-10 pr-3 text-sm outline-none transition placeholder:text-muted/70 focus:border-lagoon-500 focus:bg-white focus:ring-4 focus:ring-lagoon-100" />
+            </label>
+            <div class="flex items-center gap-2">
+              <label for="sort-select" class="shrink-0 text-xs font-semibold text-muted">เรียง</label>
+              <select id="sort-select" class="h-10 flex-1 rounded-xl border border-line bg-mist/60 px-3 text-xs font-semibold text-ink outline-none focus:border-lagoon-500 sm:flex-none">
+                <option value="date">ตามปฏิทิน (ม.ค.–ธ.ค.)</option>
+                <option value="price">ราคาถูกสุดก่อน</option>
+                <option value="days">วันหยุดยาวสุดก่อน</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-2.5 border-t border-line/70 pt-3">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-semibold text-muted">วันลา</span>
+              <div id="leave-filter" class="segmented" role="radiogroup" aria-label="กรองตามวันลา">
+                <button type="button" data-value="all" role="radio" aria-checked="true" id="leave-all">ทั้งหมด</button>
+                <button type="button" data-value="zero" role="radio" aria-checked="false" id="leave-zero">ไม่ต้องลา (0 วัน)</button>
+                <button type="button" data-value="some" role="radio" aria-checked="false" id="leave-some">ลาเพิ่ม 1–2 วัน</button>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-semibold text-muted">ต้นทาง</span>
+              <div id="origin-filter" class="segmented" role="radiogroup" aria-label="สนามบินต้นทาง">
+                <button type="button" data-value="all" role="radio" aria-checked="true" id="origin-all">ทั้งหมด</button>
+                <button type="button" data-value="BKK" role="radio" aria-checked="false" id="origin-bkk">BKK</button>
+                <button type="button" data-value="DMK" role="radio" aria-checked="false" id="origin-dmk">DMK</button>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-semibold text-muted">สายการบิน</span>
+              <div id="type-filter" class="segmented" role="radiogroup" aria-label="ประเภทสายการบิน">
+                <button type="button" data-value="all" role="radio" aria-checked="true" id="type-all">ทั้งหมด</button>
+                <button type="button" data-value="lowcost" role="radio" aria-checked="false" id="type-lowcost">Low-cost</button>
+                <button type="button" data-value="full" role="radio" aria-checked="false" id="type-full">Full Service</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p id="data-note" class="mt-2.5 px-1 text-xs leading-relaxed text-muted"></p>
+    </section>
+
+    <!-- HOLIDAY TRIPS GRID -->
+    <section id="holidays" class="pt-5" aria-label="รายการทริปวันหยุดยาว 2027">
+      <div id="result-meta" class="mb-3 text-xs font-medium text-muted"></div>
+      <div id="holiday-list" class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+        <div class="skeleton h-80 rounded-2xl"></div>
+        <div class="skeleton h-80 rounded-2xl"></div>
+        <div class="skeleton h-80 rounded-2xl"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-line bg-white/70">
+    <div class="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-5 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6">
+      <p>ทริปไม่ต้องลางาน & หยุดยาว 2027 · แชร์ในกลุ่มเพื่อน ✈️ ราคาเป็นการประมาณการ โปรดตรวจสอบราคาจริงก่อนจอง</p>
+      <p>โหลดข้อมูลจาก <code class="rounded bg-mist px-1.5 py-0.5 text-ink">data/deals.json</code></p>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"
+    class="pointer-events-none fixed inset-x-0 bottom-5 z-50 mx-auto w-fit max-w-[92vw] translate-y-4 rounded-xl bg-ink px-4 py-2.5 text-sm font-medium text-white opacity-0 shadow-lg transition duration-300"></div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

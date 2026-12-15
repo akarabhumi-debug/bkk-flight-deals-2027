@@ -1,0 +1,59 @@
+name: Daily Flight Deals Update (07:00 ICT)
+
+on:
+  schedule:
+    # 00:00 UTC = 07:00 น. เวลาประเทศไทย (UTC+7)
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "Gemini model override (optional)"
+        required: false
+        default: "gemini-2.5-flash"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-deals-update
+  cancel-in-progress: false
+
+jobs:
+  update-deals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Scan & update data/deals.json via Gemini Search Grounding
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ inputs.model || 'gemini-2.5-flash' }}
+        run: python scripts/update_deals.py
+
+      - name: Double-check JSON validity
+        run: python scripts/update_deals.py --validate-file data/deals.json
+
+      - name: Commit & push updated deals.json
+        run: |
+          if git diff --quiet data/deals.json; then
+            echo "No changes in data/deals.json — skipping commit."
+            exit 0
+          fi
+          TH_DATE=$(TZ=Asia/Bangkok date '+%Y-%m-%d %H:%M ICT')
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/deals.json
+          git commit -m "chore(deals): daily update (${TH_DATE})"
+          git push

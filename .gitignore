@@ -1,0 +1,8 @@
+.vercel
+.DS_Store
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/.deals.*.tmp
