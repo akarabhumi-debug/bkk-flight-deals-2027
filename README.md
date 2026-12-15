@@ -14,10 +14,10 @@ Static Web Dashboard สำหรับวางแผนทริปวัน�
 │   ├── deals.json                       # ⭐ ข้อมูลดีลล่าสุด (อัปเดตอัตโนมัติทุกวัน)
 │   └── thai_holidays_2027.json          # ปฏิทินวันหยุดราชการและวันหยุดธนาคารไทยปี 2027
 ├── scripts/
+│   ├── requirements.txt
 │   └── update_deals.py                  # สคริปต์เรียก Gemini API + Search Grounding + Validate Schema
 ├── .github/workflows/
 │   └── daily-update.yml                 # Cron 07:00 น. (UTC+7) + Auto-commit & push
-├── requirements.txt
 └── vercel.json
 ```
 
@@ -50,7 +50,7 @@ python3 -m http.server 8080
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+pip install -r scripts/requirements.txt
 
 # ทดสอบฟังก์ชันสร้างลิงก์ & Schema Validator แบบออฟไลน์ (ไม่ใช้ API Key)
 python scripts/update_deals.py --self-test

@@ -421,7 +421,7 @@ def validate_deals(payload: dict[str, Any], holidays_ref: dict[str, Any] | None 
     """Return a list of schema and semantic validation errors (empty if valid)."""
     errors: list[str] = []
     if Draft202012Validator is None:
-        return ["Missing dependency: jsonschema (run `pip install -r requirements.txt`)"]
+        return ["Missing dependency: jsonschema (run `pip install -r scripts/requirements.txt`)"]
 
     validator = Draft202012Validator(DEALS_SCHEMA)
     for err in sorted(validator.iter_errors(payload), key=lambda e: list(e.path)):
@@ -1060,7 +1060,7 @@ def main() -> int:
     try:
         from google import genai
     except ImportError:
-        print("[error] Missing google-genai SDK. Install with: pip install -r requirements.txt", file=sys.stderr)
+        print("[error] Missing google-genai SDK. Install with: pip install -r scripts/requirements.txt", file=sys.stderr)
         return 1
 
     model_name = (args.model or "gemini-3.5-flash-lite").strip()
