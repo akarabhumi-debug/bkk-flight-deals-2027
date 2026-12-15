@@ -102,10 +102,12 @@
       }
 
       const minPrice = Math.min(...routes.map((r) => r.est_price_thb));
-      items.push({ h, routes, minPrice });
+      const bestDrop = Math.min(0, ...routes.map((r) => (typeof r.price_diff_thb === 'number' ? r.price_diff_thb : 0)));
+      items.push({ h, routes, minPrice, bestDrop });
     }
 
     if (state.sort === 'price') items.sort((a, b) => a.minPrice - b.minPrice);
+    else if (state.sort === 'drop') items.sort((a, b) => a.bestDrop - b.bestDrop || a.minPrice - b.minPrice);
     else if (state.sort === 'days') items.sort((a, b) => b.h.days_off - a.h.days_off || a.h.leave_days - b.h.leave_days);
     else items.sort((a, b) => a.h.start.localeCompare(b.h.start));
 
@@ -121,11 +123,34 @@
     }
     const groups = [...map.values()];
     for (const g of groups) {
-      g.routes.sort((a, b) => (a.airline_type === 'lowcost' ? 0 : 1) - (b.airline_type === 'lowcost' ? 0 : 1) || a.est_price_thb - b.est_price_thb);
+      if (state.sort === 'drop') {
+        g.routes.sort((a, b) => {
+          const da = typeof a.price_diff_thb === 'number' ? a.price_diff_thb : 0;
+          const db = typeof b.price_diff_thb === 'number' ? b.price_diff_thb : 0;
+          return da - db || a.est_price_thb - b.est_price_thb;
+        });
+      } else {
+        g.routes.sort((a, b) => (a.airline_type === 'lowcost' ? 0 : 1) - (b.airline_type === 'lowcost' ? 0 : 1) || a.est_price_thb - b.est_price_thb);
+      }
       g.minPrice = Math.min(...g.routes.map((r) => r.est_price_thb));
+      g.bestDrop = Math.min(0, ...g.routes.map((r) => (typeof r.price_diff_thb === 'number' ? r.price_diff_thb : 0)));
     }
     if (state.sort === 'price') groups.sort((a, b) => a.minPrice - b.minPrice);
+    else if (state.sort === 'drop') groups.sort((a, b) => a.bestDrop - b.bestDrop || a.minPrice - b.minPrice);
     return groups;
+  }
+
+  function renderPriceDiff(r) {
+    if (typeof r.price_diff_thb !== 'number') return '';
+    const diff = r.price_diff_thb;
+    const prevHint = typeof r.prev_price_thb === 'number' ? `เมื่อวาน ${thb(r.prev_price_thb)}` : 'เทียบราคารอบก่อน';
+    if (diff < 0) {
+      return `<div class="mt-0.5"><span class="num inline-flex items-center rounded bg-emerald-50 px-1.5 py-0.5 text-[11px] font-semibold leading-tight text-emerald-700 ring-1 ring-emerald-200/80" title="${esc(prevHint)}">↓ ถูกลง ${thb(Math.abs(diff))}</span></div>`;
+    }
+    if (diff > 0) {
+      return `<div class="mt-0.5"><span class="num inline-flex items-center rounded bg-rose-50 px-1.5 py-0.5 text-[11px] font-semibold leading-tight text-rose-700 ring-1 ring-rose-200/80" title="${esc(prevHint)}">↑ แพงขึ้น ${thb(diff)}</span></div>`;
+    }
+    return `<div class="mt-0.5 text-[11px] leading-tight text-muted" title="${esc(prevHint)}">• เท่าเมื่อวาน</div>`;
   }
 
   function renderHeader() {
@@ -187,9 +212,16 @@
       high: ['ราคา: พีค (รีบจอง)', 'bg-rose-50 text-rose-700 ring-1 ring-rose-200/70'],
     };
 
-    const totalRoutes = items.reduce((s, x) => s + x.routes.length, 0);
+    const allRoutes = items.flatMap((x) => x.routes);
+    const totalRoutes = allRoutes.length;
+    const droppedCount = allRoutes.filter((r) => typeof r.price_diff_thb === 'number' && r.price_diff_thb < 0).length;
+    const increasedCount = allRoutes.filter((r) => typeof r.price_diff_thb === 'number' && r.price_diff_thb > 0).length;
+    const hasDiff = allRoutes.some((r) => typeof r.price_diff_thb === 'number');
     const countryLabel = state.country === 'all' ? 'ทุกประเทศ (7 เมืองเด่น)' : `${countryMap[state.country].flag} ${countryMap[state.country].name_th}`;
-    $('#result-meta').textContent = `แสดง ${items.length} ช่วงวันหยุด · ${totalRoutes} ตัวเลือกเที่ยวบิน · ${countryLabel} · อ้างอิง Trip.com`;
+    const diffMeta = hasDiff
+      ? ` · <span class="font-semibold text-emerald-700">↓ ถูกลง ${droppedCount} รูท</span> · <span class="font-semibold text-rose-700">↑ แพงขึ้น ${increasedCount} รูท</span>`
+      : '';
+    $('#result-meta').innerHTML = `แสดง ${items.length} ช่วงวันหยุด · ${totalRoutes} ตัวเลือกเที่ยวบิน · ${esc(countryLabel)} · อ้างอิง Trip.com${diffMeta}`;
 
     if (!items.length) {
       $('#holiday-list').innerHTML = `
@@ -234,6 +266,7 @@
               <div class="flex shrink-0 items-center gap-2">
                 <div class="text-right">
                   <div class="num text-sm font-bold text-lagoon-700">≈ ${thb(r.est_price_thb)}</div>
+                  ${renderPriceDiff(r)}
                 </div>
                 <a class="inline-flex shrink-0 items-center gap-1 rounded-lg bg-ink px-2.5 py-1.5 text-xs font-semibold text-white transition hover:bg-lagoon-700"
                    href="${esc(tripUrl)}" target="_blank" rel="noopener noreferrer" title="เช็กราคาจริงบน Trip.com">Trip.com ↗</a>

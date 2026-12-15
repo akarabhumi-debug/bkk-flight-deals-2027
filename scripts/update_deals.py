@@ -189,6 +189,7 @@ DEALS_SCHEMA: dict[str, Any] = {
     "properties": {
         "title": {"type": "string", "minLength": 3},
         "last_updated": {"type": "string", "pattern": r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+07:00$"},
+        "compared_with": {"type": ["string", "null"]},
         "currency": {"type": "string", "const": "THB"},
         "data_note": {"type": "string"},
         "countries": {
@@ -247,6 +248,8 @@ DEALS_SCHEMA: dict[str, Any] = {
                                 "airline_code": {"type": "string", "pattern": r"^[A-Z0-9]{2}$"},
                                 "airline_type": {"type": "string", "enum": ["lowcost", "full"]},
                                 "est_price_thb": {"type": "integer", "minimum": 1500, "maximum": 150000},
+                                "prev_price_thb": {"type": ["integer", "null"], "minimum": 1500, "maximum": 150000},
+                                "price_diff_thb": {"type": ["integer", "null"]},
                                 "baggage": {
                                     "type": "object",
                                     "required": ["carry_on", "checked", "checked_included"],
@@ -427,6 +430,85 @@ def normalize_holiday_batch(
         })
 
     return holidays_out
+
+
+def load_existing_deals(path: Path = DEALS_PATH) -> dict[str, Any] | None:
+    """Safely load existing data/deals.json for day-over-day price comparison."""
+    if not path.exists():
+        return None
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) and isinstance(data.get("holiday_trips"), list) else None
+    except Exception as exc:  # noqa: BLE001
+        print(f"[warn] Could not read previous {path} for price diff: {exc}", file=sys.stderr)
+        return None
+
+
+def apply_price_diffs(
+    holiday_trips: list[dict[str, Any]],
+    prev_data: dict[str, Any] | None,
+    today_str: str,
+) -> tuple[str | None, dict[str, int]]:
+    """Annotate each route with prev_price_thb and price_diff_thb (est - prev).
+
+    - On a new Thailand calendar day (prev_date != today_str), uses the previous
+      snapshot's est_price_thb as yesterday's baseline.
+    - On a same-day re-run (prev_date == today_str), preserves prev_price_thb if
+      already recorded so yesterday's baseline isn't wiped by manual re-runs;
+      otherwise falls back to the previous run's est_price_thb.
+    """
+    summary = {"dropped": 0, "increased": 0, "unchanged": 0, "new": 0}
+    if not prev_data:
+        for h in holiday_trips:
+            for r in h["routes"]:
+                r["prev_price_thb"] = None
+                r["price_diff_thb"] = None
+                summary["new"] += 1
+        return None, summary
+
+    prev_updated = str(prev_data.get("last_updated") or "").strip() or None
+    prev_date = (prev_updated or "")[:10]
+    same_day = bool(prev_date and prev_date == today_str)
+
+    baseline_by_city: dict[tuple[str, str, str], int] = {}
+    baseline_by_dest: dict[tuple[str, str, str], int] = {}
+    for h in prev_data.get("holiday_trips", []):
+        hid = str(h.get("id", "")).strip()
+        for r in h.get("routes", []):
+            atype = str(r.get("airline_type", "")).strip()
+            city_en = str(r.get("city_en", "")).strip()
+            dest = str(r.get("destination", "")).strip().upper()
+            prev_p = r.get("prev_price_thb") if (same_day and isinstance(r.get("prev_price_thb"), int)) else r.get("est_price_thb")
+            if isinstance(prev_p, int) and prev_p >= 1500:
+                if city_en:
+                    baseline_by_city[(hid, city_en, atype)] = prev_p
+                if dest:
+                    baseline_by_dest[(hid, dest, atype)] = prev_p
+
+    for h in holiday_trips:
+        hid = h["id"]
+        for r in h["routes"]:
+            atype = r["airline_type"]
+            prev_p = baseline_by_city.get((hid, r["city_en"], atype))
+            if prev_p is None:
+                prev_p = baseline_by_dest.get((hid, r["destination"], atype))
+            if prev_p is not None:
+                diff = int(r["est_price_thb"]) - int(prev_p)
+                r["prev_price_thb"] = int(prev_p)
+                r["price_diff_thb"] = diff
+                if diff < 0:
+                    summary["dropped"] += 1
+                elif diff > 0:
+                    summary["increased"] += 1
+                else:
+                    summary["unchanged"] += 1
+            else:
+                r["prev_price_thb"] = None
+                r["price_diff_thb"] = None
+                summary["new"] += 1
+
+    compared_with = prev_data.get("compared_with") if (same_day and prev_data.get("compared_with")) else prev_updated
+    return compared_with, summary
 
 
 # ---------------------------------------------------------------------------
@@ -630,6 +712,59 @@ def run_self_test() -> int:
     bad_errors = validate_deals({"title": "broken"}, holidays_ref)
     assert len(bad_errors) > 0, "Invalid payload must be rejected"
 
+    print("[self-test] Checking daily price diff logic (new day + same-day preservation)...")
+    prev_snapshot = {
+        "last_updated": "2026-12-14T07:00:00+07:00",
+        "holiday_trips": [
+            {
+                "id": "new-year-2027",
+                "routes": [
+                    {"city_en": "Tokyo", "destination": "NRT", "airline_type": "lowcost", "est_price_thb": 12000},
+                    {"city_en": "Tokyo", "destination": "HND", "airline_type": "full", "est_price_thb": 18000},
+                    {"city_en": "Seoul", "destination": "ICN", "airline_type": "lowcost", "est_price_thb": 9500},
+                ],
+            }
+        ],
+    }
+    new_trips = [
+        {
+            "id": "new-year-2027",
+            "routes": [
+                {"city_en": "Tokyo", "destination": "HND", "airline_type": "lowcost", "est_price_thb": 10800},
+                {"city_en": "Tokyo", "destination": "HND", "airline_type": "full", "est_price_thb": 18800},
+                {"city_en": "Seoul", "destination": "ICN", "airline_type": "lowcost", "est_price_thb": 9500},
+                {"city_en": "Beijing", "destination": "PKX", "airline_type": "lowcost", "est_price_thb": 7200},
+            ],
+        }
+    ]
+    compared_with, diff_sum = apply_price_diffs(new_trips, prev_snapshot, "2026-12-15")
+    assert compared_with == "2026-12-14T07:00:00+07:00"
+    assert diff_sum == {"dropped": 1, "increased": 1, "unchanged": 1, "new": 1}, f"Unexpected diff_sum: {diff_sum}"
+    r0, r1, r2, r3 = new_trips[0]["routes"]
+    assert (r0["prev_price_thb"], r0["price_diff_thb"]) == (12000, -1200)
+    assert (r1["prev_price_thb"], r1["price_diff_thb"]) == (18000, 800)
+    assert (r2["prev_price_thb"], r2["price_diff_thb"]) == (9500, 0)
+    assert (r3["prev_price_thb"], r3["price_diff_thb"]) == (None, None)
+
+    # Same-day re-run must keep yesterday's baseline (prev_price_thb) intact
+    same_day_prev = {
+        "last_updated": "2026-12-15T07:00:00+07:00",
+        "compared_with": "2026-12-14T07:00:00+07:00",
+        "holiday_trips": new_trips,
+    }
+    rerun_trips = [
+        {
+            "id": "new-year-2027",
+            "routes": [
+                {"city_en": "Tokyo", "destination": "NRT", "airline_type": "lowcost", "est_price_thb": 10500},
+            ],
+        }
+    ]
+    cw2, sum2 = apply_price_diffs(rerun_trips, same_day_prev, "2026-12-15")
+    assert cw2 == "2026-12-14T07:00:00+07:00"
+    assert (rerun_trips[0]["routes"][0]["prev_price_thb"], rerun_trips[0]["routes"][0]["price_diff_thb"]) == (12000, -1500)
+    assert sum2["dropped"] == 1
+
     now_bkk = dt.datetime.now(BKK_TZ).replace(microsecond=0).isoformat()
     assert now_bkk.endswith("+07:00"), f"Expected +07:00 timestamp, got {now_bkk}"
 
@@ -691,6 +826,7 @@ def main() -> int:
     )
 
     try:
+        prev_deals = load_existing_deals(DEALS_PATH)
         client = genai.Client(api_key=api_key)
         all_holiday_trips: list[dict[str, Any]] = []
 
@@ -706,9 +842,17 @@ def main() -> int:
         order = {h["id"]: i for i, h in enumerate(holidays_ref["long_weekends"])}
         all_holiday_trips.sort(key=lambda x: order.get(x["id"], 999))
 
+        compared_with, diff_summary = apply_price_diffs(all_holiday_trips, prev_deals, today_str)
+        print(
+            f"[info] Price diff vs previous ({compared_with or 'none'}): "
+            f"dropped={diff_summary['dropped']}, increased={diff_summary['increased']}, "
+            f"unchanged={diff_summary['unchanged']}, new={diff_summary['new']}"
+        )
+
         payload = {
             "title": "ทริปไม่ต้องลางาน & หยุดยาว 2027 · BKK/DMK Direct (Trip.com)",
             "last_updated": now_bkk.isoformat(),
+            "compared_with": compared_with,
             "currency": "THB",
             "data_note": (
                 "อัปเดตอัตโนมัติอ้างอิงจาก Trip.com · ครบทั้ง 13 ช่วงวันหยุดยาว 2027 · "
