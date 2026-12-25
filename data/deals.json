@@ -1,7 +1,7 @@
 {
   "title": "ทริปไม่ต้องลางาน & หยุดยาว 2027 · BKK/DMK Direct (Trip.com)",
-  "last_updated": "2026-12-24T07:52:16+07:00",
-  "compared_with": "2026-12-23T07:54:29+07:00",
+  "last_updated": "2026-12-25T07:53:00+07:00",
+  "compared_with": "2026-12-24T07:52:16+07:00",
   "currency": "THB",
   "data_note": "อัปเดตอัตโนมัติอ้างอิงจาก Trip.com · ครบทั้ง 13 ช่วงวันหยุดยาว 2027 · 7 เมือง (ปักกิ่ง ไทเป เกาสง อินชอน ปูซาน โตเกียว โอซาก้า) ทั้ง Low-cost และ Full Service — ราคาไป-กลับบินตรงโดยประมาณ กรุณากดปุ่ม Trip.com เพื่อเช็กราคาจริงก่อนจอง",
   "countries": [
@@ -46,6 +46,34 @@
       "routes": [
         {
           "country": "china",
+          "origin": "DMK",
+          "destination": "PKX",
+          "city_th": "ปักกิ่ง",
+          "city_en": "Beijing",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 8900,
+          "source": "Trip.com",
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2026-12-31",
+          "return": "2027-01-03",
+          "links": {
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          },
+          "prev_price_thb": null,
+          "price_diff_thb": null
+        },
+        {
+          "country": "china",
           "origin": "BKK",
           "destination": "PEK",
           "city_th": "ปักกิ่ง",
@@ -69,19 +97,19 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pek&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 14500,
-          "price_diff_thb": -1000
+          "prev_price_thb": 13500,
+          "price_diff_thb": 0
         },
         {
           "country": "taiwan",
-          "origin": "DMK",
+          "origin": "BKK",
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
-          "airline": "Thai Lion Air",
-          "airline_code": "SL",
+          "airline": "Thai Vietjet Air",
+          "airline_code": "VZ",
           "airline_type": "lowcost",
-          "est_price_thb": 7200,
+          "est_price_thb": 7500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -91,14 +119,14 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
           "prev_price_thb": 7200,
-          "price_diff_thb": 0
+          "price_diff_thb": 300
         },
         {
           "country": "taiwan",
@@ -125,19 +153,19 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 15900,
-          "price_diff_thb": -1700
+          "prev_price_thb": 14200,
+          "price_diff_thb": 0
         },
         {
           "country": "taiwan",
-          "origin": "BKK",
+          "origin": "DMK",
           "destination": "KHH",
           "city_th": "เกาสง",
           "city_en": "Kaohsiung",
-          "airline": "Thai Lion Air",
-          "airline_code": "SL",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 7500,
+          "est_price_thb": 6900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -147,14 +175,14 @@
           "depart": "2026-12-31",
           "return": "2027-01-03",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 6900,
-          "price_diff_thb": 600
+          "prev_price_thb": 7500,
+          "price_diff_thb": -600
         },
         {
           "country": "taiwan",
@@ -165,7 +193,7 @@
           "airline": "China Airlines",
           "airline_code": "CI",
           "airline_type": "full",
-          "est_price_thb": 13900,
+          "est_price_thb": 13800,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -182,7 +210,7 @@
             }
           },
           "prev_price_thb": 13900,
-          "price_diff_thb": 0
+          "price_diff_thb": -100
         },
         {
           "country": "korea",
@@ -190,13 +218,13 @@
           "destination": "ICN",
           "city_th": "โซล (อินชอน)",
           "city_en": "Seoul",
-          "airline": "Jeju Air",
-          "airline_code": "7C",
+          "airline": "T'way Air",
+          "airline_code": "TW",
           "airline_type": "lowcost",
           "est_price_thb": 11500,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
+            "carry_on": "7 กก.",
             "checked": "ไม่รวม",
             "checked_included": false
           },
@@ -221,7 +249,7 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 18500,
+          "est_price_thb": 19500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -237,8 +265,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 22900,
-          "price_diff_thb": -4400
+          "prev_price_thb": 18500,
+          "price_diff_thb": 1000
         },
         {
           "country": "korea",
@@ -246,10 +274,10 @@
           "destination": "PUS",
           "city_th": "ปูซาน",
           "city_en": "Busan",
-          "airline": "Jin Air",
-          "airline_code": "LJ",
+          "airline": "Jeju Air",
+          "airline_code": "7C",
           "airline_type": "lowcost",
-          "est_price_thb": 12000,
+          "est_price_thb": 10800,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -265,8 +293,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 10900,
-          "price_diff_thb": 1100
+          "prev_price_thb": 12000,
+          "price_diff_thb": -1200
         },
         {
           "country": "korea",
@@ -274,14 +302,14 @@
           "destination": "PUS",
           "city_th": "ปูซาน",
           "city_en": "Busan",
-          "airline": "Korean Air",
-          "airline_code": "KE",
+          "airline": "Air Busan",
+          "airline_code": "BX",
           "airline_type": "full",
-          "est_price_thb": 19000,
+          "est_price_thb": 16500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
-            "checked": "23 กก.",
+            "checked": "20 กก.",
             "checked_included": true
           },
           "depart": "2026-12-31",
@@ -293,7 +321,7 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 21500,
+          "prev_price_thb": 19000,
           "price_diff_thb": -2500
         },
         {
@@ -305,7 +333,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 13500,
+          "est_price_thb": 13900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -321,8 +349,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 13900,
-          "price_diff_thb": -400
+          "prev_price_thb": 13500,
+          "price_diff_thb": 400
         },
         {
           "country": "japan",
@@ -333,7 +361,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 23500,
+          "est_price_thb": 24500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -349,8 +377,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 25900,
-          "price_diff_thb": -2400
+          "prev_price_thb": 23500,
+          "price_diff_thb": 1000
         },
         {
           "country": "japan",
@@ -358,10 +386,38 @@
           "destination": "KIX",
           "city_th": "โอซาก้า",
           "city_en": "Osaka",
-          "airline": "Japan Airlines",
-          "airline_code": "JL",
+          "airline": "Peach Aviation",
+          "airline_code": "MM",
+          "airline_type": "lowcost",
+          "est_price_thb": 13200,
+          "source": "Trip.com",
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2026-12-31",
+          "return": "2027-01-03",
+          "links": {
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          },
+          "prev_price_thb": null,
+          "price_diff_thb": null
+        },
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "KIX",
+          "city_th": "โอซาก้า",
+          "city_en": "Osaka",
+          "airline": "Thai Airways",
+          "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 22000,
+          "est_price_thb": 23900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -377,8 +433,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2026-12-31&rdate=2027-01-03&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 26900,
-          "price_diff_thb": -4900
+          "prev_price_thb": 22000,
+          "price_diff_thb": 1900
         }
       ]
     },
@@ -395,6 +451,34 @@
       "note": "มาฆบูชาตรงอาทิตย์ 21 ก.พ. หยุดชดเชยจันทร์ 22 อากาศเย็นกำลังดี",
       "peak_level": "mid",
       "routes": [
+        {
+          "country": "china",
+          "origin": "DMK",
+          "destination": "PKX",
+          "city_th": "ปักกิ่ง",
+          "city_en": "Beijing",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 7900,
+          "source": "Trip.com",
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-02-19",
+          "return": "2027-02-22",
+          "links": {
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          },
+          "prev_price_thb": null,
+          "price_diff_thb": null
+        },
         {
           "country": "china",
           "origin": "BKK",
@@ -420,17 +504,17 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pek&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 13500,
-          "price_diff_thb": -1000
+          "prev_price_thb": 12500,
+          "price_diff_thb": 0
         },
         {
           "country": "taiwan",
-          "origin": "DMK",
+          "origin": "BKK",
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
-          "airline": "Thai Lion Air",
-          "airline_code": "SL",
+          "airline": "Thai Vietjet Air",
+          "airline_code": "VZ",
           "airline_type": "lowcost",
           "est_price_thb": 6800,
           "source": "Trip.com",
@@ -442,14 +526,14 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 6500,
-          "price_diff_thb": 300
+          "prev_price_thb": 6800,
+          "price_diff_thb": 0
         },
         {
           "country": "taiwan",
@@ -476,19 +560,19 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 13900,
-          "price_diff_thb": -400
+          "prev_price_thb": 13500,
+          "price_diff_thb": 0
         },
         {
           "country": "taiwan",
-          "origin": "BKK",
+          "origin": "DMK",
           "destination": "KHH",
           "city_th": "เกาสง",
           "city_en": "Kaohsiung",
-          "airline": "Thai Lion Air",
-          "airline_code": "SL",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 7100,
+          "est_price_thb": 6200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -498,14 +582,14 @@
           "depart": "2027-02-19",
           "return": "2027-02-22",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 6200,
-          "price_diff_thb": 900
+          "prev_price_thb": 7100,
+          "price_diff_thb": -900
         },
         {
           "country": "taiwan",
@@ -516,7 +600,7 @@
           "airline": "China Airlines",
           "airline_code": "CI",
           "airline_type": "full",
-          "est_price_thb": 13000,
+          "est_price_thb": 12900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -532,8 +616,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 12900,
-          "price_diff_thb": 100
+          "prev_price_thb": 13000,
+          "price_diff_thb": -100
         },
         {
           "country": "korea",
@@ -544,7 +628,7 @@
           "airline": "T'way Air",
           "airline_code": "TW",
           "airline_type": "lowcost",
-          "est_price_thb": 10500,
+          "est_price_thb": 10200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -560,8 +644,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9900,
-          "price_diff_thb": 600
+          "prev_price_thb": 10500,
+          "price_diff_thb": -300
         },
         {
           "country": "korea",
@@ -569,13 +653,13 @@
           "destination": "ICN",
           "city_th": "โซล (อินชอน)",
           "city_en": "Seoul",
-          "airline": "Thai Airways",
-          "airline_code": "TG",
+          "airline": "Korean Air",
+          "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 17500,
+          "est_price_thb": 18200,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "7 กก.",
+            "carry_on": "10 กก.",
             "checked": "23 กก.",
             "checked_included": true
           },
@@ -588,8 +672,36 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 19900,
-          "price_diff_thb": -2400
+          "prev_price_thb": 17500,
+          "price_diff_thb": 700
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "PUS",
+          "city_th": "ปูซาน",
+          "city_en": "Busan",
+          "airline": "Jeju Air",
+          "airline_code": "7C",
+          "airline_type": "lowcost",
+          "est_price_thb": 9900,
+          "source": "Trip.com",
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-02-19",
+          "return": "2027-02-22",
+          "links": {
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          },
+          "prev_price_thb": 11000,
+          "price_diff_thb": -1100
         },
         {
           "country": "korea",
@@ -599,40 +711,12 @@
           "city_en": "Busan",
           "airline": "Air Busan",
           "airline_code": "BX",
-          "airline_type": "lowcost",
-          "est_price_thb": 11000,
-          "source": "Trip.com",
-          "baggage": {
-            "carry_on": "10 กก.",
-            "checked": "ไม่รวม",
-            "checked_included": false
-          },
-          "depart": "2027-02-19",
-          "return": "2027-02-22",
-          "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB",
-            "ota": {
-              "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
-            }
-          },
-          "prev_price_thb": 9500,
-          "price_diff_thb": 1500
-        },
-        {
-          "country": "korea",
-          "origin": "BKK",
-          "destination": "PUS",
-          "city_th": "ปูซาน",
-          "city_en": "Busan",
-          "airline": "Korean Air",
-          "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 18000,
+          "est_price_thb": 15500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
-            "checked": "23 กก.",
+            "checked": "20 กก.",
             "checked_included": true
           },
           "depart": "2027-02-19",
@@ -644,8 +728,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 18900,
-          "price_diff_thb": -900
+          "prev_price_thb": 18000,
+          "price_diff_thb": -2500
         },
         {
           "country": "japan",
@@ -672,8 +756,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11900,
-          "price_diff_thb": 600
+          "prev_price_thb": 12500,
+          "price_diff_thb": 0
         },
         {
           "country": "japan",
@@ -681,10 +765,10 @@
           "destination": "NRT",
           "city_th": "โตเกียว",
           "city_en": "Tokyo",
-          "airline": "Japan Airlines",
-          "airline_code": "JL",
+          "airline": "Thai Airways",
+          "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 21000,
+          "est_price_thb": 22900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -700,8 +784,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 23900,
-          "price_diff_thb": -2900
+          "prev_price_thb": 21000,
+          "price_diff_thb": 1900
         },
         {
           "country": "japan",
@@ -728,8 +812,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11200,
-          "price_diff_thb": 700
+          "prev_price_thb": 11900,
+          "price_diff_thb": 0
         },
         {
           "country": "japan",
@@ -740,7 +824,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 20500,
+          "est_price_thb": 21900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -756,8 +840,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-02-19&rdate=2027-02-22&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 24900,
-          "price_diff_thb": -4400
+          "prev_price_thb": 20500,
+          "price_diff_thb": 1400
         }
       ]
     },
@@ -776,6 +860,34 @@
       "routes": [
         {
           "country": "china",
+          "origin": "DMK",
+          "destination": "PKX",
+          "city_th": "ปักกิ่ง",
+          "city_en": "Beijing",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 8200,
+          "source": "Trip.com",
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-04-03",
+          "return": "2027-04-06",
+          "links": {
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          },
+          "prev_price_thb": null,
+          "price_diff_thb": null
+        },
+        {
+          "country": "china",
           "origin": "BKK",
           "destination": "PEK",
           "city_th": "ปักกิ่ง",
@@ -783,7 +895,7 @@
           "airline": "Air China",
           "airline_code": "CA",
           "airline_type": "full",
-          "est_price_thb": 12800,
+          "est_price_thb": 12900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "5 กก.",
@@ -799,19 +911,19 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pek&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 14000,
-          "price_diff_thb": -1200
+          "prev_price_thb": 12800,
+          "price_diff_thb": 100
         },
         {
           "country": "taiwan",
-          "origin": "DMK",
+          "origin": "BKK",
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
-          "airline": "Thai Lion Air",
-          "airline_code": "SL",
+          "airline": "Thai Vietjet Air",
+          "airline_code": "VZ",
           "airline_type": "lowcost",
-          "est_price_thb": 6900,
+          "est_price_thb": 7200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -821,14 +933,14 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
           "prev_price_thb": 6900,
-          "price_diff_thb": 0
+          "price_diff_thb": 300
         },
         {
           "country": "taiwan",
@@ -839,7 +951,7 @@
           "airline": "EVA Air",
           "airline_code": "BR",
           "airline_type": "full",
-          "est_price_thb": 13800,
+          "est_price_thb": 13900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -855,19 +967,19 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 14500,
-          "price_diff_thb": -700
+          "prev_price_thb": 13800,
+          "price_diff_thb": 100
         },
         {
           "country": "taiwan",
-          "origin": "BKK",
+          "origin": "DMK",
           "destination": "KHH",
           "city_th": "เกาสง",
           "city_en": "Kaohsiung",
-          "airline": "Thai Lion Air",
-          "airline_code": "SL",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 7200,
+          "est_price_thb": 6500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -877,14 +989,14 @@
           "depart": "2027-04-03",
           "return": "2027-04-06",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 6700,
-          "price_diff_thb": 500
+          "prev_price_thb": 7200,
+          "price_diff_thb": -700
         },
         {
           "country": "taiwan",
@@ -911,8 +1023,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 13500,
-          "price_diff_thb": -300
+          "prev_price_thb": 13200,
+          "price_diff_thb": 0
         },
         {
           "country": "korea",
@@ -920,13 +1032,13 @@
           "destination": "ICN",
           "city_th": "โซล (อินชอน)",
           "city_en": "Seoul",
-          "airline": "Jeju Air",
-          "airline_code": "7C",
+          "airline": "T'way Air",
+          "airline_code": "TW",
           "airline_type": "lowcost",
           "est_price_thb": 10900,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
+            "carry_on": "7 กก.",
             "checked": "ไม่รวม",
             "checked_included": false
           },
@@ -939,8 +1051,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 10500,
-          "price_diff_thb": 400
+          "prev_price_thb": 10900,
+          "price_diff_thb": 0
         },
         {
           "country": "korea",
@@ -951,7 +1063,7 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 17800,
+          "est_price_thb": 18900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -967,8 +1079,36 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 21000,
-          "price_diff_thb": -3200
+          "prev_price_thb": 17800,
+          "price_diff_thb": 1100
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "PUS",
+          "city_th": "ปูซาน",
+          "city_en": "Busan",
+          "airline": "Jeju Air",
+          "airline_code": "7C",
+          "airline_type": "lowcost",
+          "est_price_thb": 10400,
+          "source": "Trip.com",
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-04-03",
+          "return": "2027-04-06",
+          "links": {
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          },
+          "prev_price_thb": 11200,
+          "price_diff_thb": -800
         },
         {
           "country": "korea",
@@ -978,40 +1118,12 @@
           "city_en": "Busan",
           "airline": "Air Busan",
           "airline_code": "BX",
-          "airline_type": "lowcost",
-          "est_price_thb": 11200,
-          "source": "Trip.com",
-          "baggage": {
-            "carry_on": "10 กก.",
-            "checked": "ไม่รวม",
-            "checked_included": false
-          },
-          "depart": "2027-04-03",
-          "return": "2027-04-06",
-          "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB",
-            "ota": {
-              "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
-            }
-          },
-          "prev_price_thb": 9900,
-          "price_diff_thb": 1300
-        },
-        {
-          "country": "korea",
-          "origin": "BKK",
-          "destination": "PUS",
-          "city_th": "ปูซาน",
-          "city_en": "Busan",
-          "airline": "Korean Air",
-          "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 18200,
+          "est_price_thb": 15900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
-            "checked": "23 กก.",
+            "checked": "20 กก.",
             "checked_included": true
           },
           "depart": "2027-04-03",
@@ -1023,8 +1135,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 19900,
-          "price_diff_thb": -1700
+          "prev_price_thb": 18200,
+          "price_diff_thb": -2300
         },
         {
           "country": "japan",
@@ -1035,7 +1147,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 12900,
+          "est_price_thb": 13200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1051,8 +1163,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 12500,
-          "price_diff_thb": 400
+          "prev_price_thb": 12900,
+          "price_diff_thb": 300
         },
         {
           "country": "japan",
@@ -1063,7 +1175,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 21500,
+          "est_price_thb": 23500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1079,8 +1191,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 24500,
-          "price_diff_thb": -3000
+          "prev_price_thb": 21500,
+          "price_diff_thb": 2000
         },
         {
           "country": "japan",
@@ -1091,7 +1203,7 @@
           "airline": "Peach Aviation",
           "airline_code": "MM",
           "airline_type": "lowcost",
-          "est_price_thb": 12200,
+          "est_price_thb": 12500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1107,7 +1219,7 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11900,
+          "prev_price_thb": 12200,
           "price_diff_thb": 300
         },
         {
@@ -1116,10 +1228,10 @@
           "destination": "KIX",
           "city_th": "โอซาก้า",
           "city_en": "Osaka",
-          "airline": "Japan Airlines",
-          "airline_code": "JL",
+          "airline": "Thai Airways",
+          "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 21000,
+          "est_price_thb": 22500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1135,8 +1247,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-04-03&rdate=2027-04-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 25500,
-          "price_diff_thb": -4500
+          "prev_price_thb": 21000,
+          "price_diff_thb": 1500
         }
       ]
     },
@@ -1162,7 +1274,7 @@
           "airline": "Thai AirAsia",
           "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 9200,
+          "est_price_thb": 11500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1178,8 +1290,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11500,
-          "price_diff_thb": -2300
+          "prev_price_thb": 9200,
+          "price_diff_thb": 2300
         },
         {
           "country": "china",
@@ -1190,7 +1302,7 @@
           "airline": "Air China",
           "airline_code": "CA",
           "airline_type": "full",
-          "est_price_thb": 14500,
+          "est_price_thb": 18500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "5 กก.",
@@ -1206,8 +1318,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pek&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 16500,
-          "price_diff_thb": -2000
+          "prev_price_thb": 14500,
+          "price_diff_thb": 4000
         },
         {
           "country": "taiwan",
@@ -1215,10 +1327,10 @@
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
-          "airline": "Thai Vietjet Air",
-          "airline_code": "VZ",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 7900,
+          "est_price_thb": 9800,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1234,8 +1346,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9800,
-          "price_diff_thb": -1900
+          "prev_price_thb": 7900,
+          "price_diff_thb": 1900
         },
         {
           "country": "taiwan",
@@ -1243,10 +1355,10 @@
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
-          "airline": "EVA Air",
-          "airline_code": "BR",
+          "airline": "China Airlines",
+          "airline_code": "CI",
           "airline_type": "full",
-          "est_price_thb": 15900,
+          "est_price_thb": 14200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1262,19 +1374,19 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 14900,
-          "price_diff_thb": 1000
+          "prev_price_thb": 15900,
+          "price_diff_thb": -1700
         },
         {
           "country": "taiwan",
-          "origin": "DMK",
+          "origin": "BKK",
           "destination": "KHH",
           "city_th": "เกาสง",
           "city_en": "Kaohsiung",
-          "airline": "Thai Lion Air",
-          "airline_code": "SL",
+          "airline": "Thai Vietjet Air",
+          "airline_code": "VZ",
           "airline_type": "lowcost",
-          "est_price_thb": 7500,
+          "est_price_thb": 9200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1284,14 +1396,14 @@
           "depart": "2027-04-10",
           "return": "2027-04-17",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9200,
-          "price_diff_thb": -1700
+          "prev_price_thb": 7500,
+          "price_diff_thb": 1700
         },
         {
           "country": "taiwan",
@@ -1302,7 +1414,7 @@
           "airline": "China Airlines",
           "airline_code": "CI",
           "airline_type": "full",
-          "est_price_thb": 14900,
+          "est_price_thb": 15000,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1318,8 +1430,36 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 13900,
-          "price_diff_thb": 1000
+          "prev_price_thb": 14900,
+          "price_diff_thb": 100
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล (อินชอน)",
+          "city_en": "Seoul",
+          "airline": "T'way Air",
+          "airline_code": "TW",
+          "airline_type": "lowcost",
+          "est_price_thb": 13500,
+          "source": "Trip.com",
+          "baggage": {
+            "carry_on": "10 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-04-10",
+          "return": "2027-04-17",
+          "links": {
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          },
+          "prev_price_thb": null,
+          "price_diff_thb": null
         },
         {
           "country": "korea",
@@ -1330,7 +1470,7 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 21900,
+          "est_price_thb": 23000,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -1346,8 +1486,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 19500,
-          "price_diff_thb": 2400
+          "prev_price_thb": 21900,
+          "price_diff_thb": 1100
         },
         {
           "country": "korea",
@@ -1358,7 +1498,7 @@
           "airline": "Jeju Air",
           "airline_code": "7C",
           "airline_type": "lowcost",
-          "est_price_thb": 10900,
+          "est_price_thb": 12800,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -1374,8 +1514,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 12500,
-          "price_diff_thb": -1600
+          "prev_price_thb": 10900,
+          "price_diff_thb": 1900
         },
         {
           "country": "korea",
@@ -1402,8 +1542,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 18900,
-          "price_diff_thb": 3600
+          "prev_price_thb": 22500,
+          "price_diff_thb": 0
         },
         {
           "country": "japan",
@@ -1414,7 +1554,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 13900,
+          "est_price_thb": 16900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1431,7 +1571,7 @@
             }
           },
           "prev_price_thb": 13900,
-          "price_diff_thb": 0
+          "price_diff_thb": 3000
         },
         {
           "country": "japan",
@@ -1439,14 +1579,14 @@
           "destination": "NRT",
           "city_th": "โตเกียว",
           "city_en": "Tokyo",
-          "airline": "Japan Airlines",
-          "airline_code": "JL",
+          "airline": "Thai Airways",
+          "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 24900,
+          "est_price_thb": 28500,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
-            "checked": "23 กก. (2 ชิ้น)",
+            "carry_on": "7 กก.",
+            "checked": "23 กก.",
             "checked_included": true
           },
           "depart": "2027-04-10",
@@ -1458,36 +1598,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 23900,
-          "price_diff_thb": 1000
-        },
-        {
-          "country": "japan",
-          "origin": "BKK",
-          "destination": "KIX",
-          "city_th": "โอซาก้า",
-          "city_en": "Osaka",
-          "airline": "Thai AirAsia X",
-          "airline_code": "XJ",
-          "airline_type": "lowcost",
-          "est_price_thb": 13500,
-          "source": "Trip.com",
-          "baggage": {
-            "carry_on": "7 กก.",
-            "checked": "ไม่รวม",
-            "checked_included": false
-          },
-          "depart": "2027-04-10",
-          "return": "2027-04-17",
-          "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB",
-            "ota": {
-              "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
-            }
-          },
-          "prev_price_thb": 13500,
-          "price_diff_thb": 0
+          "prev_price_thb": 24900,
+          "price_diff_thb": 3600
         },
         {
           "country": "japan",
@@ -1498,7 +1610,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 25900,
+          "est_price_thb": 27000,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1514,8 +1626,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-04-10&rdate=2027-04-17&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 22900,
-          "price_diff_thb": 3000
+          "prev_price_thb": 25900,
+          "price_diff_thb": 1100
         }
       ]
     },
@@ -1541,7 +1653,7 @@
           "airline": "Thai AirAsia",
           "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 8500,
+          "est_price_thb": 8900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1558,7 +1670,7 @@
             }
           },
           "prev_price_thb": 8500,
-          "price_diff_thb": 0
+          "price_diff_thb": 400
         },
         {
           "country": "china",
@@ -1569,7 +1681,7 @@
           "airline": "Air China",
           "airline_code": "CA",
           "airline_type": "full",
-          "est_price_thb": 13500,
+          "est_price_thb": 13800,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "5 กก.",
@@ -1586,7 +1698,7 @@
             }
           },
           "prev_price_thb": 13500,
-          "price_diff_thb": 0
+          "price_diff_thb": 300
         },
         {
           "country": "taiwan",
@@ -1594,10 +1706,10 @@
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
-          "airline": "Thai Vietjet Air",
-          "airline_code": "VZ",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 7200,
+          "est_price_thb": 7900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1613,8 +1725,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 7900,
-          "price_diff_thb": -700
+          "prev_price_thb": 7200,
+          "price_diff_thb": 700
         },
         {
           "country": "taiwan",
@@ -1625,7 +1737,7 @@
           "airline": "EVA Air",
           "airline_code": "BR",
           "airline_type": "full",
-          "est_price_thb": 14200,
+          "est_price_thb": 12500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1641,19 +1753,19 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 12500,
-          "price_diff_thb": 1700
+          "prev_price_thb": 14200,
+          "price_diff_thb": -1700
         },
         {
           "country": "taiwan",
-          "origin": "DMK",
+          "origin": "BKK",
           "destination": "KHH",
           "city_th": "เกาสง",
           "city_en": "Kaohsiung",
-          "airline": "Thai Lion Air",
-          "airline_code": "SL",
+          "airline": "Thai Vietjet Air",
+          "airline_code": "VZ",
           "airline_type": "lowcost",
-          "est_price_thb": 6900,
+          "est_price_thb": 7500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1663,14 +1775,14 @@
           "depart": "2027-05-01",
           "return": "2027-05-04",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 7500,
-          "price_diff_thb": -600
+          "prev_price_thb": 6900,
+          "price_diff_thb": 600
         },
         {
           "country": "taiwan",
@@ -1681,7 +1793,7 @@
           "airline": "China Airlines",
           "airline_code": "CI",
           "airline_type": "full",
-          "est_price_thb": 13900,
+          "est_price_thb": 13000,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1697,8 +1809,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11900,
-          "price_diff_thb": 2000
+          "prev_price_thb": 13900,
+          "price_diff_thb": -900
         },
         {
           "country": "korea",
@@ -1709,10 +1821,10 @@
           "airline": "T'way Air",
           "airline_code": "TW",
           "airline_type": "lowcost",
-          "est_price_thb": 10200,
+          "est_price_thb": 11000,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "7 กก.",
+            "carry_on": "10 กก.",
             "checked": "ไม่รวม",
             "checked_included": false
           },
@@ -1725,8 +1837,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9900,
-          "price_diff_thb": 300
+          "prev_price_thb": 10200,
+          "price_diff_thb": 800
         },
         {
           "country": "korea",
@@ -1737,7 +1849,7 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 19900,
+          "est_price_thb": 19500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -1753,8 +1865,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 16500,
-          "price_diff_thb": 3400
+          "prev_price_thb": 19900,
+          "price_diff_thb": -400
         },
         {
           "country": "korea",
@@ -1765,7 +1877,7 @@
           "airline": "Jeju Air",
           "airline_code": "7C",
           "airline_type": "lowcost",
-          "est_price_thb": 9900,
+          "est_price_thb": 10500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -1781,8 +1893,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9500,
-          "price_diff_thb": 400
+          "prev_price_thb": 9900,
+          "price_diff_thb": 600
         },
         {
           "country": "korea",
@@ -1793,7 +1905,7 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 20500,
+          "est_price_thb": 19000,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -1809,8 +1921,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 15900,
-          "price_diff_thb": 4600
+          "prev_price_thb": 20500,
+          "price_diff_thb": -1500
         },
         {
           "country": "japan",
@@ -1821,7 +1933,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 12500,
+          "est_price_thb": 13900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1837,8 +1949,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 10900,
-          "price_diff_thb": 1600
+          "prev_price_thb": 12500,
+          "price_diff_thb": 1400
         },
         {
           "country": "japan",
@@ -1846,14 +1958,14 @@
           "destination": "NRT",
           "city_th": "โตเกียว",
           "city_en": "Tokyo",
-          "airline": "Japan Airlines",
-          "airline_code": "JL",
+          "airline": "Thai Airways",
+          "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 22900,
+          "est_price_thb": 24000,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
-            "checked": "23 กก. (2 ชิ้น)",
+            "carry_on": "7 กก.",
+            "checked": "23 กก.",
             "checked_included": true
           },
           "depart": "2027-05-01",
@@ -1865,8 +1977,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 18900,
-          "price_diff_thb": 4000
+          "prev_price_thb": 22900,
+          "price_diff_thb": 1100
         },
         {
           "country": "japan",
@@ -1877,7 +1989,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 11900,
+          "est_price_thb": 13200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1893,8 +2005,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 10500,
-          "price_diff_thb": 1400
+          "prev_price_thb": 11900,
+          "price_diff_thb": 1300
         },
         {
           "country": "japan",
@@ -1905,7 +2017,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 23900,
+          "est_price_thb": 23500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1921,8 +2033,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-05-01&rdate=2027-05-04&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 17900,
-          "price_diff_thb": 6000
+          "prev_price_thb": 23900,
+          "price_diff_thb": -400
         }
       ]
     },
@@ -1948,7 +2060,7 @@
           "airline": "Thai AirAsia",
           "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 8300,
+          "est_price_thb": 8500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -1964,8 +2076,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 8200,
-          "price_diff_thb": 100
+          "prev_price_thb": 8300,
+          "price_diff_thb": 200
         },
         {
           "country": "china",
@@ -1976,7 +2088,7 @@
           "airline": "Air China",
           "airline_code": "CA",
           "airline_type": "full",
-          "est_price_thb": 13000,
+          "est_price_thb": 13200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "5 กก.",
@@ -1992,8 +2104,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pek&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 12900,
-          "price_diff_thb": 100
+          "prev_price_thb": 13000,
+          "price_diff_thb": 200
         },
         {
           "country": "taiwan",
@@ -2001,10 +2113,10 @@
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
-          "airline": "Thai Vietjet Air",
-          "airline_code": "VZ",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 6900,
+          "est_price_thb": 7500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2020,8 +2132,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 7500,
-          "price_diff_thb": -600
+          "prev_price_thb": 6900,
+          "price_diff_thb": 600
         },
         {
           "country": "taiwan",
@@ -2032,7 +2144,7 @@
           "airline": "EVA Air",
           "airline_code": "BR",
           "airline_type": "full",
-          "est_price_thb": 13900,
+          "est_price_thb": 12000,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2048,19 +2160,19 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11900,
-          "price_diff_thb": 2000
+          "prev_price_thb": 13900,
+          "price_diff_thb": -1900
         },
         {
           "country": "taiwan",
-          "origin": "DMK",
+          "origin": "BKK",
           "destination": "KHH",
           "city_th": "เกาสง",
           "city_en": "Kaohsiung",
-          "airline": "Thai Lion Air",
-          "airline_code": "SL",
+          "airline": "Thai Vietjet Air",
+          "airline_code": "VZ",
           "airline_type": "lowcost",
-          "est_price_thb": 6700,
+          "est_price_thb": 7200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2070,14 +2182,14 @@
           "depart": "2027-05-20",
           "return": "2027-05-23",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 7200,
-          "price_diff_thb": -500
+          "prev_price_thb": 6700,
+          "price_diff_thb": 500
         },
         {
           "country": "taiwan",
@@ -2088,7 +2200,7 @@
           "airline": "China Airlines",
           "airline_code": "CI",
           "airline_type": "full",
-          "est_price_thb": 13500,
+          "est_price_thb": 12500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2104,8 +2216,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11500,
-          "price_diff_thb": 2000
+          "prev_price_thb": 13500,
+          "price_diff_thb": -1000
         },
         {
           "country": "korea",
@@ -2116,10 +2228,10 @@
           "airline": "T'way Air",
           "airline_code": "TW",
           "airline_type": "lowcost",
-          "est_price_thb": 9900,
+          "est_price_thb": 10500,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "7 กก.",
+            "carry_on": "10 กก.",
             "checked": "ไม่รวม",
             "checked_included": false
           },
@@ -2132,8 +2244,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9500,
-          "price_diff_thb": 400
+          "prev_price_thb": 9900,
+          "price_diff_thb": 600
         },
         {
           "country": "korea",
@@ -2160,8 +2272,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 15900,
-          "price_diff_thb": 3000
+          "prev_price_thb": 18900,
+          "price_diff_thb": 0
         },
         {
           "country": "korea",
@@ -2172,7 +2284,7 @@
           "airline": "Jeju Air",
           "airline_code": "7C",
           "airline_type": "lowcost",
-          "est_price_thb": 9500,
+          "est_price_thb": 10200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -2188,8 +2300,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9200,
-          "price_diff_thb": 300
+          "prev_price_thb": 9500,
+          "price_diff_thb": 700
         },
         {
           "country": "korea",
@@ -2200,7 +2312,7 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 19500,
+          "est_price_thb": 18500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -2216,8 +2328,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 15200,
-          "price_diff_thb": 4300
+          "prev_price_thb": 19500,
+          "price_diff_thb": -1000
         },
         {
           "country": "japan",
@@ -2228,7 +2340,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 11900,
+          "est_price_thb": 13500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2244,8 +2356,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 10500,
-          "price_diff_thb": 1400
+          "prev_price_thb": 11900,
+          "price_diff_thb": 1600
         },
         {
           "country": "japan",
@@ -2253,14 +2365,14 @@
           "destination": "NRT",
           "city_th": "โตเกียว",
           "city_en": "Tokyo",
-          "airline": "Japan Airlines",
-          "airline_code": "JL",
+          "airline": "Thai Airways",
+          "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 21900,
+          "est_price_thb": 23000,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
-            "checked": "23 กก. (2 ชิ้น)",
+            "carry_on": "7 กก.",
+            "checked": "23 กก.",
             "checked_included": true
           },
           "depart": "2027-05-20",
@@ -2272,8 +2384,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 17900,
-          "price_diff_thb": 4000
+          "prev_price_thb": 21900,
+          "price_diff_thb": 1100
         },
         {
           "country": "japan",
@@ -2284,7 +2396,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 11500,
+          "est_price_thb": 12800,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2300,8 +2412,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9900,
-          "price_diff_thb": 1600
+          "prev_price_thb": 11500,
+          "price_diff_thb": 1300
         },
         {
           "country": "japan",
@@ -2312,7 +2424,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 22900,
+          "est_price_thb": 22500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2328,8 +2440,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-05-20&rdate=2027-05-23&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 16900,
-          "price_diff_thb": 6000
+          "prev_price_thb": 22900,
+          "price_diff_thb": -400
         }
       ]
     },
@@ -2355,7 +2467,7 @@
           "airline": "Thai AirAsia",
           "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 8500,
+          "est_price_thb": 8900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2371,8 +2483,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 7900,
-          "price_diff_thb": 600
+          "prev_price_thb": 8500,
+          "price_diff_thb": 400
         },
         {
           "country": "china",
@@ -2383,7 +2495,7 @@
           "airline": "Air China",
           "airline_code": "CA",
           "airline_type": "full",
-          "est_price_thb": 13900,
+          "est_price_thb": 13500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2399,19 +2511,19 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pek&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 13500,
-          "price_diff_thb": 400
+          "prev_price_thb": 13900,
+          "price_diff_thb": -400
         },
         {
           "country": "taiwan",
-          "origin": "BKK",
+          "origin": "DMK",
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
-          "airline": "Thai Vietjet Air",
-          "airline_code": "VZ",
+          "airline": "Thai Lion Air",
+          "airline_code": "SL",
           "airline_type": "lowcost",
-          "est_price_thb": 6900,
+          "est_price_thb": 7500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2421,14 +2533,14 @@
           "depart": "2027-06-03",
           "return": "2027-06-06",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
           "prev_price_thb": 6900,
-          "price_diff_thb": 0
+          "price_diff_thb": 600
         },
         {
           "country": "taiwan",
@@ -2439,7 +2551,7 @@
           "airline": "EVA Air",
           "airline_code": "BR",
           "airline_type": "full",
-          "est_price_thb": 12500,
+          "est_price_thb": 12900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2455,8 +2567,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11900,
-          "price_diff_thb": 600
+          "prev_price_thb": 12500,
+          "price_diff_thb": 400
         },
         {
           "country": "taiwan",
@@ -2467,7 +2579,7 @@
           "airline": "Thai AirAsia",
           "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 6500,
+          "est_price_thb": 7200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2484,7 +2596,7 @@
             }
           },
           "prev_price_thb": 6500,
-          "price_diff_thb": 0
+          "price_diff_thb": 700
         },
         {
           "country": "taiwan",
@@ -2495,7 +2607,7 @@
           "airline": "China Airlines",
           "airline_code": "CI",
           "airline_type": "full",
-          "est_price_thb": 11900,
+          "est_price_thb": 12500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2511,36 +2623,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11500,
-          "price_diff_thb": 400
-        },
-        {
-          "country": "korea",
-          "origin": "DMK",
-          "destination": "ICN",
-          "city_th": "โซล (อินชอน)",
-          "city_en": "Seoul",
-          "airline": "Thai AirAsia X",
-          "airline_code": "XJ",
-          "airline_type": "lowcost",
-          "est_price_thb": 9900,
-          "source": "Trip.com",
-          "baggage": {
-            "carry_on": "7 กก.",
-            "checked": "ไม่รวม",
-            "checked_included": false
-          },
-          "depart": "2027-06-03",
-          "return": "2027-06-06",
-          "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=icn&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
-            "ota": {
-              "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=icn&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
-            }
-          },
-          "prev_price_thb": 9500,
-          "price_diff_thb": 400
+          "prev_price_thb": 11900,
+          "price_diff_thb": 600
         },
         {
           "country": "korea",
@@ -2551,10 +2635,10 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 17500,
+          "est_price_thb": 15900,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
+            "carry_on": "7 กก.",
             "checked": "23 กก.",
             "checked_included": true
           },
@@ -2567,8 +2651,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 16900,
-          "price_diff_thb": 600
+          "prev_price_thb": 17500,
+          "price_diff_thb": -1600
         },
         {
           "country": "korea",
@@ -2576,15 +2660,15 @@
           "destination": "PUS",
           "city_th": "ปูซาน",
           "city_en": "Busan",
-          "airline": "Jin Air",
-          "airline_code": "LJ",
+          "airline": "Jeju Air",
+          "airline_code": "7C",
           "airline_type": "lowcost",
           "est_price_thb": 9500,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
-            "checked": "15 กก.",
-            "checked_included": true
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
           },
           "depart": "2027-06-03",
           "return": "2027-06-06",
@@ -2595,8 +2679,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9200,
-          "price_diff_thb": 300
+          "prev_price_thb": 9500,
+          "price_diff_thb": 0
         },
         {
           "country": "korea",
@@ -2607,10 +2691,10 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 18200,
+          "est_price_thb": 16500,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
+            "carry_on": "7 กก.",
             "checked": "23 กก.",
             "checked_included": true
           },
@@ -2623,8 +2707,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 17500,
-          "price_diff_thb": 700
+          "prev_price_thb": 18200,
+          "price_diff_thb": -1700
         },
         {
           "country": "japan",
@@ -2632,10 +2716,10 @@
           "destination": "NRT",
           "city_th": "โตเกียว",
           "city_en": "Tokyo",
-          "airline": "Thai AirAsia X",
+          "airline": "AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 11900,
+          "est_price_thb": 10900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2651,8 +2735,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11500,
-          "price_diff_thb": 400
+          "prev_price_thb": 11900,
+          "price_diff_thb": -1000
         },
         {
           "country": "japan",
@@ -2663,11 +2747,11 @@
           "airline": "Japan Airlines",
           "airline_code": "JL",
           "airline_type": "full",
-          "est_price_thb": 21000,
+          "est_price_thb": 18500,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
-            "checked": "23 กก. (2 ชิ้น)",
+            "carry_on": "7 กก.",
+            "checked": "23 กก.",
             "checked_included": true
           },
           "depart": "2027-06-03",
@@ -2679,8 +2763,36 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 19500,
-          "price_diff_thb": 1500
+          "prev_price_thb": 21000,
+          "price_diff_thb": -2500
+        },
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "KIX",
+          "city_th": "โอซาก้า",
+          "city_en": "Osaka",
+          "airline": "Thai Vietjet Air",
+          "airline_code": "VZ",
+          "airline_type": "lowcost",
+          "est_price_thb": 10500,
+          "source": "Trip.com",
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-06-03",
+          "return": "2027-06-06",
+          "links": {
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          },
+          "prev_price_thb": null,
+          "price_diff_thb": null
         },
         {
           "country": "japan",
@@ -2691,7 +2803,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 20500,
+          "est_price_thb": 19200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2707,8 +2819,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-06-03&rdate=2027-06-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 19200,
-          "price_diff_thb": 1300
+          "prev_price_thb": 20500,
+          "price_diff_thb": -1300
         }
       ]
     },
@@ -2734,7 +2846,7 @@
           "airline": "Thai AirAsia",
           "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 8900,
+          "est_price_thb": 8800,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2750,8 +2862,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 8200,
-          "price_diff_thb": 700
+          "prev_price_thb": 8900,
+          "price_diff_thb": -100
         },
         {
           "country": "china",
@@ -2762,7 +2874,7 @@
           "airline": "Air China",
           "airline_code": "CA",
           "airline_type": "full",
-          "est_price_thb": 14200,
+          "est_price_thb": 13800,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2778,19 +2890,19 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pek&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 13900,
-          "price_diff_thb": 300
+          "prev_price_thb": 14200,
+          "price_diff_thb": -400
         },
         {
           "country": "taiwan",
-          "origin": "BKK",
+          "origin": "DMK",
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
-          "airline": "Thai Vietjet Air",
-          "airline_code": "VZ",
+          "airline": "Thai Lion Air",
+          "airline_code": "SL",
           "airline_type": "lowcost",
-          "est_price_thb": 7200,
+          "est_price_thb": 7400,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2800,14 +2912,14 @@
           "depart": "2027-07-17",
           "return": "2027-07-20",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
           "prev_price_thb": 7200,
-          "price_diff_thb": 0
+          "price_diff_thb": 200
         },
         {
           "country": "taiwan",
@@ -2818,7 +2930,7 @@
           "airline": "EVA Air",
           "airline_code": "BR",
           "airline_type": "full",
-          "est_price_thb": 12900,
+          "est_price_thb": 12700,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2834,8 +2946,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 12500,
-          "price_diff_thb": 400
+          "prev_price_thb": 12900,
+          "price_diff_thb": -200
         },
         {
           "country": "taiwan",
@@ -2846,7 +2958,7 @@
           "airline": "Thai AirAsia",
           "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 6800,
+          "est_price_thb": 7100,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2863,7 +2975,7 @@
             }
           },
           "prev_price_thb": 6800,
-          "price_diff_thb": 0
+          "price_diff_thb": 300
         },
         {
           "country": "taiwan",
@@ -2874,7 +2986,7 @@
           "airline": "China Airlines",
           "airline_code": "CI",
           "airline_type": "full",
-          "est_price_thb": 12200,
+          "est_price_thb": 12400,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -2890,36 +3002,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11900,
-          "price_diff_thb": 300
-        },
-        {
-          "country": "korea",
-          "origin": "DMK",
-          "destination": "ICN",
-          "city_th": "โซล (อินชอน)",
-          "city_en": "Seoul",
-          "airline": "Thai AirAsia X",
-          "airline_code": "XJ",
-          "airline_type": "lowcost",
-          "est_price_thb": 10500,
-          "source": "Trip.com",
-          "baggage": {
-            "carry_on": "7 กก.",
-            "checked": "ไม่รวม",
-            "checked_included": false
-          },
-          "depart": "2027-07-17",
-          "return": "2027-07-20",
-          "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=icn&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
-            "ota": {
-              "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=icn&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
-            }
-          },
-          "prev_price_thb": 9800,
-          "price_diff_thb": 700
+          "prev_price_thb": 12200,
+          "price_diff_thb": 200
         },
         {
           "country": "korea",
@@ -2927,13 +3011,41 @@
           "destination": "ICN",
           "city_th": "โซล (อินชอน)",
           "city_en": "Seoul",
-          "airline": "Korean Air",
-          "airline_code": "KE",
-          "airline_type": "full",
-          "est_price_thb": 18000,
+          "airline": "Jin Air",
+          "airline_code": "LJ",
+          "airline_type": "lowcost",
+          "est_price_thb": 9600,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
+            "carry_on": "7 กก.",
+            "checked": "15 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-07-17",
+          "return": "2027-07-20",
+          "links": {
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          },
+          "prev_price_thb": 10500,
+          "price_diff_thb": -900
+        },
+        {
+          "country": "korea",
+          "origin": "BKK",
+          "destination": "ICN",
+          "city_th": "โซล (อินชอน)",
+          "city_en": "Seoul",
+          "airline": "Asiana Airlines",
+          "airline_code": "OZ",
+          "airline_type": "full",
+          "est_price_thb": 16200,
+          "source": "Trip.com",
+          "baggage": {
+            "carry_on": "7 กก.",
             "checked": "23 กก.",
             "checked_included": true
           },
@@ -2946,8 +3058,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 17200,
-          "price_diff_thb": 800
+          "prev_price_thb": 18000,
+          "price_diff_thb": -1800
         },
         {
           "country": "korea",
@@ -2955,15 +3067,15 @@
           "destination": "PUS",
           "city_th": "ปูซาน",
           "city_en": "Busan",
-          "airline": "Jin Air",
-          "airline_code": "LJ",
+          "airline": "Jeju Air",
+          "airline_code": "7C",
           "airline_type": "lowcost",
-          "est_price_thb": 9800,
+          "est_price_thb": 9400,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
-            "checked": "15 กก.",
-            "checked_included": true
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
           },
           "depart": "2027-07-17",
           "return": "2027-07-20",
@@ -2974,8 +3086,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9500,
-          "price_diff_thb": 300
+          "prev_price_thb": 9800,
+          "price_diff_thb": -400
         },
         {
           "country": "korea",
@@ -2986,10 +3098,10 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 18500,
+          "est_price_thb": 16400,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
+            "carry_on": "7 กก.",
             "checked": "23 กก.",
             "checked_included": true
           },
@@ -3002,36 +3114,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 17900,
-          "price_diff_thb": 600
-        },
-        {
-          "country": "japan",
-          "origin": "DMK",
-          "destination": "NRT",
-          "city_th": "โตเกียว",
-          "city_en": "Tokyo",
-          "airline": "Thai AirAsia X",
-          "airline_code": "XJ",
-          "airline_type": "lowcost",
-          "est_price_thb": 12500,
-          "source": "Trip.com",
-          "baggage": {
-            "carry_on": "7 กก.",
-            "checked": "ไม่รวม",
-            "checked_included": false
-          },
-          "depart": "2027-07-17",
-          "return": "2027-07-20",
-          "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
-            "ota": {
-              "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
-            }
-          },
-          "prev_price_thb": 12000,
-          "price_diff_thb": 500
+          "prev_price_thb": 18500,
+          "price_diff_thb": -2100
         },
         {
           "country": "japan",
@@ -3039,15 +3123,15 @@
           "destination": "NRT",
           "city_th": "โตเกียว",
           "city_en": "Tokyo",
-          "airline": "Narita/HND",
-          "airline_code": "NH",
-          "airline_type": "full",
-          "est_price_thb": 22000,
+          "airline": "ZIPAIR",
+          "airline_code": "ZG",
+          "airline_type": "lowcost",
+          "est_price_thb": 10200,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
-            "checked": "23 กก. (2 ชิ้น)",
-            "checked_included": true
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
           },
           "depart": "2027-07-17",
           "return": "2027-07-20",
@@ -3058,8 +3142,36 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 20500,
-          "price_diff_thb": 1500
+          "prev_price_thb": 12500,
+          "price_diff_thb": -2300
+        },
+        {
+          "country": "japan",
+          "origin": "BKK",
+          "destination": "HND",
+          "city_th": "โตเกียว",
+          "city_en": "Tokyo",
+          "airline": "ANA",
+          "airline_code": "NH",
+          "airline_type": "full",
+          "est_price_thb": 19500,
+          "source": "Trip.com",
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "23 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-07-17",
+          "return": "2027-07-20",
+          "links": {
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=hnd&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=hnd&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          },
+          "prev_price_thb": 22000,
+          "price_diff_thb": -2500
         },
         {
           "country": "japan",
@@ -3067,10 +3179,10 @@
           "destination": "KIX",
           "city_th": "โอซาก้า",
           "city_en": "Osaka",
-          "airline": "Scoot",
-          "airline_code": "TR",
+          "airline": "Thai Vietjet Air",
+          "airline_code": "VZ",
           "airline_type": "lowcost",
-          "est_price_thb": 11900,
+          "est_price_thb": 10400,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3086,8 +3198,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11800,
-          "price_diff_thb": 100
+          "prev_price_thb": 11900,
+          "price_diff_thb": -1500
         },
         {
           "country": "japan",
@@ -3098,7 +3210,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 21500,
+          "est_price_thb": 18900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3114,8 +3226,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-07-17&rdate=2027-07-20&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 19900,
-          "price_diff_thb": 1600
+          "prev_price_thb": 21500,
+          "price_diff_thb": -2600
         }
       ]
     },
@@ -3141,7 +3253,7 @@
           "airline": "Thai AirAsia",
           "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 8700,
+          "est_price_thb": 8600,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3157,8 +3269,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 8500,
-          "price_diff_thb": 200
+          "prev_price_thb": 8700,
+          "price_diff_thb": -100
         },
         {
           "country": "china",
@@ -3169,7 +3281,7 @@
           "airline": "Air China",
           "airline_code": "CA",
           "airline_type": "full",
-          "est_price_thb": 13800,
+          "est_price_thb": 13200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3185,19 +3297,19 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pek&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 14200,
-          "price_diff_thb": -400
+          "prev_price_thb": 13800,
+          "price_diff_thb": -600
         },
         {
           "country": "taiwan",
-          "origin": "BKK",
+          "origin": "DMK",
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
-          "airline": "Thai Vietjet Air",
-          "airline_code": "VZ",
+          "airline": "Thai Lion Air",
+          "airline_code": "SL",
           "airline_type": "lowcost",
-          "est_price_thb": 6800,
+          "est_price_thb": 7200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3207,14 +3319,14 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 7500,
-          "price_diff_thb": -700
+          "prev_price_thb": 6800,
+          "price_diff_thb": 400
         },
         {
           "country": "taiwan",
@@ -3225,7 +3337,7 @@
           "airline": "EVA Air",
           "airline_code": "BR",
           "airline_type": "full",
-          "est_price_thb": 12400,
+          "est_price_thb": 12500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3241,8 +3353,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 12800,
-          "price_diff_thb": -400
+          "prev_price_thb": 12400,
+          "price_diff_thb": 100
         },
         {
           "country": "taiwan",
@@ -3253,7 +3365,7 @@
           "airline": "Thai AirAsia",
           "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 6600,
+          "est_price_thb": 6900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3269,8 +3381,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=khh&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 7100,
-          "price_diff_thb": -500
+          "prev_price_thb": 6600,
+          "price_diff_thb": 300
         },
         {
           "country": "taiwan",
@@ -3281,7 +3393,7 @@
           "airline": "China Airlines",
           "airline_code": "CI",
           "airline_type": "full",
-          "est_price_thb": 11800,
+          "est_price_thb": 12100,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3297,36 +3409,36 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 12200,
-          "price_diff_thb": -400
+          "prev_price_thb": 11800,
+          "price_diff_thb": 300
         },
         {
           "country": "korea",
-          "origin": "DMK",
+          "origin": "BKK",
           "destination": "ICN",
           "city_th": "โซล (อินชอน)",
           "city_en": "Seoul",
-          "airline": "Thai AirAsia X",
-          "airline_code": "XJ",
+          "airline": "Jin Air",
+          "airline_code": "LJ",
           "airline_type": "lowcost",
-          "est_price_thb": 9700,
+          "est_price_thb": 9400,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
-            "checked": "ไม่รวม",
-            "checked_included": false
+            "checked": "15 กก.",
+            "checked_included": true
           },
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=icn&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=icn&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 10200,
-          "price_diff_thb": -500
+          "prev_price_thb": 9700,
+          "price_diff_thb": -300
         },
         {
           "country": "korea",
@@ -3337,10 +3449,10 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 17200,
+          "est_price_thb": 15500,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
+            "carry_on": "7 กก.",
             "checked": "23 กก.",
             "checked_included": true
           },
@@ -3353,8 +3465,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 17800,
-          "price_diff_thb": -600
+          "prev_price_thb": 17200,
+          "price_diff_thb": -1700
         },
         {
           "country": "korea",
@@ -3362,15 +3474,15 @@
           "destination": "PUS",
           "city_th": "ปูซาน",
           "city_en": "Busan",
-          "airline": "Jin Air",
-          "airline_code": "LJ",
+          "airline": "Jeju Air",
+          "airline_code": "7C",
           "airline_type": "lowcost",
-          "est_price_thb": 9400,
+          "est_price_thb": 9200,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
-            "checked": "15 กก.",
-            "checked_included": true
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
           },
           "depart": "2027-08-12",
           "return": "2027-08-15",
@@ -3381,8 +3493,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9900,
-          "price_diff_thb": -500
+          "prev_price_thb": 9400,
+          "price_diff_thb": -200
         },
         {
           "country": "korea",
@@ -3393,10 +3505,10 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 17900,
+          "est_price_thb": 16000,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
+            "carry_on": "7 กก.",
             "checked": "23 กก.",
             "checked_included": true
           },
@@ -3409,19 +3521,19 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 18200,
-          "price_diff_thb": -300
+          "prev_price_thb": 17900,
+          "price_diff_thb": -1900
         },
         {
           "country": "japan",
-          "origin": "DMK",
+          "origin": "BKK",
           "destination": "NRT",
           "city_th": "โตเกียว",
           "city_en": "Tokyo",
-          "airline": "Thai AirAsia X",
-          "airline_code": "XJ",
+          "airline": "ZIPAIR",
+          "airline_code": "ZG",
           "airline_type": "lowcost",
-          "est_price_thb": 11200,
+          "est_price_thb": 9900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3431,42 +3543,42 @@
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 12500,
+          "prev_price_thb": 11200,
           "price_diff_thb": -1300
         },
         {
           "country": "japan",
           "origin": "BKK",
-          "destination": "HND",
+          "destination": "NRT",
           "city_th": "โตเกียว",
           "city_en": "Tokyo",
           "airline": "Japan Airlines",
           "airline_code": "JL",
           "airline_type": "full",
-          "est_price_thb": 20800,
+          "est_price_thb": 18200,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "10 กก.",
-            "checked": "23 กก. (2 ชิ้น)",
+            "carry_on": "7 กก.",
+            "checked": "23 กก.",
             "checked_included": true
           },
           "depart": "2027-08-12",
           "return": "2027-08-15",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=hnd&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=hnd&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 21000,
-          "price_diff_thb": -200
+          "prev_price_thb": 20800,
+          "price_diff_thb": -2600
         },
         {
           "country": "japan",
@@ -3474,10 +3586,10 @@
           "destination": "KIX",
           "city_th": "โอซาก้า",
           "city_en": "Osaka",
-          "airline": "Scoot",
-          "airline_code": "TR",
+          "airline": "Thai Vietjet Air",
+          "airline_code": "VZ",
           "airline_type": "lowcost",
-          "est_price_thb": 11000,
+          "est_price_thb": 10100,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3493,8 +3605,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 12200,
-          "price_diff_thb": -1200
+          "prev_price_thb": 11000,
+          "price_diff_thb": -900
         },
         {
           "country": "japan",
@@ -3505,7 +3617,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 19900,
+          "est_price_thb": 18500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3521,8 +3633,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-08-12&rdate=2027-08-15&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 20500,
-          "price_diff_thb": -600
+          "prev_price_thb": 19900,
+          "price_diff_thb": -1400
         }
       ]
     },
@@ -3548,7 +3660,7 @@
           "airline": "Thai AirAsia",
           "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 8500,
+          "est_price_thb": 9200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3564,8 +3676,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 8900,
-          "price_diff_thb": -400
+          "prev_price_thb": 8500,
+          "price_diff_thb": 700
         },
         {
           "country": "china",
@@ -3576,10 +3688,10 @@
           "airline": "Air China",
           "airline_code": "CA",
           "airline_type": "full",
-          "est_price_thb": 13900,
+          "est_price_thb": 14500,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "7 กก.",
+            "carry_on": "5 กก.",
             "checked": "23 กก.",
             "checked_included": true
           },
@@ -3592,8 +3704,36 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pek&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 13500,
-          "price_diff_thb": 400
+          "prev_price_thb": 13900,
+          "price_diff_thb": 600
+        },
+        {
+          "country": "taiwan",
+          "origin": "DMK",
+          "destination": "TPE",
+          "city_th": "ไทเป",
+          "city_en": "Taipei",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
+          "airline_type": "lowcost",
+          "est_price_thb": 7500,
+          "source": "Trip.com",
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "ไม่รวม",
+            "checked_included": false
+          },
+          "depart": "2027-10-22",
+          "return": "2027-10-25",
+          "links": {
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          },
+          "prev_price_thb": 6900,
+          "price_diff_thb": 600
         },
         {
           "country": "taiwan",
@@ -3601,8 +3741,36 @@
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
-          "airline": "Thai AirAsia",
-          "airline_code": "FD",
+          "airline": "EVA Air",
+          "airline_code": "BR",
+          "airline_type": "full",
+          "est_price_thb": 12900,
+          "source": "Trip.com",
+          "baggage": {
+            "carry_on": "7 กก.",
+            "checked": "23 กก.",
+            "checked_included": true
+          },
+          "depart": "2027-10-22",
+          "return": "2027-10-25",
+          "links": {
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
+            "ota": {
+              "name": "Trip.com",
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
+            }
+          },
+          "prev_price_thb": 12500,
+          "price_diff_thb": 400
+        },
+        {
+          "country": "taiwan",
+          "origin": "BKK",
+          "destination": "KHH",
+          "city_th": "เกาสง",
+          "city_en": "Kaohsiung",
+          "airline": "Thai Vietjet Air",
+          "airline_code": "VZ",
           "airline_type": "lowcost",
           "est_price_thb": 6900,
           "source": "Trip.com",
@@ -3614,70 +3782,14 @@
           "depart": "2027-10-22",
           "return": "2027-10-25",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
-            "ota": {
-              "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
-            }
-          },
-          "prev_price_thb": 7200,
-          "price_diff_thb": -300
-        },
-        {
-          "country": "taiwan",
-          "origin": "BKK",
-          "destination": "TPE",
-          "city_th": "ไทเป",
-          "city_en": "Taipei",
-          "airline": "EVA Air",
-          "airline_code": "BR",
-          "airline_type": "full",
-          "est_price_thb": 12500,
-          "source": "Trip.com",
-          "baggage": {
-            "carry_on": "7 กก.",
-            "checked": "23 กก.",
-            "checked_included": true
-          },
-          "depart": "2027-10-22",
-          "return": "2027-10-25",
-          "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
-            "ota": {
-              "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
-            }
-          },
-          "prev_price_thb": 11800,
-          "price_diff_thb": 700
-        },
-        {
-          "country": "taiwan",
-          "origin": "BKK",
-          "destination": "KHH",
-          "city_th": "เกาสง",
-          "city_en": "Kaohsiung",
-          "airline": "Thai AirAsia",
-          "airline_code": "FD",
-          "airline_type": "lowcost",
-          "est_price_thb": 7200,
-          "source": "Trip.com",
-          "baggage": {
-            "carry_on": "7 กก.",
-            "checked": "ไม่รวม",
-            "checked_included": false
-          },
-          "depart": "2027-10-22",
-          "return": "2027-10-25",
-          "links": {
             "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 6900,
-          "price_diff_thb": 300
+          "prev_price_thb": 7200,
+          "price_diff_thb": -300
         },
         {
           "country": "taiwan",
@@ -3688,7 +3800,7 @@
           "airline": "China Airlines",
           "airline_code": "CI",
           "airline_type": "full",
-          "est_price_thb": 13200,
+          "est_price_thb": 11800,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3704,8 +3816,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11200,
-          "price_diff_thb": 2000
+          "prev_price_thb": 13200,
+          "price_diff_thb": -1400
         },
         {
           "country": "korea",
@@ -3716,7 +3828,7 @@
           "airline": "T'way Air",
           "airline_code": "TW",
           "airline_type": "lowcost",
-          "est_price_thb": 9900,
+          "est_price_thb": 10500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3732,8 +3844,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9800,
-          "price_diff_thb": 100
+          "prev_price_thb": 9900,
+          "price_diff_thb": 600
         },
         {
           "country": "korea",
@@ -3744,7 +3856,7 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 16500,
+          "est_price_thb": 18900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -3761,7 +3873,7 @@
             }
           },
           "prev_price_thb": 16500,
-          "price_diff_thb": 0
+          "price_diff_thb": 2400
         },
         {
           "country": "korea",
@@ -3772,7 +3884,7 @@
           "airline": "Jeju Air",
           "airline_code": "7C",
           "airline_type": "lowcost",
-          "est_price_thb": 9500,
+          "est_price_thb": 9900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -3789,7 +3901,7 @@
             }
           },
           "prev_price_thb": 9500,
-          "price_diff_thb": 0
+          "price_diff_thb": 400
         },
         {
           "country": "korea",
@@ -3800,7 +3912,7 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 17200,
+          "est_price_thb": 17500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -3816,8 +3928,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 16000,
-          "price_diff_thb": 1200
+          "prev_price_thb": 17200,
+          "price_diff_thb": 300
         },
         {
           "country": "japan",
@@ -3828,7 +3940,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 11500,
+          "est_price_thb": 12500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3845,7 +3957,7 @@
             }
           },
           "prev_price_thb": 11500,
-          "price_diff_thb": 0
+          "price_diff_thb": 1000
         },
         {
           "country": "japan",
@@ -3856,7 +3968,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 21500,
+          "est_price_thb": 21900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3872,8 +3984,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 19500,
-          "price_diff_thb": 2000
+          "prev_price_thb": 21500,
+          "price_diff_thb": 400
         },
         {
           "country": "japan",
@@ -3900,8 +4012,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 12000,
-          "price_diff_thb": -100
+          "prev_price_thb": 11900,
+          "price_diff_thb": 0
         },
         {
           "country": "japan",
@@ -3912,7 +4024,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 22000,
+          "est_price_thb": 20900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -3928,8 +4040,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-10-22&rdate=2027-10-25&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 20500,
-          "price_diff_thb": 1500
+          "prev_price_thb": 22000,
+          "price_diff_thb": -1100
         }
       ]
     },
@@ -3971,8 +4083,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 8500,
-          "price_diff_thb": 400
+          "prev_price_thb": 8900,
+          "price_diff_thb": 0
         },
         {
           "country": "china",
@@ -3983,10 +4095,10 @@
           "airline": "Air China",
           "airline_code": "CA",
           "airline_type": "full",
-          "est_price_thb": 14200,
+          "est_price_thb": 13900,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "7 กก.",
+            "carry_on": "5 กก.",
             "checked": "23 กก.",
             "checked_included": true
           },
@@ -3999,17 +4111,17 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pek&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 13000,
-          "price_diff_thb": 1200
+          "prev_price_thb": 14200,
+          "price_diff_thb": -300
         },
         {
           "country": "taiwan",
-          "origin": "BKK",
+          "origin": "DMK",
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
-          "airline": "Thai Vietjet Air",
-          "airline_code": "VZ",
+          "airline": "Thai AirAsia",
+          "airline_code": "FD",
           "airline_type": "lowcost",
           "est_price_thb": 7200,
           "source": "Trip.com",
@@ -4021,14 +4133,14 @@
           "depart": "2027-12-04",
           "return": "2027-12-06",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 6900,
-          "price_diff_thb": 300
+          "prev_price_thb": 7200,
+          "price_diff_thb": 0
         },
         {
           "country": "taiwan",
@@ -4036,10 +4148,10 @@
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
-          "airline": "China Airlines",
-          "airline_code": "CI",
+          "airline": "EVA Air",
+          "airline_code": "BR",
           "airline_type": "full",
-          "est_price_thb": 12900,
+          "est_price_thb": 12500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4055,8 +4167,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11500,
-          "price_diff_thb": 1400
+          "prev_price_thb": 12900,
+          "price_diff_thb": -400
         },
         {
           "country": "taiwan",
@@ -4064,10 +4176,10 @@
           "destination": "KHH",
           "city_th": "เกาสง",
           "city_en": "Kaohsiung",
-          "airline": "Thai AirAsia",
-          "airline_code": "FD",
+          "airline": "Thai Vietjet Air",
+          "airline_code": "VZ",
           "airline_type": "lowcost",
-          "est_price_thb": 7500,
+          "est_price_thb": 6800,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4083,8 +4195,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 6500,
-          "price_diff_thb": 1000
+          "prev_price_thb": 7500,
+          "price_diff_thb": -700
         },
         {
           "country": "taiwan",
@@ -4095,7 +4207,7 @@
           "airline": "China Airlines",
           "airline_code": "CI",
           "airline_type": "full",
-          "est_price_thb": 13500,
+          "est_price_thb": 11500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4111,8 +4223,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11000,
-          "price_diff_thb": 2500
+          "prev_price_thb": 13500,
+          "price_diff_thb": -2000
         },
         {
           "country": "korea",
@@ -4123,7 +4235,7 @@
           "airline": "T'way Air",
           "airline_code": "TW",
           "airline_type": "lowcost",
-          "est_price_thb": 10500,
+          "est_price_thb": 10200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4139,8 +4251,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9500,
-          "price_diff_thb": 1000
+          "prev_price_thb": 10500,
+          "price_diff_thb": -300
         },
         {
           "country": "korea",
@@ -4148,10 +4260,10 @@
           "destination": "ICN",
           "city_th": "โซล (อินชอน)",
           "city_en": "Seoul",
-          "airline": "Asiana Airlines",
-          "airline_code": "OZ",
+          "airline": "Korean Air",
+          "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 16900,
+          "est_price_thb": 18500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -4167,8 +4279,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 16000,
-          "price_diff_thb": 900
+          "prev_price_thb": 16900,
+          "price_diff_thb": 1600
         },
         {
           "country": "korea",
@@ -4179,7 +4291,7 @@
           "airline": "Jeju Air",
           "airline_code": "7C",
           "airline_type": "lowcost",
-          "est_price_thb": 9900,
+          "est_price_thb": 9500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -4195,8 +4307,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9200,
-          "price_diff_thb": 700
+          "prev_price_thb": 9900,
+          "price_diff_thb": -400
         },
         {
           "country": "korea",
@@ -4207,7 +4319,7 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 17500,
+          "est_price_thb": 17200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -4223,8 +4335,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 15500,
-          "price_diff_thb": 2000
+          "prev_price_thb": 17500,
+          "price_diff_thb": -300
         },
         {
           "country": "japan",
@@ -4235,7 +4347,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 12500,
+          "est_price_thb": 11900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4251,8 +4363,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11000,
-          "price_diff_thb": 1500
+          "prev_price_thb": 12500,
+          "price_diff_thb": -600
         },
         {
           "country": "japan",
@@ -4260,10 +4372,10 @@
           "destination": "NRT",
           "city_th": "โตเกียว",
           "city_en": "Tokyo",
-          "airline": "Japan Airlines",
-          "airline_code": "JL",
+          "airline": "Thai Airways",
+          "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 23000,
+          "est_price_thb": 20900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4279,8 +4391,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 19000,
-          "price_diff_thb": 4000
+          "prev_price_thb": 23000,
+          "price_diff_thb": -2100
         },
         {
           "country": "japan",
@@ -4291,7 +4403,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 12800,
+          "est_price_thb": 11200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4307,8 +4419,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11500,
-          "price_diff_thb": 1300
+          "prev_price_thb": 12800,
+          "price_diff_thb": -1600
         },
         {
           "country": "japan",
@@ -4319,7 +4431,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 22900,
+          "est_price_thb": 19900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4335,8 +4447,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-12-04&rdate=2027-12-06&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 20000,
-          "price_diff_thb": 2900
+          "prev_price_thb": 22900,
+          "price_diff_thb": -3000
         }
       ]
     },
@@ -4362,7 +4474,7 @@
           "airline": "Thai AirAsia",
           "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 9200,
+          "est_price_thb": 9500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4378,8 +4490,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=pkx&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 8800,
-          "price_diff_thb": 400
+          "prev_price_thb": 9200,
+          "price_diff_thb": 300
         },
         {
           "country": "china",
@@ -4390,10 +4502,10 @@
           "airline": "Air China",
           "airline_code": "CA",
           "airline_type": "full",
-          "est_price_thb": 14500,
+          "est_price_thb": 14900,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "7 กก.",
+            "carry_on": "5 กก.",
             "checked": "23 กก.",
             "checked_included": true
           },
@@ -4406,19 +4518,19 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pek&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 13200,
-          "price_diff_thb": 1300
+          "prev_price_thb": 14500,
+          "price_diff_thb": 400
         },
         {
           "country": "taiwan",
-          "origin": "BKK",
+          "origin": "DMK",
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
           "airline": "Thai AirAsia",
           "airline_code": "FD",
           "airline_type": "lowcost",
-          "est_price_thb": 7500,
+          "est_price_thb": 7900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4428,13 +4540,13 @@
           "depart": "2027-12-09",
           "return": "2027-12-12",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 7100,
+          "prev_price_thb": 7500,
           "price_diff_thb": 400
         },
         {
@@ -4462,8 +4574,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11700,
-          "price_diff_thb": 1500
+          "prev_price_thb": 13200,
+          "price_diff_thb": 0
         },
         {
           "country": "taiwan",
@@ -4471,10 +4583,10 @@
           "destination": "KHH",
           "city_th": "เกาสง",
           "city_en": "Kaohsiung",
-          "airline": "Thai AirAsia",
-          "airline_code": "FD",
+          "airline": "Thai Vietjet Air",
+          "airline_code": "VZ",
           "airline_type": "lowcost",
-          "est_price_thb": 7800,
+          "est_price_thb": 7200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4490,8 +4602,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 6700,
-          "price_diff_thb": 1100
+          "prev_price_thb": 7800,
+          "price_diff_thb": -600
         },
         {
           "country": "taiwan",
@@ -4502,7 +4614,7 @@
           "airline": "China Airlines",
           "airline_code": "CI",
           "airline_type": "full",
-          "est_price_thb": 13900,
+          "est_price_thb": 12100,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4518,8 +4630,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11100,
-          "price_diff_thb": 2800
+          "prev_price_thb": 13900,
+          "price_diff_thb": -1800
         },
         {
           "country": "korea",
@@ -4530,7 +4642,7 @@
           "airline": "T'way Air",
           "airline_code": "TW",
           "airline_type": "lowcost",
-          "est_price_thb": 10900,
+          "est_price_thb": 11000,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4546,8 +4658,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9700,
-          "price_diff_thb": 1200
+          "prev_price_thb": 10900,
+          "price_diff_thb": 100
         },
         {
           "country": "korea",
@@ -4558,7 +4670,7 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 17800,
+          "est_price_thb": 19500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -4574,8 +4686,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 16200,
-          "price_diff_thb": 1600
+          "prev_price_thb": 17800,
+          "price_diff_thb": 1700
         },
         {
           "country": "korea",
@@ -4602,8 +4714,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9400,
-          "price_diff_thb": 800
+          "prev_price_thb": 10200,
+          "price_diff_thb": 0
         },
         {
           "country": "korea",
@@ -4614,7 +4726,7 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 18100,
+          "est_price_thb": 18200,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -4630,8 +4742,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 15800,
-          "price_diff_thb": 2300
+          "prev_price_thb": 18100,
+          "price_diff_thb": 100
         },
         {
           "country": "japan",
@@ -4642,7 +4754,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 13200,
+          "est_price_thb": 13500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4658,8 +4770,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11300,
-          "price_diff_thb": 1900
+          "prev_price_thb": 13200,
+          "price_diff_thb": 300
         },
         {
           "country": "japan",
@@ -4670,7 +4782,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 23900,
+          "est_price_thb": 23500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4686,8 +4798,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 19200,
-          "price_diff_thb": 4700
+          "prev_price_thb": 23900,
+          "price_diff_thb": -400
         },
         {
           "country": "japan",
@@ -4698,7 +4810,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 13500,
+          "est_price_thb": 12900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4714,8 +4826,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 11800,
-          "price_diff_thb": 1700
+          "prev_price_thb": 13500,
+          "price_diff_thb": -600
         },
         {
           "country": "japan",
@@ -4726,7 +4838,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 24500,
+          "est_price_thb": 22500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4742,8 +4854,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-12-09&rdate=2027-12-12&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 20200,
-          "price_diff_thb": 4300
+          "prev_price_thb": 24500,
+          "price_diff_thb": -2000
         }
       ]
     },
@@ -4797,10 +4909,10 @@
           "airline": "Air China",
           "airline_code": "CA",
           "airline_type": "full",
-          "est_price_thb": 18500,
+          "est_price_thb": 17900,
           "source": "Trip.com",
           "baggage": {
-            "carry_on": "7 กก.",
+            "carry_on": "5 กก.",
             "checked": "23 กก.",
             "checked_included": true
           },
@@ -4813,12 +4925,12 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pek&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 16800,
-          "price_diff_thb": 1700
+          "prev_price_thb": 18500,
+          "price_diff_thb": -600
         },
         {
           "country": "taiwan",
-          "origin": "BKK",
+          "origin": "DMK",
           "destination": "TPE",
           "city_th": "ไทเป",
           "city_en": "Taipei",
@@ -4835,14 +4947,14 @@
           "depart": "2027-12-30",
           "return": "2028-01-02",
           "links": {
-            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
+            "trip_com": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB",
             "ota": {
               "name": "Trip.com",
-              "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
+              "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=tpe&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9800,
-          "price_diff_thb": 100
+          "prev_price_thb": 9900,
+          "price_diff_thb": 0
         },
         {
           "country": "taiwan",
@@ -4853,7 +4965,7 @@
           "airline": "EVA Air",
           "airline_code": "BR",
           "airline_type": "full",
-          "est_price_thb": 16900,
+          "est_price_thb": 15900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4869,8 +4981,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=tpe&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 14500,
-          "price_diff_thb": 2400
+          "prev_price_thb": 16900,
+          "price_diff_thb": -1000
         },
         {
           "country": "taiwan",
@@ -4878,10 +4990,10 @@
           "destination": "KHH",
           "city_th": "เกาสง",
           "city_en": "Kaohsiung",
-          "airline": "Thai AirAsia",
-          "airline_code": "FD",
+          "airline": "Thai Vietjet Air",
+          "airline_code": "VZ",
           "airline_type": "lowcost",
-          "est_price_thb": 10200,
+          "est_price_thb": 8900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4897,8 +5009,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 9200,
-          "price_diff_thb": 1000
+          "prev_price_thb": 10200,
+          "price_diff_thb": -1300
         },
         {
           "country": "taiwan",
@@ -4909,7 +5021,7 @@
           "airline": "China Airlines",
           "airline_code": "CI",
           "airline_type": "full",
-          "est_price_thb": 17500,
+          "est_price_thb": 14500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4925,8 +5037,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=khh&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 13900,
-          "price_diff_thb": 3600
+          "prev_price_thb": 17500,
+          "price_diff_thb": -3000
         },
         {
           "country": "korea",
@@ -4937,7 +5049,7 @@
           "airline": "T'way Air",
           "airline_code": "TW",
           "airline_type": "lowcost",
-          "est_price_thb": 14500,
+          "est_price_thb": 13900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -4953,8 +5065,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 13500,
-          "price_diff_thb": 1000
+          "prev_price_thb": 14500,
+          "price_diff_thb": -600
         },
         {
           "country": "korea",
@@ -4965,7 +5077,7 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 22500,
+          "est_price_thb": 22900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -4981,8 +5093,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=icn&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 21000,
-          "price_diff_thb": 1500
+          "prev_price_thb": 22500,
+          "price_diff_thb": 400
         },
         {
           "country": "korea",
@@ -4993,7 +5105,7 @@
           "airline": "Jeju Air",
           "airline_code": "7C",
           "airline_type": "lowcost",
-          "est_price_thb": 13900,
+          "est_price_thb": 12500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -5009,8 +5121,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 12800,
-          "price_diff_thb": 1100
+          "prev_price_thb": 13900,
+          "price_diff_thb": -1400
         },
         {
           "country": "korea",
@@ -5021,7 +5133,7 @@
           "airline": "Korean Air",
           "airline_code": "KE",
           "airline_type": "full",
-          "est_price_thb": 23000,
+          "est_price_thb": 21500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "10 กก.",
@@ -5037,8 +5149,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=pus&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 19800,
-          "price_diff_thb": 3200
+          "prev_price_thb": 23000,
+          "price_diff_thb": -1500
         },
         {
           "country": "japan",
@@ -5049,7 +5161,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 17900,
+          "est_price_thb": 16900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -5065,8 +5177,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=dmk&acity=nrt&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 15500,
-          "price_diff_thb": 2400
+          "prev_price_thb": 17900,
+          "price_diff_thb": -1000
         },
         {
           "country": "japan",
@@ -5077,7 +5189,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 31900,
+          "est_price_thb": 28900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -5093,8 +5205,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=nrt&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 25000,
-          "price_diff_thb": 6900
+          "prev_price_thb": 31900,
+          "price_diff_thb": -3000
         },
         {
           "country": "japan",
@@ -5105,7 +5217,7 @@
           "airline": "Thai AirAsia X",
           "airline_code": "XJ",
           "airline_type": "lowcost",
-          "est_price_thb": 18500,
+          "est_price_thb": 15900,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -5121,8 +5233,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 16000,
-          "price_diff_thb": 2500
+          "prev_price_thb": 18500,
+          "price_diff_thb": -2600
         },
         {
           "country": "japan",
@@ -5133,7 +5245,7 @@
           "airline": "Thai Airways",
           "airline_code": "TG",
           "airline_type": "full",
-          "est_price_thb": 32500,
+          "est_price_thb": 27500,
           "source": "Trip.com",
           "baggage": {
             "carry_on": "7 กก.",
@@ -5149,8 +5261,8 @@
               "url": "https://th.trip.com/flights/showfarefirst?dcity=bkk&acity=kix&ddate=2027-12-30&rdate=2028-01-02&triptype=rt&class=y&quantity=1&curr=THB"
             }
           },
-          "prev_price_thb": 26000,
-          "price_diff_thb": 6500
+          "prev_price_thb": 32500,
+          "price_diff_thb": -5000
         }
       ]
     }
